@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated error rates on subset of R2 requests*\n🕒 29 Nov 2026, 03:53 IST\nAffected: R2\nCloudflare is investigating elevated error rates affecting a subset of R2 requests for buckets located in Eastern Europe\n<https://www.cloudflarestatus.com/incidents/l6xx47tc04v3|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 33 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 33 min · Minor impact\n*Increased HTTP 5xx Errors in Bangkok, Thailand region*\n🕒 28 Nov 2026, 20:37 IST\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/gi1o8ptw764t|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 2 h 2 min · Critical impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 2 h 2 min · Critical impact\n*Email Delivery Delays*\n🕒 28 Nov 2026, 14:53 IST\nAffected: Dashboard\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j|Read more>"
   },
   {
    "cat": "incidents",
@@ -539,6 +539,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-28T15:07:10Z",
+ "updated": "2026-11-28T22:23:57Z",
  "version": 1
 }
