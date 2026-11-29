@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
+   "kind": "Resolved after 26 min · Minor impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *GitHub Status* · Monitoring · Minor impact\n*Incident with Actions*\n🕒 29 Nov 2026, 09:12 IST\nAffected: Actions\nThe degradation affecting Actions has been mitigated. We are monitoring to ensure stability.\n<https://stspg.io/16fzv2z31r0q|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 26 min · Minor impact\n*Incident with Actions*\n🕒 29 Nov 2026, 09:18 IST\nAffected: Actions\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/16fzv2z31r0q|Read more>"
   },
   {
    "cat": "incidents",
@@ -539,6 +539,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-29T03:42:13Z",
+ "updated": "2026-11-29T03:48:17Z",
  "version": 1
 }
