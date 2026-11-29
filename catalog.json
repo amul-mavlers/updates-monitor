@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Availability issues affecting Workers AI Deepgram models*\n🕒 29 Nov 2026, 08:24 IST\nAffected: Workers AI\nWe are investigating an issue affecting the availability of Workers AI Deepgram models. The following models are currently unavailable or at risk of becoming unavailable: @cf/deepgram/nova-3 @cf/deepgram/aura-1…\n<https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 44 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 44 min · Minor impact\n*Elevated error rates on subset of R2 requests*\n🕒 29 Nov 2026, 04:38 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/l6xx47tc04v3|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 33 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 33 min · Minor impact\n*Increased HTTP 5xx Errors in Bangkok, Thailand region*\n🕒 28 Nov 2026, 20:37 IST\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/gi1o8ptw764t|Read more>"
   },
   {
    "cat": "incidents",
@@ -539,6 +539,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-28T23:08:07Z",
+ "updated": "2026-11-29T02:54:01Z",
  "version": 1
 }
