@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Incident with Actions*\n🕒 29 Nov 2026, 08:54 IST\nAffected: Actions\nWe are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.\n<https://stspg.io/16fzv2z31r0q|Read more>"
+   "text": "🟡 *GitHub Status* · Monitoring · Minor impact\n*Incident with Actions*\n🕒 29 Nov 2026, 09:12 IST\nAffected: Actions\nThe degradation affecting Actions has been mitigated. We are monitoring to ensure stability.\n<https://stspg.io/16fzv2z31r0q|Read more>"
   },
   {
    "cat": "incidents",
@@ -539,6 +539,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-29T03:24:47Z",
+ "updated": "2026-11-29T03:42:13Z",
  "version": 1
 }
