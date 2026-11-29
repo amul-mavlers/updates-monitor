@@ -2,6 +2,17 @@
  "cards": [
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "GitHub Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Incident with Actions*\n🕒 29 Nov 2026, 08:54 IST\nAffected: Actions\nWe are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.\n<https://stspg.io/16fzv2z31r0q|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 36 min · Minor impact",
    "live": true,
    "note": "",
@@ -13,25 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Resolved after 56 min · Critical impact",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after 56 min · Critical impact\n*Investigating degraded experiences across GitHub products*\n🕒 25 Nov 2026, 22:22 IST\nAffected: Git Operations, Webhooks, API Requests, Issues +4\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/5qj9j0p5g4cr|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
+   "kind": "Resolved after 30 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Availability issues affecting Workers AI Deepgram models*\n🕒 29 Nov 2026, 08:44 IST\nAffected: Workers AI\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 30 min · Minor impact\n*Availability issues affecting Workers AI Deepgram models*\n🕒 29 Nov 2026, 08:54 IST\nAffected: Workers AI\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb|Read more>"
   },
   {
    "cat": "incidents",
@@ -539,6 +539,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-29T03:14:22Z",
+ "updated": "2026-11-29T03:24:47Z",
  "version": 1
 }
