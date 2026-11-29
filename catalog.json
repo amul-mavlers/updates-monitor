@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Identified · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Availability issues affecting Workers AI Deepgram models*\n🕒 29 Nov 2026, 08:24 IST\nAffected: Workers AI\nWe are investigating an issue affecting the availability of Workers AI Deepgram models. The following models are currently unavailable or at risk of becoming unavailable: @cf/deepgram/nova-3 @cf/deepgram/aura-1…\n<https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb|Read more>"
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Availability issues affecting Workers AI Deepgram models*\n🕒 29 Nov 2026, 08:26 IST\nAffected: Workers AI\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb|Read more>"
   },
   {
    "cat": "incidents",
@@ -539,6 +539,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-29T02:54:01Z",
+ "updated": "2026-11-29T02:56:24Z",
  "version": 1
 }
