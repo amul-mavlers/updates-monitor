@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Availability issues affecting Workers AI Deepgram models*\n🕒 29 Nov 2026, 08:26 IST\nAffected: Workers AI\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Availability issues affecting Workers AI Deepgram models*\n🕒 29 Nov 2026, 08:44 IST\nAffected: Workers AI\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-29T02:56:24Z",
+ "updated": "2026-11-29T03:14:22Z",
  "version": 1
 }
