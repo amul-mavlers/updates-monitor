@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
+   "kind": "Resolved after 51 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*R2 elevated 500 errors*\n🕒 30 Nov 2026, 18:28 IST\nAffected: R2\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 51 min · Minor impact\n*R2 elevated 500 errors*\n🕒 30 Nov 2026, 18:52 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-30T12:58:00Z",
+ "updated": "2026-11-30T13:22:10Z",
  "version": 1
 }
