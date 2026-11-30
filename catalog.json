@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*R2 elevated 500 errors*\n🕒 30 Nov 2026, 18:00 IST\nAffected: R2\nCloudflare is investigating elevated rates of 500 errors in Europe, Africa, and Asia. We are working to understand the full impact and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 30 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 30 min · Minor impact\n*Availability issues affecting Workers AI Deepgram models*\n🕒 29 Nov 2026, 08:54 IST\nAffected: Workers AI\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 44 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 44 min · Minor impact\n*Elevated error rates on subset of R2 requests*\n🕒 29 Nov 2026, 04:38 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/l6xx47tc04v3|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-29T03:48:17Z",
+ "updated": "2026-11-30T12:30:21Z",
  "version": 1
 }
