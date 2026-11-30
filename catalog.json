@@ -45,6 +45,28 @@
    "text": "🟢 *Cloudflare Status* · Resolved after 51 min · Minor impact\n*R2 elevated 500 errors*\n🕒 30 Nov 2026, 18:52 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a|Read more>"
   },
   {
+   "cat": "incidents",
+   "kind": "Resolved after 1 h 43 min · Major impact",
+   "live": true,
+   "note": "",
+   "source": "Shopify Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Shopify Status* · Resolved after 1 h 43 min · Major impact\n*Errors at Online Store Checkout and Point Of Sale Checkout*\n🕒 24 Nov 2026, 01:07 IST\nAffected: Checkout\nBetween 17:40 UTC - 17:57 UTC , we experienced issues with completing checkouts on both the Online Store and Point of Sale. A fix was implemented at 17:57 UTC which resolved the issue. The monitoring period for this…\n<https://stspg.io/3hqwrkt6w96w|Read more>"
+  },
+  {
+   "cat": "incidents",
+   "kind": "Resolved after 33 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Shopify Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Shopify Status* · Resolved after 33 min · Minor impact\n*Shop Pay unavailable*\n🕒 25 Jun 2025, 05:00 IST\nAffected: Checkout\nThis incident has been resolved.\n<https://stspg.io/1nx1vcvd553l|Read more>"
+  },
+  {
    "cat": "news",
    "kind": "New post",
    "live": true,
