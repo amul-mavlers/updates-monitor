@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Workers API errors during script uploads*\n🕒 1 Dec 2026, 05:01 IST\nAffected: Workers, Dashboard, API\nCloudflare is investigating an increased rate of errors when uploading Workers scripts. Deployments through the Workers API, Wrangler, and the dashboard may fail or time out. Workers that are already deployed are not…\n<https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 7 h 48 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 7 h 48 min · Minor impact\n*Network Performance Issues in Paris, France*\n🕒 30 Nov 2026, 23:34 IST\nCloudflare investigated issues with network performance in Paris, France. We worked to analyse and mitigate this problem.\n<https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 8 h 8 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 8 h 8 min · Minor impact\n*R2 elevated 500 errors*\n🕒 30 Nov 2026, 19:38 IST\nAffected: R2\nCloudflare has resolved an issue that caused elevated rates of 500 errors in South Asia on 30 November from 06:00 to 12:41 UTC. Services have returned to normal operation during this time.\n<https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-30T18:04:58Z",
+ "updated": "2026-11-30T23:31:16Z",
  "version": 1
 }
