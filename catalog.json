@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Identified · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*R2 elevated 500 errors*\n🕒 30 Nov 2026, 18:00 IST\nAffected: R2\nCloudflare is investigating elevated rates of 500 errors in Europe, Africa, and Asia. We are working to understand the full impact and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a|Read more>"
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*R2 elevated 500 errors*\n🕒 30 Nov 2026, 18:13 IST\nAffected: R2\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-11-30T12:30:21Z",
+ "updated": "2026-11-30T12:43:04Z",
  "version": 1
 }
