@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Major impact\n*Increased latency for GitHub notifications*\n🕒 2 Dec 2026, 03:00 IST\nWe’re investigating increased latency affecting GitHub notifications. We’ll share updates as we learn more.\n<https://stspg.io/y5qt5d0rtsxh|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Major impact\n*Increased latency for GitHub notifications*\n🕒 2 Dec 2026, 03:37 IST\nWe’re continuing to investigate increased latency affecting GitHub notifications. Updates will be provided as we learn more.\n<https://stspg.io/y5qt5d0rtsxh|Read more>"
   },
   {
    "cat": "incidents",
@@ -251,7 +251,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Test Tool Approval Flows in the Laravel AI SDK*\n🕒 1 Dec 2026, 09:02 IST\nLaravel AI SDK 1.4 lets Agent::fake() resume paused tool approvals, so you can test approve, reject, and edit decisions without calling a provider. The post Test Tool Approval Flows in the Laravel AI SDK appeared first…\n<https://laravel-news.com/laravel-ai-test-tool-approvals?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Laravel Rust: A New Rust Web Framework From Laravel*\n🕒 2 Dec 2026, 01:50 IST\nLaravel Rust is a new open-source web framework for Rust with routing, models, auth, queues, and Inertia support, compiled into a single binary. The post Laravel Rust: A New Rust Web Framework From Laravel appeared…\n<https://laravel-news.com/laravel-rust?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -262,7 +262,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Cutting Laravel News' Laravel Cloud Bill Nearly in Half*\n🕒 30 Nov 2026, 19:14 IST\nLaravel Cloud makes overprovisioning easy. Here's how Laravel News right-sized its compute, database, and cache and cut its bill nearly in half. The post Cutting Laravel News' Laravel Cloud Bill Nearly in Half appeared…\n<https://laravel-news.com/laravel-cloud-bill-savings?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Laravel Converse and Agent Kit for Chat Bots and AI Agents*\n🕒 2 Dec 2026, 01:48 IST\nLaravel Converse is a new first-party package for chat bots in Slack, Telegram, GitHub, and web chat. Agent Kit is a starter kit for AI agents. The post Laravel Converse and Agent Kit for Chat Bots and AI Agents…\n<https://laravel-news.com/laravel-converse-agent-kit?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T21:30:12Z",
+ "updated": "2026-12-01T22:07:58Z",
  "version": 1
 }
