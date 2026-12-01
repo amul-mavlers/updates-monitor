@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Major impact",
+   "kind": "Resolved after 1 h 45 min · Major impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Major impact\n*Increased latency for GitHub notifications*\n🕒 2 Dec 2026, 04:21 IST\nWe identified the source of increased GitHub notifications latency and are implementing a mitigation. We will provide another update as more progress is available.\n<https://stspg.io/y5qt5d0rtsxh|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 1 h 45 min · Major impact\n*Increased latency for GitHub notifications*\n🕒 2 Dec 2026, 04:42 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/y5qt5d0rtsxh|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T22:51:24Z",
+ "updated": "2026-12-01T23:12:41Z",
  "version": 1
 }
