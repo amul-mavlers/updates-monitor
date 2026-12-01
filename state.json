@@ -1,5 +1,6 @@
 {
   "GitHub Status": [
+    "q0dkk20h8d4g|2026-12-01T16:59:04.772Z",
     "q0dkk20h8d4g|2026-12-01T16:32:51.812Z",
     "q0dkk20h8d4g|2026-12-01T16:18:02.353Z",
     "0fj57jwq889s|2026-11-29T03:48:17.022Z",
@@ -1767,6 +1768,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone",
     "https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true",
     "https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs",
     "https://shopify.dev/changelog/show-image-swatches-for-product-options-in-the-catalog-api",

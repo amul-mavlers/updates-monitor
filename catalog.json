@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Resolved after 41 min · Minor impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Temporary degradation of Copilot Connectors (Preview)*\n🕒 1 Dec 2026, 22:02 IST\nUsers may experience errors when using Copilot Connectors (in public preview). We are investigating issues with an upstream provider and exploring paths to mitigation.\n<https://stspg.io/g5s9k33j80fq|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 41 min · Minor impact\n*Temporary degradation of Copilot Connectors (Preview)*\n🕒 1 Dec 2026, 22:29 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/g5s9k33j80fq|Read more>"
   },
   {
    "cat": "incidents",
@@ -207,18 +207,18 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Storefront API 2027-01: ask storeAvailability for physical storefronts with physicalStorefront: true*\n🕒 27 Nov 2026, 22:30 IST\nStorefront API version 2027-01 lets you ask ProductVariant.storeAvailability for walk-in storefront locations with a new physicalStorefront argument, without changing existing pickup behavior. Apps that query…\n<https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*displayName no longer exposes unapproved email or phone*\n🕒 1 Dec 2026, 22:30 IST\nOn every API version, the displayName field no longer falls back to a customer's email address or phone number unless your app has access to that data. If a customer has no name and your app can't read their email or…\n<https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "Changelog",
    "live": true,
    "note": "",
    "source": "Shopify Changelog",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*eventBridgeServerPixelUpdate and pubSubServerPixelUpdate now require user access to the app*\n🕒 20 Nov 2026, 22:30 IST\nStarting November 20, 2026, the eventBridgeServerPixelUpdate and pubSubServerPixelUpdate mutations reject online access tokens for users who don't have access to the app. The change applies to all GraphQL Admin API…\n<https://shopify.dev/changelog/eventbridgeserverpixelupdate-and-pubsubserverpixelupdate-now-require-user-access-to-the-app|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Storefront API 2027-01: ask storeAvailability for physical storefronts with physicalStorefront: true*\n🕒 27 Nov 2026, 22:30 IST\nStorefront API version 2027-01 lets you ask ProductVariant.storeAvailability for walk-in storefront locations with a new physicalStorefront argument, without changing existing pickup behavior. Apps that query…\n<https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T16:32:51Z",
+ "updated": "2026-12-01T17:00:00Z",
  "version": 1
 }
