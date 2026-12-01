@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Workers API Availabiity*\n🕒 2 Dec 2026, 01:50 IST\nAffected: Workers\nCloudflare is investigating issues when interacting with Workers API and Workers configuration in the dashboard. Workers that are already running in production are not affected. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/24in41ymi5yy|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 52 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 52 min · Minor impact\n*Network Performance Issues in Eastern North America*\n🕒 1 Dec 2026, 23:26 IST\nAffected: Network\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 25 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 25 min · Minor impact\n*Cloudflare Dashboard and API errors*\n🕒 1 Dec 2026, 19:41 IST\nAffected: Dashboard, API\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T19:38:29Z",
+ "updated": "2026-12-01T20:20:01Z",
  "version": 1
 }
