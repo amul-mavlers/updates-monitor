@@ -2,6 +2,17 @@
  "cards": [
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "GitHub Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Intermittent Issues with Release Downloads*\n🕒 2 Dec 2026, 00:17 IST\nCustomers may experience intermittent 618 response codes when fetching release assets. We’re investigating root cause and potential mitigations.\n<https://stspg.io/f3bpwqxlk6tb|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 41 min · Minor impact",
    "live": true,
    "note": "",
@@ -10,17 +21,6 @@
     "Downtime"
    ],
    "text": "🟢 *GitHub Status* · Resolved after 41 min · Minor impact\n*Temporary degradation of Copilot Connectors (Preview)*\n🕒 1 Dec 2026, 22:29 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/g5s9k33j80fq|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 26 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after 26 min · Minor impact\n*Incident with Actions*\n🕒 29 Nov 2026, 09:18 IST\nAffected: Actions\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/16fzv2z31r0q|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T18:23:22Z",
+ "updated": "2026-12-01T18:47:59Z",
  "version": 1
 }
