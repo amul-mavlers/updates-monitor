@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Major impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Major impact\n*Elevated errors for R2 uploads in Eastern North America*\n🕒 2 Dec 2026, 05:24 IST\nAffected: R2\nCloudflare is investigating an increase in errors for Cloudflare R2. Some requests to write objects (for example PutObject and UploadPart) to buckets located in Eastern North America are failing with HTTP 500 or 503…\n<https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 9 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 9 min · Minor impact\n*Cloudflare Workers API Availabiity*\n🕒 2 Dec 2026, 01:59 IST\nAffected: Workers\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/24in41ymi5yy|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 52 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 52 min · Minor impact\n*Network Performance Issues in Eastern North America*\n🕒 1 Dec 2026, 23:26 IST\nAffected: Network\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T23:12:41Z",
+ "updated": "2026-12-01T23:54:28Z",
  "version": 1
 }
