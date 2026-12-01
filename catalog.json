@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Identified · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Network Performance Issues in Eastern North America*\n🕒 1 Dec 2026, 22:33 IST\nAffected: Network\nCloudflare is investigating issues with network performance in the Eastern North America. We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv|Read more>"
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Network Performance Issues in Eastern North America*\n🕒 1 Dec 2026, 22:49 IST\nAffected: Network\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T17:03:23Z",
+ "updated": "2026-12-01T17:19:59Z",
  "version": 1
 }
