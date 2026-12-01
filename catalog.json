@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 25 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 25 min · Minor impact\n*Cloudflare Dashboard and API errors*\n🕒 1 Dec 2026, 19:41 IST\nAffected: Dashboard, API\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 11 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 11 min · Minor impact\n*Cloudflare Analytics API Increased Latency*\n🕒 1 Dec 2026, 19:33 IST\nAffected: Analytics\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Cloudflare Dashboard and API errors*\n🕒 1 Dec 2026, 19:30 IST\nAffected: Dashboard, API\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T14:03:57Z",
+ "updated": "2026-12-01T14:11:55Z",
  "version": 1
 }
