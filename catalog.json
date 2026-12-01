@@ -287,15 +287,15 @@
    "text": "🆕 *Node.js Blog* · Node.js\n*Node.js 26.14.0 (LTS)*\n🕒 1 Dec 2026, 04:38 IST\n<https://nodejs.org/en/blog/release/v26.14.0|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "Security blog",
    "live": true,
    "note": "",
    "source": "Patchstack",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack*\n🕒 27 Nov 2026, 19:18 IST\nThis blog post covers a Critical unauthenticated remote code execution vulnerability in the WP Rocket caching plugin for WordPress. Patchstack has deployed a mitigation rule to protect against exploitation of this…\n<https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Introducing Patchstack for AI-built applications*\n🕒 1 Dec 2026, 15:55 IST\nWhen we founded Patchstack, we always had the ambition to go beyond WordPress. Over the years, we’ve covered Drupal, Joomla and explored many different frameworks. In doing so, we were constantly reminded of just how…\n<https://patchstack.com/articles/introducing-patchstack-for-ai-built-applications/|Read more>"
   },
   {
    "cat": "security",
@@ -306,7 +306,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*PHP’s November 2026 Security Release: What Reaches WordPress*\n🕒 19 Nov 2026, 20:52 IST\nPHP 8.5.13, 8.4.28, 8.3.37 and 8.2.36 came out on 19 November 2026. Together they fix 18 CVEs, seven of which are rated Critical at CVSS 9.2. The pre-announcement a day earlier said the critical issues “require either…\n<https://patchstack.com/articles/php-november-2026-security-release-wordpress/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack*\n🕒 27 Nov 2026, 19:18 IST\nThis blog post covers a Critical unauthenticated remote code execution vulnerability in the WP Rocket caching plugin for WordPress. Patchstack has deployed a mitigation rule to protect against exploitation of this…\n<https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T02:24:51Z",
+ "updated": "2026-12-01T10:25:48Z",
  "version": 1
 }
