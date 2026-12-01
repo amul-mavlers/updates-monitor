@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Identified · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Cloudflare Dashboard and API errors*\n🕒 1 Dec 2026, 19:17 IST\nAffected: Dashboard, API\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 2 h 24 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 2 h 24 min · Minor impact\n*Network Performance Issues in Seoul, South Korea*\n🕒 1 Dec 2026, 07:54 IST\nAffected: Seoul, South Korea - (ICN)\nBetween 2026-12-01 00:00 UTC and 2026-12-01 02:06 UTC, customers may have experienced increased latency for traffic connectivity to Seoul, South Korea. This issue is now resolved\n<https://www.cloudflarestatus.com/incidents/16xh271yzdvu|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 16 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 16 min · Minor impact\n*Cloudflare Workers API errors during script uploads*\n🕒 1 Dec 2026, 05:17 IST\nAffected: Workers, Dashboard, API\nThis incident has been resolved. Between 23:14 and 23:25 UTC, some Workers script uploads failed or timed out. Workers that were already deployed were not affected. Uploads that failed during this window can be retried.\n<https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T10:25:48Z",
+ "updated": "2026-12-01T13:47:04Z",
  "version": 1
 }
