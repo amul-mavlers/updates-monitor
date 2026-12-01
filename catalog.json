@@ -75,17 +75,6 @@
    "spaces": [
     "WordPress & PHP"
    ],
-   "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 Release Candidate 4*\n🕒 1 Dec 2026, 21:02 IST\nThis version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it’s recommended to evaluate RC4 on…\n<https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "New post",
-   "live": true,
-   "note": "",
-   "source": "WordPress News",
-   "spaces": [
-    "WordPress & PHP"
-   ],
    "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 Release Candidate 3*\n🕒 24 Nov 2026, 21:23 IST\nRelease Candidate 3 (“RC3”) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on…\n<https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/|Read more>"
   },
   {
@@ -109,6 +98,17 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *WordPress News* · New post\n*Global Partners Across the Third Quarter of the 2026*\n🕒 20 Nov 2026, 22:47 IST\nFrom July through September 2026, the WordPress Community organized 39 events with the financial support of the project’s five Global Partners: Jetpack, WordPress.com, WooCommerce, Bluehost, and Hostinger. From a small…\n<https://wordpress.org/news/2026/11/global-partners-third-quarter-2026/|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "New post",
+   "live": true,
+   "note": "",
+   "source": "WordPress News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
+   "text": "🆕 *WordPress News* · New post\n*WordPress Credits Boost Translation*\n🕒 20 Nov 2026, 19:18 IST\nContributors to the Costa Rican Spanish locale are making WordPress more accessible to Spanish-speaking communities in Costa Rica. Students from local schools and universities have joined the Polyglots team, helping…\n<https://wordpress.org/news/2026/11/wp-credits-boost-translation/|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T15:32:06Z",
+ "updated": "2026-12-01T14:11:55Z",
  "version": 1
 }
