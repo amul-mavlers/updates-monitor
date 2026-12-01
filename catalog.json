@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Intermittent Issues with Release Downloads*\n🕒 2 Dec 2026, 00:49 IST\nWe have a mitigation in place and are monitoring for full recovery for release download success rate.\n<https://stspg.io/f3bpwqxlk6tb|Read more>"
+   "text": "🟡 *GitHub Status* · Monitoring · Minor impact\n*Intermittent Issues with Release Downloads*\n🕒 2 Dec 2026, 01:08 IST\nThe degradation has been mitigated. We are monitoring to ensure stability.\n<https://stspg.io/f3bpwqxlk6tb|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T19:19:41Z",
+ "updated": "2026-12-01T19:38:29Z",
  "version": 1
 }
