@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Analytics API Increased Latency*\n🕒 1 Dec 2026, 19:22 IST\nAffected: Analytics\nCloudflare is investigating an increased latency when interacting Analytics API, this can also affect availability. We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Identified · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Cloudflare Dashboard and API errors*\n🕒 1 Dec 2026, 19:17 IST\nAffected: Dashboard, API\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 2 h 24 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 2 h 24 min · Minor impact\n*Network Performance Issues in Seoul, South Korea*\n🕒 1 Dec 2026, 07:54 IST\nAffected: Seoul, South Korea - (ICN)\nBetween 2026-12-01 00:00 UTC and 2026-12-01 02:06 UTC, customers may have experienced increased latency for traffic connectivity to Seoul, South Korea. This issue is now resolved\n<https://www.cloudflarestatus.com/incidents/16xh271yzdvu|Read more>"
   },
   {
    "cat": "incidents",
@@ -251,7 +251,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Cutting Laravel News' Laravel Cloud Bill Nearly in Half*\n🕒 30 Nov 2026, 19:14 IST\nLaravel Cloud makes overprovisioning easy. Here's how Laravel News right-sized its compute, database, and cache and cut its bill nearly in half. The post Cutting Laravel News' Laravel Cloud Bill Nearly in Half appeared…\n<https://laravel-news.com/laravel-cloud-bill-savings?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Test Tool Approval Flows in the Laravel AI SDK*\n🕒 1 Dec 2026, 09:02 IST\nLaravel AI SDK 1.4 lets Agent::fake() resume paused tool approvals, so you can test approve, reject, and edit decisions without calling a provider. The post Test Tool Approval Flows in the Laravel AI SDK appeared first…\n<https://laravel-news.com/laravel-ai-test-tool-approvals?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -262,7 +262,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Inertia UI Notifications: Toasts and a Laravel Inbox*\n🕒 30 Nov 2026, 01:19 IST\nInertia UI Notifications adds toast messages, a notification inbox, web push, and user preferences to Laravel apps using Inertia.js with Vue or React. The post Inertia UI Notifications: Toasts and a Laravel Inbox…\n<https://laravel-news.com/inertia-ui-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Cutting Laravel News' Laravel Cloud Bill Nearly in Half*\n🕒 30 Nov 2026, 19:14 IST\nLaravel Cloud makes overprovisioning easy. Here's how Laravel News right-sized its compute, database, and cache and cut its bill nearly in half. The post Cutting Laravel News' Laravel Cloud Bill Nearly in Half appeared…\n<https://laravel-news.com/laravel-cloud-bill-savings?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-01T13:47:04Z",
+ "updated": "2026-12-01T13:52:54Z",
  "version": 1
 }
