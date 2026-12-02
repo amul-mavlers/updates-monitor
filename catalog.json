@@ -295,18 +295,18 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Introducing Patchstack for AI-built applications*\n🕒 1 Dec 2026, 15:55 IST\nWhen we founded Patchstack, we always had the ambition to go beyond WordPress. Over the years, we’ve covered Drupal, Joomla and explored many different frameworks. In doing so, we were constantly reminded of just how…\n<https://patchstack.com/articles/introducing-patchstack-for-ai-built-applications/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Bring a friend, get up to $50: the new Patchstack referral program*\n🕒 2 Dec 2026, 20:38 IST\nYour friends ship apps too. Some of them even read their dependencies. Here’s how to get paid for introducing the rest to us. The short version Up to $50 for them. Up to $50 for you. 0 forms. Every Patchstack account…\n<https://patchstack.com/articles/patchstack-referral-program-intro/|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "Security blog",
    "live": true,
    "note": "",
    "source": "Patchstack",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack*\n🕒 27 Nov 2026, 19:18 IST\nThis blog post covers a Critical unauthenticated remote code execution vulnerability in the WP Rocket caching plugin for WordPress. Patchstack has deployed a mitigation rule to protect against exploitation of this…\n<https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Introducing Patchstack for AI-built applications*\n🕒 1 Dec 2026, 15:55 IST\nWhen we founded Patchstack, we always had the ambition to go beyond WordPress. Over the years, we’ve covered Drupal, Joomla and explored many different frameworks. In doing so, we were constantly reminded of just how…\n<https://patchstack.com/articles/introducing-patchstack-for-ai-built-applications/|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T12:53:24Z",
+ "updated": "2026-12-02T15:08:14Z",
  "version": 1
 }
