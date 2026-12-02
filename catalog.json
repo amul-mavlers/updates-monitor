@@ -265,15 +265,15 @@
    "text": "🆕 *Laravel News* · Laravel\n*Laravel Converse and Agent Kit for Chat Bots and AI Agents*\n🕒 2 Dec 2026, 01:48 IST\nLaravel Converse is a new first-party package for chat bots in Slack, Telegram, GitHub, and web chat. Agent Kit is a starter kit for AI agents. The post Laravel Converse and Agent Kit for Chat Bots and AI Agents…\n<https://laravel-news.com/laravel-converse-agent-kit?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Node.js",
    "live": true,
    "note": "",
    "source": "Node.js Blog",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Node.js Blog* · Node.js\n*Node.js 24.23.0 (LTS)*\n🕒 1 Dec 2026, 04:38 IST\n<https://nodejs.org/en/blog/release/v24.23.0|Read more>"
+   "text": "🆕 *Node.js Blog* · Node.js\n*Wednesday, December 9, 2026 Security Releases*\n🕒 2 Dec 2026, 17:30 IST\n<https://nodejs.org/en/blog/vulnerability/december-2026-security-releases|Read more>"
   },
   {
    "cat": "news",
@@ -284,7 +284,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Node.js Blog* · Node.js\n*Node.js 26.14.0 (LTS)*\n🕒 1 Dec 2026, 04:38 IST\n<https://nodejs.org/en/blog/release/v26.14.0|Read more>"
+   "text": "🆕 *Node.js Blog* · Node.js\n*Node.js 24.23.0 (LTS)*\n🕒 1 Dec 2026, 04:38 IST\n<https://nodejs.org/en/blog/release/v24.23.0|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T09:01:12Z",
+ "updated": "2026-12-02T12:00:00Z",
  "version": 1
 }
