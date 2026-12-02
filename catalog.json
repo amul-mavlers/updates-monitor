@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Monitoring · Critical impact",
+   "kind": "Investigating · Critical impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *GitHub Status* · Monitoring · Critical impact\n*Incident with Webhooks and Actions*\n🕒 3 Dec 2026, 00:42 IST\nAffected: Webhooks, Issues, Pull Requests, Actions\nThe degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability.\n<https://stspg.io/1vhl5mtky7g3|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Incident with Webhooks and Actions*\n🕒 3 Dec 2026, 00:55 IST\nAffected: Webhooks, Issues, Pull Requests, Actions\nMost affected services have recovered, including GitHub Actions, webhooks, code scanning, Issues, Projects, pull requests and dashboards. Notifications are still impacted and we are actively working on recovery. Some…\n<https://stspg.io/1vhl5mtky7g3|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T19:12:37Z",
+ "updated": "2026-12-02T19:25:31Z",
  "version": 1
 }
