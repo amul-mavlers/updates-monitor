@@ -2,6 +2,17 @@
  "cards": [
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "GitHub Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 03:54 IST\nWe are investigating reports of impacted performance for some GitHub services.\n<https://stspg.io/y9p49lzj0f3f|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 4 h 25 min · Critical impact",
    "live": true,
    "note": "",
@@ -10,17 +21,6 @@
     "Downtime"
    ],
    "text": "🟢 *GitHub Status* · Resolved after 4 h 25 min · Critical impact\n*Incident with Webhooks and Actions*\n🕒 3 Dec 2026, 02:21 IST\nAffected: Webhooks, Issues, Pull Requests, Actions\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/1vhl5mtky7g3|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 15 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after 15 min · Minor impact\n*Disruption with some GitHub services*\n🕒 2 Dec 2026, 18:23 IST\nAffected: Copilot AI Model Providers\nOn December 2, 2026, between 12:18 UTC and 12:34 UTC, we experienced elevated error rates affecting requests to the MAI-Code-2 model, resulting in intermittent request failures for some GitHub Copilot users. Our…\n<https://stspg.io/pf9wn8kj0jh1|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T22:00:00Z",
+ "updated": "2026-12-02T22:24:24Z",
  "version": 1
 }
