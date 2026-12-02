@@ -221,15 +221,15 @@
    "text": "🆕 *Shopify Changelog* · Changelog\n*Storefront API cart delivery groups now include pickup*\n🕒 2 Dec 2026, 22:30 IST\nStarting December 7, 2026, carts in all Storefront API versions can return more than one delivery group, including pickup groups. Previously, cart.deliveryGroups only returned shipping groups. What changed Ship and…\n<https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "WooCommerce",
    "live": true,
    "note": "",
    "source": "WooCommerce Dev",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4: What’s coming for developers*\n🕒 2 Dec 2026, 00:33 IST\nWooCommerce 11.4 is coming soon with new AI readiness features and storefront improvements. Review the highlights, test the beta, and share feedback before the final release.\n<https://developer.woocommerce.com/2026/12/01/woocommerce-11-4-pre-release/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Security fix for Square for WooCommerce: update to 5.5.4 or 5.4.4*\n🕒 3 Dec 2026, 02:16 IST\nUpdate Square for WooCommerce to 5.5.4 or 5.4.4 for an important security fix.\n<https://developer.woocommerce.com/2026/12/02/security-fix-square/|Read more>"
   },
   {
    "cat": "news",
@@ -240,7 +240,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*MPN support in WooCommerce 11.4*\n🕒 1 Dec 2026, 23:53 IST\nWooCommerce 11.4 adds native MPN support; developers should update integrations, fields, metadata handling, structured data, migrations, and compatibility testing before upgrading.\n<https://developer.woocommerce.com/2026/12/01/mpn-in-woocommerce-11-4/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4: What’s coming for developers*\n🕒 2 Dec 2026, 00:33 IST\nWooCommerce 11.4 is coming soon with new AI readiness features and storefront improvements. Review the highlights, test the beta, and share feedback before the final release.\n<https://developer.woocommerce.com/2026/12/01/woocommerce-11-4-pre-release/|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T20:31:19Z",
+ "updated": "2026-12-02T20:46:27Z",
  "version": 1
 }
