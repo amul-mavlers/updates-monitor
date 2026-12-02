@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *GitHub Status* · Resolved after 15 min · Minor impact\n*Disruption with some GitHub services*\n🕒 2 Dec 2026, 18:23 IST\nAffected: Copilot AI Model Providers\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/pf9wn8kj0jh1|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 15 min · Minor impact\n*Disruption with some GitHub services*\n🕒 2 Dec 2026, 18:23 IST\nAffected: Copilot AI Model Providers\nOn December 2, 2026, we experienced elevated error rates affecting requests to the MAI-Code-2 model, resulting in intermittent request failures for some GitHub Copilot users. Our investigation identified elevated error…\n<https://stspg.io/pf9wn8kj0jh1|Read more>"
   },
   {
    "cat": "incidents",
