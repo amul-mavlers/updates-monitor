@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Identified · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Network Performance Issues in Istanbul, Turkey*\n🕒 2 Dec 2026, 12:22 IST\nAffected: Istanbul, Turkey - (IST)\nCloudflare is investigating issues with Network Performance in Istanbul, Turkey (IST). We are working to analyze and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv|Read more>"
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Network Performance Issues in Istanbul, Turkey*\n🕒 2 Dec 2026, 12:48 IST\nAffected: Istanbul, Turkey - (IST)\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T06:52:47Z",
+ "updated": "2026-12-02T07:18:45Z",
  "version": 1
 }
