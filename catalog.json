@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Incident with Webhooks and Actions*\n🕒 3 Dec 2026, 00:55 IST\nAffected: Webhooks, Issues, Pull Requests, Actions\nMost affected services have recovered, including GitHub Actions, webhooks, code scanning, Issues, Projects, pull requests and dashboards. Notifications are still impacted and we are actively working on recovery. Some…\n<https://stspg.io/1vhl5mtky7g3|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Incident with Webhooks and Actions*\n🕒 3 Dec 2026, 01:22 IST\nAffected: Webhooks, Issues, Pull Requests, Actions\nGitHub Actions has fully recovered, and most other affected services are recovering. Notifications are still delayed, and we are gradually restoring notification processing. Some workflow-triggering events from earlier…\n<https://stspg.io/1vhl5mtky7g3|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T19:48:04Z",
+ "updated": "2026-12-02T19:52:27Z",
  "version": 1
 }
