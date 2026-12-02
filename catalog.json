@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Disruption with some GitHub services*\n🕒 2 Dec 2026, 18:07 IST\nWe are investigating reports of impacted performance for some GitHub services.\n<https://stspg.io/pf9wn8kj0jh1|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Disruption with some GitHub services*\n🕒 2 Dec 2026, 18:16 IST\nAffected: Copilot AI Model Providers\nCopilot AI Model Providers is experiencing degraded performance. We are continuing to investigate.\n<https://stspg.io/pf9wn8kj0jh1|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T12:37:44Z",
+ "updated": "2026-12-02T12:46:58Z",
  "version": 1
 }
