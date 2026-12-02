@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Investigating · Major impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Incident with Webhooks and Actions*\n🕒 2 Dec 2026, 21:59 IST\nAffected: Webhooks, Actions\nWe are investigating delays with Webhooks and Actions workflows.\n<https://stspg.io/1vhl5mtky7g3|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Major impact\n*Incident with Webhooks and Actions*\n🕒 2 Dec 2026, 22:04 IST\nAffected: Webhooks, Actions\nActions is experiencing degraded availability. We are continuing to investigate.\n<https://stspg.io/1vhl5mtky7g3|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T16:29:48Z",
+ "updated": "2026-12-02T16:34:26Z",
  "version": 1
 }
