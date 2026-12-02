@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Monitoring · Major impact",
+   "kind": "Resolved after 2 h 19 min · Major impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Major impact\n*Elevated errors for R2 uploads in Eastern North America*\n🕒 2 Dec 2026, 06:59 IST\nAffected: R2\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 2 h 19 min · Major impact\n*Elevated errors for R2 uploads in Eastern North America*\n🕒 2 Dec 2026, 07:44 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T01:29:41Z",
+ "updated": "2026-12-02T02:14:22Z",
  "version": 1
 }
