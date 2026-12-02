@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Incident with Webhooks and Actions*\n🕒 2 Dec 2026, 22:25 IST\nAffected: Webhooks, Issues, Actions\nIssues is experiencing degraded performance. We are continuing to investigate.\n<https://stspg.io/1vhl5mtky7g3|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Incident with Webhooks and Actions*\n🕒 2 Dec 2026, 22:32 IST\nAffected: Webhooks, Issues, Actions\nWe are experiencing degraded performance for GitHub Actions and Notifications, and delays for webhooks, code scanning, Projects, and fine-grained personal access token creation. Some Actions workflow runs may be…\n<https://stspg.io/1vhl5mtky7g3|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T17:00:00Z",
+ "updated": "2026-12-02T17:02:06Z",
  "version": 1
 }
