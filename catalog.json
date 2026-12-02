@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 20 h 26 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 20 h 26 min · Minor impact\n*Cloudflare Pages and Workers Builds Outage*\n🕒 3 Dec 2026, 04:16 IST\nAffected: Pages, Workers Builds\nBetween 02:20 UTC and 02:30 UTC, Cloudflare Pages and Workers Builds experienced a brief disruption due to an internal system error affecting webhook delivery and routing. Our team deployed a fix and restarted the…\n<https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Network Performance Issues in Dallas–Fort Worth*\n🕒 3 Dec 2026, 01:18 IST\nAffected: Network\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/90i6uc320kvj|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 2 h 8 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 2 h 8 min · Minor impact\n*Network Performance Issues in Istanbul, Turkey*\n🕒 2 Dec 2026, 14:31 IST\nAffected: Istanbul, Turkey - (IST)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T22:25:05Z",
+ "updated": "2026-12-02T22:46:05Z",
  "version": 1
 }
