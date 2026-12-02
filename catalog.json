@@ -2,6 +2,17 @@
  "cards": [
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "GitHub Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Disruption with some GitHub services*\n🕒 2 Dec 2026, 18:07 IST\nWe are investigating reports of impacted performance for some GitHub services.\n<https://stspg.io/pf9wn8kj0jh1|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 45 min · Major impact",
    "live": true,
    "note": "",
@@ -10,17 +21,6 @@
     "Downtime"
    ],
    "text": "🟢 *GitHub Status* · Resolved after 1 h 45 min · Major impact\n*Increased latency for GitHub notifications*\n🕒 2 Dec 2026, 04:42 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/y5qt5d0rtsxh|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 1 h 40 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after 1 h 40 min · Minor impact\n*Intermittent Issues with Release Downloads*\n🕒 2 Dec 2026, 01:57 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/f3bpwqxlk6tb|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T12:00:00Z",
+ "updated": "2026-12-02T12:37:44Z",
  "version": 1
 }
