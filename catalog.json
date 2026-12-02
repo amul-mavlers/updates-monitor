@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Incident with Webhooks and Actions*\n🕒 2 Dec 2026, 22:20 IST\nAffected: Webhooks, Actions\nActions is experiencing degraded availability. We are continuing to investigate.\n<https://stspg.io/1vhl5mtky7g3|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Incident with Webhooks and Actions*\n🕒 2 Dec 2026, 22:25 IST\nAffected: Webhooks, Issues, Actions\nIssues is experiencing degraded performance. We are continuing to investigate.\n<https://stspg.io/1vhl5mtky7g3|Read more>"
   },
   {
    "cat": "incidents",
@@ -207,7 +207,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*displayName no longer exposes unapproved email or phone*\n🕒 1 Dec 2026, 22:30 IST\nOn every API version, the displayName field no longer falls back to a customer's email address or phone number unless your app has access to that data. If a customer has no name and your app can't read their email or…\n<https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Storefront API cart delivery groups now include pickup*\n🕒 2 Dec 2026, 22:30 IST\nStarting December 7, 2026, carts in all Storefront API versions can return more than one delivery group, including pickup groups. Previously, cart.deliveryGroups only returned shipping groups. What changed Ship and…\n<https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group|Read more>"
   },
   {
    "cat": "news",
@@ -218,7 +218,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Storefront API 2027-01: ask storeAvailability for physical storefronts with physicalStorefront: true*\n🕒 27 Nov 2026, 22:30 IST\nStorefront API version 2027-01 lets you ask ProductVariant.storeAvailability for walk-in storefront locations with a new physicalStorefront argument, without changing existing pickup behavior. Apps that query…\n<https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Shop update webhooks now include market-driven shipping status*\n🕒 2 Dec 2026, 22:30 IST\n<https://shopify.dev/changelog/shop-update-webhooks-now-include-market-driven-shipping-status|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T16:50:17Z",
+ "updated": "2026-12-02T17:00:00Z",
  "version": 1
 }

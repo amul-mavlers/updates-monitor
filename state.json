@@ -1,5 +1,6 @@
 {
   "GitHub Status": [
+    "121bhnw0ptrb|2026-12-02T16:55:35.505Z",
     "121bhnw0ptrb|2026-12-02T16:50:17.802Z",
     "121bhnw0ptrb|2026-12-02T16:34:26.747Z",
     "121bhnw0ptrb|2026-12-02T16:29:48.809Z",
@@ -1795,6 +1796,8 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group",
+    "https://shopify.dev/changelog/shop-update-webhooks-now-include-market-driven-shipping-status",
     "https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone",
     "https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true",
     "https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs",
