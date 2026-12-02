@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Resolved after 42 min · Minor impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 04:21 IST\nWe are continuing to process the backlog and will provide another update within 30 minutes.\n<https://stspg.io/y9p49lzj0f3f|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 42 min · Minor impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 04:36 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/y9p49lzj0f3f|Read more>"
   },
   {
    "cat": "incidents",
@@ -31,7 +31,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 20 h 26 min · Minor impact\n*Cloudflare Pages and Workers Builds Outage*\n🕒 3 Dec 2026, 04:16 IST\nAffected: Pages, Workers Builds\nBetween 02:20 UTC and 02:30 UTC, Cloudflare Pages and Workers Builds experienced a brief disruption due to an internal system error affecting webhook delivery and routing. Our team deployed a fix and restarted the…\n<https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 20 h 26 min · Minor impact\n*Cloudflare Pages and Workers Builds Outage*\n🕒 3 Dec 2026, 04:16 IST\nAffected: Pages, Workers Builds\nBetween 02:20 UTC and 02:30 UTC, Cloudflare Pages and Workers Builds experienced a brief disruption due to an internal system failure which prevented webhooks from triggering builds. Our team restarted the affected…\n<https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T22:51:31Z",
+ "updated": "2026-12-02T23:06:36Z",
  "version": 1
 }
