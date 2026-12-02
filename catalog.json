@@ -207,7 +207,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*marketUpdate now honours enabled: false for condition-backed markets for every API version*\n🕒 3 Dec 2026, 01:10 IST\nThe Admin GraphQL API’s marketUpdate mutation now sets the status of markets that use conditions to DRAFT when you supply enabled: false without status. This is a breaking bug fix: apps using this input should review…\n<https://shopify.dev/changelog/marketupdate-now-honours-enabled-false-for-condition-backed-markets|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Access app logs in Shopify CLI*\n🕒 3 Dec 2026, 03:30 IST\nShopify CLI version 5.2 adds the shopify app logs command, which lists your app's recent logs in your terminal. It returns the same logs you see in the Dev Dashboard, including webhook deliveries, GraphQL Admin API…\n<https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs|Read more>"
   },
   {
    "cat": "news",
@@ -218,7 +218,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Storefront API cart delivery groups now include pickup*\n🕒 2 Dec 2026, 22:30 IST\nStarting December 7, 2026, carts in all Storefront API versions can return more than one delivery group, including pickup groups. Previously, cart.deliveryGroups only returned shipping groups. What changed Ship and…\n<https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*marketUpdate now honours enabled: false for condition-backed markets for every API version*\n🕒 3 Dec 2026, 01:10 IST\nThe Admin GraphQL API’s marketUpdate mutation now sets the status of markets that use conditions to DRAFT when you supply enabled: false without status. This is a breaking bug fix: apps using this input should review…\n<https://shopify.dev/changelog/marketupdate-now-honours-enabled-false-for-condition-backed-markets|Read more>"
   },
   {
    "cat": "security",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T20:51:24Z",
+ "updated": "2026-12-02T22:00:00Z",
  "version": 1
 }
