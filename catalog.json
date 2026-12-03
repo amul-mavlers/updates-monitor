@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Tunnel and WARP Registration Issues*\n🕒 3 Dec 2026, 16:42 IST\nAffected: Tunnel, WARP\nCloudflare is investigating issues affecting Cloudflare Tunnel and WARP. New Tunnel connections may fail, while established connections remain active. WARP device registration and Tunnel management through the…\n<https://www.cloudflarestatus.com/incidents/wmdkamb5j18j|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 20 h 26 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 20 h 26 min · Minor impact\n*Cloudflare Pages and Workers Builds Outage*\n🕒 3 Dec 2026, 04:16 IST\nAffected: Pages, Workers Builds\nBetween 02:20 UTC and 02:30 UTC, Cloudflare Pages and Workers Builds experienced a brief disruption due to an internal system failure which prevented webhooks from triggering builds. Our team restarted the affected…\n<https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Network Performance Issues in Dallas–Fort Worth*\n🕒 3 Dec 2026, 01:18 IST\nAffected: Network\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/90i6uc320kvj|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-03T08:06:06Z",
+ "updated": "2026-12-03T11:12:01Z",
  "version": 1
 }
