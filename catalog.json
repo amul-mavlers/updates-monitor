@@ -199,15 +199,15 @@
    "text": "🆕 *PHP Releases* · New release\n*PHP 8.3.37 released!*\n🕒 19 Nov 2026, 05:30 IST\nThere is a new PHP release in town!\n<http://php.net/releases/8_3_37.php|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Changelog",
    "live": true,
    "note": "",
    "source": "Shopify Changelog",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Edit manual order-level discounts during an order edit*\n🕒 3 Dec 2026, 22:30 IST\nStarting in API version 2027-01 , you can add, update, and remove manual order-level discounts when you edit an order with the GraphQL Admin API. When your app targets 2027-01 , you can manage manual discounts on the…\n<https://shopify.dev/changelog/edit-manual-order-level-discounts-during-an-order-edit|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*App security updates: New protections on the way*\n🕒 4 Dec 2026, 02:45 IST\nIt was another record-breaking Black Friday Cyber Monday for Shopify merchants, and your apps were part of making it happen. Thank you for helping merchants meet the moment, and for putting in the security work to…\n<https://shopify.dev/changelog/app-security-updates-new-protections-on-the-way|Read more>"
   },
   {
    "cat": "news",
@@ -218,7 +218,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*allowed_sources now supports secure WebSocket connections*\n🕒 3 Dec 2026, 18:30 IST\nYou can now add secure WebSocket servers to your app's allowed_sources list in shopify.app.toml . What changed Network access declarations previously supported HTTPS servers only. You can now include secure WebSocket…\n<https://shopify.dev/changelog/allowed_sources-now-accepts-wss-origins-for-websockets|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Edit manual order-level discounts during an order edit*\n🕒 3 Dec 2026, 22:30 IST\nStarting in API version 2027-01 , you can add, update, and remove manual order-level discounts when you edit an order with the GraphQL Admin API. When your app targets 2027-01 , you can manage manual discounts on the…\n<https://shopify.dev/changelog/edit-manual-order-level-discounts-during-an-order-edit|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-03T20:58:33Z",
+ "updated": "2026-12-03T21:15:00Z",
  "version": 1
 }

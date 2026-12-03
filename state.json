@@ -1834,6 +1834,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/app-security-updates-new-protections-on-the-way",
     "https://shopify.dev/changelog/theme-edit-changes-in-the-rollouts-api",
     "https://shopify.dev/changelog/edit-manual-order-level-discounts-during-an-order-edit",
     "https://shopify.dev/changelog/allowed_sources-now-accepts-wss-origins-for-websockets",
