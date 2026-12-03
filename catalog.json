@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Issues with Sending Email on recent workers paid accounts*\n🕒 4 Dec 2026, 02:21 IST\nAffected: Workers\nCloudflare is investigating issues with enabling email sending on accounts which are newly upgraded to workers paid starting 11:30UTC\n<https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Network Performance Issues in Dallas and Amsterdam*\n🕒 4 Dec 2026, 02:04 IST\nAffected: Amsterdam, Netherlands - (AMS), Dallas, United States - (DFW)\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/ocom6bohjq7l|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 2 h 1 min",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 2 h 1 min\n*Elevated R2 and Stream Error Rates in Tel Aviv*\n🕒 4 Dec 2026, 01:16 IST\nAffected: R2\nCloudflare identified an issue that affected R2 and Stream in the Tel Aviv region between 17:45 and 19:05 UTC on December 3, 2026. During this time, customers may have experienced elevated error rates. This incident…\n<https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-03T20:34:18Z",
+ "updated": "2026-12-03T20:51:38Z",
  "version": 1
 }
