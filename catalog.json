@@ -31,7 +31,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Cloudflare Tunnel and Cloudflare One Client Registration Issues*\n🕒 3 Dec 2026, 16:58 IST\nAffected: Cloudflare One Client, Tunnel\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/wmdkamb5j18j|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues*\n🕒 3 Dec 2026, 16:58 IST\nAffected: Cloudflare One Client, Cloudflare One Appliance, Tunnel\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/wmdkamb5j18j|Read more>"
   },
   {
    "cat": "incidents",
