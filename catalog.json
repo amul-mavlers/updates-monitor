@@ -31,7 +31,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Tunnel and WARP Registration Issues*\n🕒 3 Dec 2026, 16:42 IST\nAffected: Tunnel, WARP\nCloudflare is investigating issues affecting Cloudflare Tunnel and WARP. New Tunnel connections may fail, while established connections remain active. WARP device registration and Tunnel management through the…\n<https://www.cloudflarestatus.com/incidents/wmdkamb5j18j|Read more>"
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Tunnel and WARP Registration Issues*\n🕒 3 Dec 2026, 16:42 IST\nAffected: Cloudflare One Client, Tunnel\nCloudflare is investigating issues affecting Cloudflare Tunnel and WARP. New Tunnel connections may fail, while established connections remain active. WARP device registration and Tunnel management through the…\n<https://www.cloudflarestatus.com/incidents/wmdkamb5j18j|Read more>"
   },
   {
    "cat": "incidents",
