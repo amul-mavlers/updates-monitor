@@ -207,7 +207,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Access app logs in Shopify CLI*\n🕒 3 Dec 2026, 03:30 IST\nShopify CLI version 5.2 adds the shopify app logs command, which lists your app's recent logs in your terminal. It returns the same logs you see in the Dev Dashboard, including webhook deliveries, GraphQL Admin API…\n<https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*allowed_sources now supports secure WebSocket connections*\n🕒 3 Dec 2026, 18:30 IST\nYou can now add secure WebSocket servers to your app's allowed_sources list in shopify.app.toml . What changed Network access declarations previously supported HTTPS servers only. You can now include secure WebSocket…\n<https://shopify.dev/changelog/allowed_sources-now-accepts-wss-origins-for-websockets|Read more>"
   },
   {
    "cat": "news",
@@ -218,7 +218,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*marketUpdate now honours enabled: false for condition-backed markets for every API version*\n🕒 3 Dec 2026, 01:10 IST\nThe Admin GraphQL API’s marketUpdate mutation now sets the status of markets that use conditions to DRAFT when you supply enabled: false without status. This is a breaking bug fix: apps using this input should review…\n<https://shopify.dev/changelog/marketupdate-now-honours-enabled-false-for-condition-backed-markets|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Access app logs in Shopify CLI*\n🕒 3 Dec 2026, 03:30 IST\nShopify CLI version 5.2 adds the shopify app logs command, which lists your app's recent logs in your terminal. It returns the same logs you see in the Dev Dashboard, including webhook deliveries, GraphQL Admin API…\n<https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-03T12:28:26Z",
+ "updated": "2026-12-03T13:00:00Z",
  "version": 1
 }
