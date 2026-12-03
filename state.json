@@ -1824,6 +1824,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/edit-manual-order-level-discounts-during-an-order-edit",
     "https://shopify.dev/changelog/allowed_sources-now-accepts-wss-origins-for-websockets",
     "https://shopify.dev/changelog/marketupdate-now-honours-enabled-false-for-condition-backed-markets",
     "https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group",
