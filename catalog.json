@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Critical impact",
+   "kind": "Resolved after 28 min · Critical impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 17:23 IST\nAffected: Copilot AI Model Providers\nError rates affecting MAI Code 2 have declined significantly and are now near normal. We’re continuing to monitor for sustained recovery.\n<https://stspg.io/44r0zc0cdyxh|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 28 min · Critical impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 17:27 IST\nAffected: Copilot AI Model Providers\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/44r0zc0cdyxh|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-03T11:53:53Z",
+ "updated": "2026-12-03T11:57:58Z",
  "version": 1
 }
