@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Identified · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Network Performance Issues in Dallas and Amsterdam*\n🕒 3 Dec 2026, 23:55 IST\nAffected: Amsterdam, Netherlands - (AMS), Dallas, United States - (DFW)\nCloudflare has identified issues with network performance in Dallas and Amsterdam region. We are working to mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/ocom6bohjq7l|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 16 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 1 h 16 min · Minor impact\n*Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues*\n🕒 3 Dec 2026, 17:58 IST\nAffected: Cloudflare One Client, Cloudflare WAN, Cloudflare One Appliance, Tunnel\nThe issue affecting Cloudflare Tunnel, Cloudflare WAN/IPsec, Cloudflare One Appliance, and Cloudflare One Client between 10:55 and 11:20 UTC has been resolved.\n<https://www.cloudflarestatus.com/incidents/wmdkamb5j18j|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 20 h 26 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 20 h 26 min · Minor impact\n*Cloudflare Pages and Workers Builds Outage*\n🕒 3 Dec 2026, 04:16 IST\nAffected: Pages, Workers Builds\nBetween 02:20 UTC and 02:30 UTC, Cloudflare Pages and Workers Builds experienced a brief disruption due to an internal system failure which prevented webhooks from triggering builds. Our team restarted the affected…\n<https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-03T17:29:26Z",
+ "updated": "2026-12-03T18:25:29Z",
  "version": 1
 }
