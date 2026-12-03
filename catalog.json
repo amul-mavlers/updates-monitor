@@ -221,6 +221,17 @@
    "text": "🆕 *Shopify Changelog* · Changelog\n*marketUpdate now honours enabled: false for condition-backed markets for every API version*\n🕒 3 Dec 2026, 01:10 IST\nThe Admin GraphQL API’s marketUpdate mutation now sets the status of markets that use conditions to DRAFT when you supply enabled: false without status. This is a breaking bug fix: apps using this input should review…\n<https://shopify.dev/changelog/marketupdate-now-honours-enabled-false-for-condition-backed-markets|Read more>"
   },
   {
+   "cat": "news",
+   "kind": "WooCommerce",
+   "live": true,
+   "note": "",
+   "source": "WooCommerce Dev",
+   "spaces": [
+    "News"
+   ],
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Changes to block integration hook timing in WooCommerce 11.4*\n🕒 3 Dec 2026, 13:36 IST\nWooCommerce 11.4 and 11.5 introduce performance optimizations around block initialization. Read the full advisory to see how this may affect integrations.\n<https://developer.woocommerce.com/2026/12/03/block-integration-hook-timing-11-4/|Read more>"
+  },
+  {
    "cat": "security",
    "kind": "WooCommerce",
    "live": true,
@@ -230,17 +241,6 @@
     "Downtime"
    ],
    "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Security fix for Square for WooCommerce: update to 5.5.4 or 5.4.4*\n🕒 3 Dec 2026, 02:16 IST\nUpdate Square for WooCommerce to 5.5.4 or 5.4.4 for an important security fix.\n<https://developer.woocommerce.com/2026/12/02/security-fix-square/|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "WooCommerce",
-   "live": true,
-   "note": "",
-   "source": "WooCommerce Dev",
-   "spaces": [
-    "News"
-   ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4: What’s coming for developers*\n🕒 2 Dec 2026, 00:33 IST\nWooCommerce 11.4 is coming soon with new AI readiness features and storefront improvements. Review the highlights, test the beta, and share feedback before the final release.\n<https://developer.woocommerce.com/2026/12/01/woocommerce-11-4-pre-release/|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-02T23:06:36Z",
+ "updated": "2026-12-03T08:06:06Z",
  "version": 1
 }
