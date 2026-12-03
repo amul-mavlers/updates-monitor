@@ -229,18 +229,18 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Changes to block integration hook timing in WooCommerce 11.4*\n🕒 3 Dec 2026, 13:36 IST\nWooCommerce 11.4 and 11.5 introduce performance optimizations around block initialization. Read the full advisory to see how this may affect integrations.\n<https://developer.woocommerce.com/2026/12/03/block-integration-hook-timing-11-4/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Simplifying local WooCommerce development with WordPress Studio*\n🕒 3 Dec 2026, 22:59 IST\nWordPress Studio makes local WooCommerce development easier with blueprints, bundled WP-CLI and WC-CLI, and integrated AI skills for design and development.\n<https://developer.woocommerce.com/2026/12/03/local-woocommerce-wordpress-studio/|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "WooCommerce",
    "live": true,
    "note": "",
    "source": "WooCommerce Dev",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Security fix for Square for WooCommerce: update to 5.5.4 or 5.4.4*\n🕒 3 Dec 2026, 02:16 IST\nUpdate Square for WooCommerce to 5.5.4 or 5.4.4 for an important security fix.\n<https://developer.woocommerce.com/2026/12/02/security-fix-square/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Changes to block integration hook timing in WooCommerce 11.4*\n🕒 3 Dec 2026, 13:36 IST\nWooCommerce 11.4 and 11.5 introduce performance optimizations around block initialization. Read the full advisory to see how this may affect integrations.\n<https://developer.woocommerce.com/2026/12/03/block-integration-hook-timing-11-4/|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-03T17:00:00Z",
+ "updated": "2026-12-03T17:29:26Z",
  "version": 1
 }
