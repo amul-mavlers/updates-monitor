@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 17:09 IST\nAffected: Copilot AI Model Providers\nWe are investigating elevated error rates affecting GitHub Copilot requests using the MAI Code 2 model. Initial findings suggest that high volumes of uncached input tokens are contributing to capacity constraints and…\n<https://stspg.io/44r0zc0cdyxh|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 17:13 IST\nAffected: Copilot AI Model Providers\nCopilot AI Model Providers is experiencing degraded availability. We are continuing to investigate.\n<https://stspg.io/44r0zc0cdyxh|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-03T11:39:20Z",
+ "updated": "2026-12-03T11:43:11Z",
  "version": 1
 }
