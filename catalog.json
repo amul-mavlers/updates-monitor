@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 7 h 30 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 7 h 30 min · Minor impact\n*Network Performance Issues in Dallas and Amsterdam*\n🕒 4 Dec 2026, 07:26 IST\nAffected: Amsterdam, Netherlands - (AMS), Dallas, United States - (DFW)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/ocom6bohjq7l|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved · Minor impact\n*Network Performance Issues in Helsinki*\n🕒 4 Dec 2026, 05:48 IST\nAffected: Helsinki, Finland - (HEL)\nCloudflare identified an issue that affected network performance at our Helsinki facility between 21:07 and 22:59 UTC on December 03, 2026. During this time, customers may have experienced increased latency for traffic…\n<https://www.cloudflarestatus.com/incidents/2t8v134lo6g8|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 6 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 6 min · Minor impact\n*Issues with Sending Email on recent workers paid accounts*\n🕒 4 Dec 2026, 02:28 IST\nAffected: Workers\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-04T01:37:57Z",
+ "updated": "2026-12-04T01:56:17Z",
  "version": 1
 }
