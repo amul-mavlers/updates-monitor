@@ -199,6 +199,17 @@
    "text": "🆕 *PHP Releases* · New release\n*PHP 8.3.37 released!*\n🕒 19 Nov 2026, 05:30 IST\nThere is a new PHP release in town!\n<http://php.net/releases/8_3_37.php|Read more>"
   },
   {
+   "cat": "news",
+   "kind": "Changelog",
+   "live": true,
+   "note": "",
+   "source": "Shopify Changelog",
+   "spaces": [
+    "News"
+   ],
+   "text": "🆕 *Shopify Changelog* · Changelog\n*allowed_sources now supports bucket paths for shared storage hosts*\n🕒 5 Dec 2026, 00:30 IST\nYou can now add bucket paths for path-style Amazon S3, Google Cloud Storage, and Cloud Storage for Firebase URLs to your app's allowed_sources list in shopify.app.toml . What changed Network access declarations…\n<https://shopify.dev/changelog/allowed_sources-now-supports-bucket-paths-for-shared-storage-hosts|Read more>"
+  },
+  {
    "cat": "security",
    "kind": "Changelog",
    "live": true,
@@ -208,17 +219,6 @@
     "Downtime"
    ],
    "text": "🆕 *Shopify Changelog* · Changelog\n*orderCreate requires write_customers to update an existing customer with customer.toUpsert*\n🕒 4 Dec 2026, 22:30 IST\nStarting December 3, 2026, the orderCreate mutation needs the write_customers access scope to change a customer who already exists. The change applies to all GraphQL Admin API versions. What changed When an app that…\n<https://shopify.dev/changelog/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "Changelog",
-   "live": true,
-   "note": "",
-   "source": "Shopify Changelog",
-   "spaces": [
-    "News"
-   ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Catalog API returns shipping prices and delivery dates*\n🕒 4 Dec 2026, 22:30 IST\nThe Catalog API now returns shipping prices and estimated delivery dates. search_catalog , lookup_catalog , and get_product add a fulfillment field to each physical variant in variants[] . It's a new field, so existing…\n<https://shopify.dev/changelog/catalog-api-returns-shipping-prices-and-delivery|Read more>"
   },
   {
    "cat": "news",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-04T17:00:00Z",
+ "updated": "2026-12-04T19:00:00Z",
  "version": 1
 }

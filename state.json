@@ -1846,6 +1846,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/allowed_sources-now-supports-bucket-paths-for-shared-storage-hosts",
     "https://shopify.dev/changelog/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert",
     "https://shopify.dev/changelog/catalog-api-returns-shipping-prices-and-delivery",
     "https://shopify.dev/changelog/timestamp-whole-seconds",
