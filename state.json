@@ -3881,6 +3881,7 @@
     "/blog/video/welcome-to-the-node-blog"
   ],
   "Patchstack": [
+    "https://patchstack.com/articles/beyond-wordpress-patchstack-bug-bounty-program-expands-to-javascript-npm/",
     "https://patchstack.com/articles/patchstack-referral-program-intro/",
     "https://patchstack.com/articles/introducing-patchstack-for-ai-built-applications/",
     "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/",

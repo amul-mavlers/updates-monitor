@@ -287,15 +287,15 @@
    "text": "🆕 *Node.js Blog* · Node.js\n*Node.js 24.23.0 (LTS)*\n🕒 1 Dec 2026, 04:38 IST\n<https://nodejs.org/en/blog/release/v24.23.0|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Security blog",
    "live": true,
    "note": "",
    "source": "Patchstack",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Bring a friend, get up to $50: the new Patchstack referral program*\n🕒 2 Dec 2026, 20:38 IST\nYour friends ship apps too. Some of them even read their dependencies. Here’s how to get paid for introducing the rest to us. The short version Up to $50 for them. Up to $50 for you. 0 forms. Every Patchstack account…\n<https://patchstack.com/articles/patchstack-referral-program-intro/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Beyond WordPress: Patchstack Bug Bounty Program Expands to JavaScript / npm*\n🕒 4 Dec 2026, 15:52 IST\nFor years, we’ve been hunting vulnerabilities in the WordPress ecosystem together. Now, it’s time to expand our hunting grounds. With the introduction of Patchstack for AI-built applications, we’re expanding our…\n<https://patchstack.com/articles/beyond-wordpress-patchstack-bug-bounty-program-expands-to-javascript-npm/|Read more>"
   },
   {
    "cat": "news",
@@ -306,7 +306,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Introducing Patchstack for AI-built applications*\n🕒 1 Dec 2026, 15:55 IST\nWhen we founded Patchstack, we always had the ambition to go beyond WordPress. Over the years, we’ve covered Drupal, Joomla and explored many different frameworks. In doing so, we were constantly reminded of just how…\n<https://patchstack.com/articles/introducing-patchstack-for-ai-built-applications/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Bring a friend, get up to $50: the new Patchstack referral program*\n🕒 2 Dec 2026, 20:38 IST\nYour friends ship apps too. Some of them even read their dependencies. Here’s how to get paid for introducing the rest to us. The short version Up to $50 for them. Up to $50 for you. 0 forms. Every Patchstack account…\n<https://patchstack.com/articles/patchstack-referral-program-intro/|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-04T02:30:11Z",
+ "updated": "2026-12-04T10:22:38Z",
  "version": 1
 }
