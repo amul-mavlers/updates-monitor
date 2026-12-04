@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Identified · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Workers for Platforms deploy errors in Wrangler*\n🕒 5 Dec 2026, 04:09 IST\nAffected: Workers\nCloudflare has identified an issue impacting new Workers for Platforms scripts being deployed through Wrangler. We are working to mitigate the issue.\n<https://www.cloudflarestatus.com/incidents/8xps7rlanp4j|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 4 h 17 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 4 h 17 min · Minor impact\n*Elevated R2 latency for North America region*\n🕒 5 Dec 2026, 01:24 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/9g6zesv79jq6|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 2 h 36 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 2 h 36 min · Minor impact\n*Cloudflare Observability Dashboard / API*\n🕒 4 Dec 2026, 20:59 IST\nAffected: Dashboard, API\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-04T20:00:00Z",
+ "updated": "2026-12-04T22:39:46Z",
  "version": 1
 }
