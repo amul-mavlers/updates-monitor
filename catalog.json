@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*R2 performance issues in Canada*\n🕒 4 Dec 2026, 21:06 IST\nAffected: R2\nCloudflare is investigating an issue resulting in elevated R2 upstream latency affecting the Canada region. Users may experience increased response times when interacting with R2 storage in this location.\n<https://www.cloudflarestatus.com/incidents/9g6zesv79jq6|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 2 h 36 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 2 h 36 min · Minor impact\n*Cloudflare Observability Dashboard / API*\n🕒 4 Dec 2026, 20:59 IST\nAffected: Dashboard, API\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 1 h 57 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 57 min · Minor impact\n*Network Performance Issues in Western North America*\n🕒 4 Dec 2026, 17:57 IST\nAffected: Network\nCloudflare is aware of, and has resolved, issues with network performance in Western North America. This was caused by maintenance in our Portland, Oregon data center.\n<https://www.cloudflarestatus.com/incidents/7a387ufsxmo3|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-04T15:29:24Z",
+ "updated": "2026-12-04T15:36:29Z",
  "version": 1
 }
