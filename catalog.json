@@ -2,6 +2,17 @@
  "cards": [
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "GitHub Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Incident with Actions*\n🕒 4 Dec 2026, 06:30 IST\nAffected: Actions\nWe are investigating reports of degraded performance for Actions\n<https://stspg.io/ty2lj8g7ps5q|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 28 min · Critical impact",
    "live": true,
    "note": "",
@@ -10,17 +21,6 @@
     "Downtime"
    ],
    "text": "🟢 *GitHub Status* · Resolved after 28 min · Critical impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 17:27 IST\nAffected: Copilot AI Model Providers\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/44r0zc0cdyxh|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 42 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after 42 min · Minor impact\n*Disruption with some GitHub services*\n🕒 3 Dec 2026, 04:36 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/y9p49lzj0f3f|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-04T00:18:16Z",
+ "updated": "2026-12-04T01:00:28Z",
  "version": 1
 }
