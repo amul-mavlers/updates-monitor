@@ -31,7 +31,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*R2 performance issues in Canada*\n🕒 4 Dec 2026, 21:06 IST\nAffected: R2\nCloudflare is investigating an issue resulting in elevated R2 upstream latency affecting the Canada region. Users may experience increased response times when interacting with R2 storage in this location.\n<https://www.cloudflarestatus.com/incidents/9g6zesv79jq6|Read more>"
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated R2 latency for North America region*\n🕒 4 Dec 2026, 21:06 IST\nAffected: R2\nCloudflare is investigating an issue resulting in elevated R2 upstream latency affecting the North America region (WNAM/ENAM). Users may experience increased response times when interacting with R2 storage in this…\n<https://www.cloudflarestatus.com/incidents/9g6zesv79jq6|Read more>"
   },
   {
    "cat": "incidents",
