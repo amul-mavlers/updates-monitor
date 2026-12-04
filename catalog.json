@@ -42,7 +42,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 57 min · Minor impact\n*Network Performance Issues in Western North America*\n🕒 4 Dec 2026, 17:57 IST\nAffected: Network\nCloudflare is aware of, and has reoslved, issues with network performance in Western North America. This was caused by maintenance in our Portland, Oregon data center.\n<https://www.cloudflarestatus.com/incidents/7a387ufsxmo3|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 57 min · Minor impact\n*Network Performance Issues in Western North America*\n🕒 4 Dec 2026, 17:57 IST\nAffected: Network\nCloudflare is aware of, and has resolved, issues with network performance in Western North America. This was caused by maintenance in our Portland, Oregon data center.\n<https://www.cloudflarestatus.com/incidents/7a387ufsxmo3|Read more>"
   },
   {
    "cat": "incidents",
