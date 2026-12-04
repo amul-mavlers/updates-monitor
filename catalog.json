@@ -200,6 +200,28 @@
   },
   {
    "cat": "news",
+   "kind": "Changelog",
+   "live": true,
+   "note": "",
+   "source": "Shopify Changelog",
+   "spaces": [
+    "News"
+   ],
+   "text": "🆕 *Shopify Changelog* · Changelog\n*allowed_sources now supports bucket paths for shared storage hosts*\n🕒 5 Dec 2026, 00:30 IST\nYou can now add bucket paths for path-style Amazon S3, Google Cloud Storage, and Cloud Storage for Firebase URLs to your app's allowed_sources list in shopify.app.toml . What changed Network access declarations…\n<https://shopify.dev/changelog/allowed_sources-now-supports-bucket-paths-for-shared-storage-hosts|Read more>"
+  },
+  {
+   "cat": "security",
+   "kind": "Changelog",
+   "live": true,
+   "note": "",
+   "source": "Shopify Changelog",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🆕 *Shopify Changelog* · Changelog\n*orderCreate requires write_customers to update an existing customer with customer.toUpsert*\n🕒 4 Dec 2026, 22:30 IST\nStarting December 3, 2026, the orderCreate mutation needs the write_customers access scope to change a customer who already exists. The change applies to all GraphQL Admin API versions. What changed When an app that…\n<https://shopify.dev/changelog/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert|Read more>"
+  },
+  {
+   "cat": "news",
    "kind": "WooCommerce",
    "live": true,
    "note": "",
