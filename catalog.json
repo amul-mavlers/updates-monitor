@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
+   "kind": "Resolved after 1 h 29 min · Minor impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *GitHub Status* · Monitoring · Minor impact\n*Incident with Actions*\n🕒 4 Dec 2026, 07:07 IST\nAffected: Actions\nAll service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.\n<https://stspg.io/ty2lj8g7ps5q|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 1 h 29 min · Minor impact\n*Incident with Actions*\n🕒 4 Dec 2026, 08:00 IST\nAffected: Actions\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/ty2lj8g7ps5q|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-04T01:56:17Z",
+ "updated": "2026-12-04T02:30:11Z",
  "version": 1
 }
