@@ -31,18 +31,18 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM*\n🕒 5 Dec 2026, 20:20 IST\nAffected: Pages, Workers Builds, Workflows\nWe are seeing increased latency and errors for Workflows in the Western North America region (WNAM). Additionally, some users of Pages and Workers Builds may experience errors when starting builds. We are still…\n<https://www.cloudflarestatus.com/incidents/u03uuo520xhp|Read more>"
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated R2 error rates in Dar es Salaam*\n🕒 5 Dec 2026, 21:28 IST\nAffected: Dar es Salaam, Tanzania - (DAR), R2\nRequests to R2 in Dar es Salaam (DAR) may experience higher error rates.\n<https://www.cloudflarestatus.com/incidents/hy3lj647bygg|Read more>"
   },
   {
    "cat": "incidents",
-   "kind": "Resolved after 59 min · Minor impact",
+   "kind": "Investigating · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 59 min · Minor impact\n*Workers for Platforms deploy errors in Wrangler*\n🕒 5 Dec 2026, 05:09 IST\nAffected: Workers\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/8xps7rlanp4j|Read more>"
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM*\n🕒 5 Dec 2026, 20:20 IST\nAffected: Pages, Workers Builds, Workflows\nWe are seeing increased latency and errors for Workflows in the Western North America region (WNAM). Additionally, some users of Pages and Workers Builds may experience errors when starting builds. We are still…\n<https://www.cloudflarestatus.com/incidents/u03uuo520xhp|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-05T14:50:54Z",
+ "updated": "2026-12-05T15:58:01Z",
  "version": 1
 }
