@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated R2 errors in Tel Aviv region*\n🕒 7 Dec 2026, 00:39 IST\nAffected: R2\nWe are investigating an issue where requests to R2 in Tel Aviv region might experience elevated error rates.\n<https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Elevated R2 errors in Tel Aviv region*\n🕒 7 Dec 2026, 00:49 IST\nAffected: R2\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-06T19:09:01Z",
+ "updated": "2026-12-06T19:19:36Z",
  "version": 1
 }
