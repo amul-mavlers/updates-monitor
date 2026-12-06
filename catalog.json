@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated R2 errors in Tel Aviv region*\n🕒 7 Dec 2026, 00:39 IST\nAffected: R2\nWe are investigating an issue where requests to R2 in Tel Aviv region might experience elevated error rates.\n<https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 45 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 45 min · Minor impact\n*Elevated R2 errors for buckets in Western North America*\n🕒 6 Dec 2026, 03:43 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/nkg8k3b47m44|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 2 h 47 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 2 h 47 min · Minor impact\n*Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM*\n🕒 5 Dec 2026, 22:25 IST\nAffected: Pages, Workers Builds, Workflows\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/u03uuo520xhp|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-05T22:13:57Z",
+ "updated": "2026-12-06T19:09:01Z",
  "version": 1
 }
