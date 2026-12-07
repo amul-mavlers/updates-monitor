@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Resolved after 40 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Stream Subscription Update Issue*\n🕒 8 Dec 2026, 01:50 IST\nAffected: Stream, Subscriptions\nCloudflare has identified an issue with the checkout flow where a small subset of customers are unable to update or add Stream subscriptions. We are currently applying a fix.\n<https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 40 min · Minor impact\n*Stream Subscription Update Issue*\n🕒 8 Dec 2026, 02:31 IST\nAffected: Stream, Subscriptions\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-07T20:20:41Z",
+ "updated": "2026-12-07T21:01:10Z",
  "version": 1
 }
