@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Critical impact",
+   "kind": "Monitoring · Critical impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Disruption with GitHub Actions*\n🕒 8 Dec 2026, 01:12 IST\nAffected: Actions, Pages\nWe have applied mitigations for the GitHub Actions and GitHub Pages disruption on GitHub.com and are observing recovery. Users may still see delays while we work through the remaining backlog. We will share another…\n<https://stspg.io/cnznxb68y8n8|Read more>"
+   "text": "🟡 *GitHub Status* · Monitoring · Critical impact\n*Disruption with GitHub Actions*\n🕒 8 Dec 2026, 01:28 IST\nAffected: Actions, Pages\nThe issue affecting GitHub Actions and GitHub Pages on GitHub.com has been mitigated, and services have returned to normal operation. We are continuing to monitor to confirm stability before resolving the incident.\n<https://stspg.io/cnznxb68y8n8|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-07T19:42:18Z",
+ "updated": "2026-12-07T19:58:12Z",
  "version": 1
 }
