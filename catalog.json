@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Degraded R2 download performance in Western North America*\n🕒 7 Dec 2026, 23:50 IST\nAffected: R2\nCloudflare is aware of, and investigating an with degraded R2 download performance in Western North America.\n<https://www.cloudflarestatus.com/incidents/wwzyc199f9ae|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Degraded R2 download performance in Western North America*\n🕒 8 Dec 2026, 00:12 IST\nAffected: R2\nR2 download performance in WNAM has returned to normal. We are continuing to monitor.\n<https://www.cloudflarestatus.com/incidents/wwzyc199f9ae|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-07T18:20:38Z",
+ "updated": "2026-12-07T18:42:11Z",
  "version": 1
 }
