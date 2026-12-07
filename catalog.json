@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Degraded R2 download performance in Western North America*\n🕒 7 Dec 2026, 23:50 IST\nAffected: R2\nCloudflare is aware of, and investigating an with degraded R2 download performance in Western North America.\n<https://www.cloudflarestatus.com/incidents/wwzyc199f9ae|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 53 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 1 h 53 min · Minor impact\n*Cloudflare Network Interconnect Performance Issues*\n🕒 7 Dec 2026, 23:36 IST\nAffected: Paris, France - (CDG)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/sx0zydi694sa|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 16 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 16 min · Minor impact\n*Elevated R2 errors in Tel Aviv region*\n🕒 7 Dec 2026, 00:55 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-07T18:06:01Z",
+ "updated": "2026-12-07T18:20:38Z",
  "version": 1
 }
