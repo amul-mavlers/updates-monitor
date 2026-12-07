@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
+   "kind": "Resolved after 1 h 53 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Cloudflare Network Interconnect Performance Issues*\n🕒 7 Dec 2026, 23:24 IST\nAffected: Paris, France - (CDG)\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/sx0zydi694sa|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 53 min · Minor impact\n*Cloudflare Network Interconnect Performance Issues*\n🕒 7 Dec 2026, 23:36 IST\nAffected: Paris, France - (CDG)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/sx0zydi694sa|Read more>"
   },
   {
    "cat": "incidents",
@@ -251,7 +251,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Migration Durations and Job Memory Usage in Laravel 13.45*\n🕒 2 Dec 2026, 05:16 IST\nLaravel 13.45 adds a migration duration to MigrationEnded, peak memory usage to JobAttempted, batched database cache writes, and stricter SVG validation. The post Migration Durations and Job Memory Usage in Laravel…\n<https://laravel-news.com/laravel-13-45-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs*\n🕒 7 Dec 2026, 19:04 IST\nFuse, the circuit breaker for Laravel queue jobs, now runs on Laravel Rust and Laravel Go. When an API goes down, the circuit opens and your queue keeps moving. The post Fuse for Laravel Rust and Laravel Go: Circuit…\n<https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -262,7 +262,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Phactorial: Render LaTeX Math to SVG and PNG in PHP*\n🕒 2 Dec 2026, 05:13 IST\nPhactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in plain PHP, with Markdown, Blade, and mail examples for Laravel apps. The post Phactorial: Render LaTeX Math to SVG and PNG in PHP appeared…\n<https://laravel-news.com/phactorial-php-math-latex-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Laravel Cloud Adds Rails, Django, and Node Apps, Cloud MCP*\n🕒 7 Dec 2026, 07:29 IST\nLaravel Cloud now deploys Rails, Django, Go, and Node apps, and adds Cloud MCP for coding agents, domain registration, error tracking, and more. The post Laravel Cloud Adds Rails, Django, and Node Apps, Cloud MCP…\n<https://laravel-news.com/laravel-cloud-rails-django-go-node?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "security",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-07T17:54:23Z",
+ "updated": "2026-12-07T18:06:01Z",
  "version": 1
 }

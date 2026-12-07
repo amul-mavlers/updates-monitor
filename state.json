@@ -304,6 +304,7 @@
   ],
   "_health": {},
   "Cloudflare Status": [
+    "sx0zydi694sa|2026-12-07T18:06:01.612Z",
     "odjpjcrwghhf|2026-12-07T18:00:19.684Z",
     "sx0zydi694sa|2026-12-07T17:54:23.610Z",
     "odjpjcrwghhf|2026-12-07T17:00:20.129Z",
@@ -2784,6 +2785,9 @@
     "https://developer.woocommerce.com/?p=8771533"
   ],
   "Laravel News": [
+    "https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs",
+    "https://laravel-news.com/laravel-cloud-rails-django-go-node",
+    "https://laravel-news.com/php-stdnum",
     "https://laravel-news.com/laravel-form-request-model-helpers",
     "https://laravel-news.com/laravel-ffmpeg-9",
     "https://laravel-news.com/laravel-13-45-0",
