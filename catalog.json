@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Network Interconnect Performance Issues*\n🕒 7 Dec 2026, 21:42 IST\nAffected: Paris, France - (CDG)\nCloudflare is investigating performance issues on a subset of Cloudflare Network Interconnects in Paris, FR. We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/sx0zydi694sa|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Cloudflare Network Interconnect Performance Issues*\n🕒 7 Dec 2026, 23:24 IST\nAffected: Paris, France - (CDG)\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/sx0zydi694sa|Read more>"
   },
   {
    "cat": "incidents",
@@ -537,6 +537,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-07T16:12:55Z",
+ "updated": "2026-12-07T17:54:23Z",
  "version": 1
 }
