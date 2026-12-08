@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Access Configuration Update Delays*\n🕒 8 Dec 2026, 22:50 IST\nAffected: Access\nCloudflare engineering is investigating and issue causing application and policy updates to be delayed. Application authentication and policy enforcement is not impacted.\n<https://www.cloudflarestatus.com/incidents/uyxfli4eltgp|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Access Configuration Update Delays*\n🕒 8 Dec 2026, 23:17 IST\nAffected: Access\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/uyxfli4eltgp|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-08T17:45:06Z",
+ "updated": "2026-12-08T17:47:49Z",
  "version": 1
 }
