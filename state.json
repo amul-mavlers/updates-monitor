@@ -1887,6 +1887,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets",
     "https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations",
     "https://shopify.dev/changelog/first-sign-in-form-redirect-and-return_to-parameter-for-customer-accounts",
     "https://shopify.dev/changelog/allowed_sources-now-supports-bucket-paths-for-shared-storage-hosts",
