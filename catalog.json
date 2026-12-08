@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Unable to Change CNI Configuration*\n🕒 8 Dec 2026, 23:44 IST\nAffected: Cloud Network Interconnect (CNI)\nCloudflare is aware of, and investigating an issue with CNI configurations. Existing CNIs are unaffected but modifications are failing.\n<https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 36 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 36 min · Minor impact\n*Access Configuration Update Delays*\n🕒 8 Dec 2026, 23:27 IST\nAffected: Access\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/uyxfli4eltgp|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 1 h 21 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 21 min · Minor impact\n*Elevated latency and 5xx errors in Auckland*\n🕒 8 Dec 2026, 14:07 IST\nAffected: Network, Auckland, New Zealand - (AKL)\nBetween 07:16-07:43 UTC customers reaching Auckland, NZ may have experienced increased latency and elevated number of 5xx errors due to congestion.\n<https://www.cloudflarestatus.com/incidents/s2g82n3biqra|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-08T17:57:24Z",
+ "updated": "2026-12-08T18:14:10Z",
  "version": 1
 }
