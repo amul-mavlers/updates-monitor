@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 1 h 21 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 21 min · Minor impact\n*Elevated latency and 5xx errors in Auckland*\n🕒 8 Dec 2026, 14:07 IST\nAffected: Network, Auckland, New Zealand - (AKL)\nBetween 07:16-07:43 UTC customers reaching Auckland, NZ may have experienced increased latency and elevated number of 5xx errors due to congestion.\n<https://www.cloudflarestatus.com/incidents/s2g82n3biqra|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 40 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 40 min · Minor impact\n*Stream Subscription Update Issue*\n🕒 8 Dec 2026, 02:31 IST\nAffected: Stream, Subscriptions\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 27 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 27 min · Minor impact\n*Degraded R2 download performance in Western North America*\n🕒 8 Dec 2026, 00:18 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/wwzyc199f9ae|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-08T03:21:26Z",
+ "updated": "2026-12-08T08:37:21Z",
  "version": 1
 }
