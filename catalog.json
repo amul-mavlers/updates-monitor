@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Identified · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Access Configuration Update Delays*\n🕒 8 Dec 2026, 22:50 IST\nAffected: Access\nCloudflare engineering is investigating and issue causing application and policy updates to be delayed. Application authentication and policy enforcement is not impacted.\n<https://www.cloudflarestatus.com/incidents/uyxfli4eltgp|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 21 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 1 h 21 min · Minor impact\n*Elevated latency and 5xx errors in Auckland*\n🕒 8 Dec 2026, 14:07 IST\nAffected: Network, Auckland, New Zealand - (AKL)\nBetween 07:16-07:43 UTC customers reaching Auckland, NZ may have experienced increased latency and elevated number of 5xx errors due to congestion.\n<https://www.cloudflarestatus.com/incidents/s2g82n3biqra|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 40 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 40 min · Minor impact\n*Stream Subscription Update Issue*\n🕒 8 Dec 2026, 02:31 IST\nAffected: Stream, Subscriptions\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1|Read more>"
   },
   {
    "cat": "incidents",
@@ -251,7 +251,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs*\n🕒 7 Dec 2026, 19:04 IST\nFuse, the circuit breaker for Laravel queue jobs, now runs on Laravel Rust and Laravel Go. When an API goes down, the circuit opens and your queue keeps moving. The post Fuse for Laravel Rust and Laravel Go: Circuit…\n<https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Progress: Track Laravel Jobs and Item History*\n🕒 8 Dec 2026, 19:30 IST\nProgress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status. The post Progress: Track Laravel Jobs and Item History appeared first on…\n<https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -262,7 +262,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Laravel Cloud Adds Rails, Django, and Node Apps, Cloud MCP*\n🕒 7 Dec 2026, 07:29 IST\nLaravel Cloud now deploys Rails, Django, Go, and Node apps, and adds Cloud MCP for coding agents, domain registration, error tracking, and more. The post Laravel Cloud Adds Rails, Django, and Node Apps, Cloud MCP…\n<https://laravel-news.com/laravel-cloud-rails-django-go-node?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs*\n🕒 7 Dec 2026, 19:30 IST\nFuse, the circuit breaker for Laravel queue jobs, now runs on Laravel Rust and Laravel Go. When an API goes down, the circuit opens and your queue keeps moving. The post Fuse for Laravel Rust and Laravel Go: Circuit…\n<https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "security",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-08T16:03:52Z",
+ "updated": "2026-12-08T17:20:54Z",
  "version": 1
 }
