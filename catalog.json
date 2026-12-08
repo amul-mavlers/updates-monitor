@@ -75,6 +75,17 @@
    "spaces": [
     "WordPress & PHP"
    ],
+   "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 “Vince”*\n🕒 8 Dec 2026, 21:33 IST\nWordPress releases are named after jazz musicians who left a lasting mark on music. WordPress 7.2, code-named “Vince,” honors Vince Guaraldi, the gifted San Francisco pianist and composer whose warm, joyful music is…\n<https://wordpress.org/news/2026/12/vince/|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "New post",
+   "live": true,
+   "note": "",
+   "source": "WordPress News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
    "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 Release Candidate 4*\n🕒 1 Dec 2026, 21:02 IST\nThis version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it’s recommended to evaluate RC4 on…\n<https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/|Read more>"
   },
   {
@@ -98,17 +109,6 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *WordPress News* · New post\n*Join the WordPress 7.2 Release Celebration Livestream*\n🕒 24 Nov 2026, 00:36 IST\nOn December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone can watch and ask…\n<https://wordpress.org/news/2026/11/7-2-release-celebration/|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "New post",
-   "live": true,
-   "note": "",
-   "source": "WordPress News",
-   "spaces": [
-    "WordPress & PHP"
-   ],
-   "text": "🆕 *WordPress News* · New post\n*Global Partners Across the Third Quarter of the 2026*\n🕒 20 Nov 2026, 22:47 IST\nFrom July through September 2026, the WordPress Community organized 39 events with the financial support of the project’s five Global Partners: Jetpack, WordPress.com, WooCommerce, Bluehost, and Hostinger. From a small…\n<https://wordpress.org/news/2026/11/global-partners-third-quarter-2026/|Read more>"
   },
   {
    "cat": "news",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-08T14:00:00Z",
+ "updated": "2026-12-08T16:03:52Z",
  "version": 1
 }
