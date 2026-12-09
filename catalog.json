@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Cloudflare Dashboard issues*\n🕒 10 Dec 2026, 01:36 IST\nAffected: Dashboard\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/g80h2zlfznd0|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Cloudflare Dashboard issues*\n🕒 10 Dec 2026, 01:52 IST\nAffected: Dashboard\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/g80h2zlfznd0|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T20:06:11Z",
+ "updated": "2026-12-09T20:22:24Z",
  "version": 1
 }
