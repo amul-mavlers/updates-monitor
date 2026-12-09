@@ -111,18 +111,6 @@
    "text": "🆕 *WordPress News* · New post\n*Join the WordPress 7.2 Release Celebration Livestream*\n🕒 24 Nov 2026, 00:36 IST\nOn December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone can watch and ask…\n<https://wordpress.org/news/2026/11/7-2-release-celebration/|Read more>"
   },
   {
-   "cat": "security",
-   "kind": "News",
-   "live": true,
-   "note": "",
-   "source": "PHP News",
-   "spaces": [
-    "WordPress & PHP",
-    "Downtime"
-   ],
-   "text": "🆕 *PHP News* · News\n*Balcan PHP 2027*\n🕒 8 Dec 2026, 17:20 IST\nBalcan PHP 2027 is a PHP and web technology conference taking place on May 15–16, 2027 in Cristian, near Brașov, Romania. The first day is dedicated to workshops and the second day to the main conference, with talks on…\n<https://www.php.net/conferences/index.php#2026-12-08-1|Read more>"
-  },
-  {
    "cat": "news",
    "kind": "News",
    "live": true,
@@ -154,6 +142,17 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *PHP News* · News\n*PHP Conference Kansai 2026 (JAPAN)*\n🕒 20 Nov 2026, 19:24 IST\nWe are excited to announce PHP Conference Kansai 2026! 🎉 About the conference PHP Conference Kansai is a technical conference where PHP engineers in the Kansai region of Japan share their knowledge and experience. It…\n<https://www.php.net/conferences/index.php#2026-11-20-1|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "News",
+   "live": true,
+   "note": "",
+   "source": "PHP News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
+   "text": "🆕 *PHP News* · News\n*PHP 8.6.0 Released!*\n🕒 19 Nov 2026, 19:31 IST\nThe PHP development team announces the immediate availability of PHP 8.6.0. This release marks a major update to the PHP language. PHP 8.6 comes with numerous improvements and new features such as: Partial Function…\n<https://www.php.net/index.php#2026-11-19-5|Read more>"
   },
   {
    "cat": "news",
@@ -296,18 +295,18 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Beyond WordPress: Patchstack Bug Bounty Program Expands to JavaScript / npm*\n🕒 4 Dec 2026, 15:52 IST\nFor years, we’ve been hunting vulnerabilities in the WordPress ecosystem together. Now, it’s time to expand our hunting grounds. With the introduction of Patchstack for AI-built applications, we’re expanding our…\n<https://patchstack.com/articles/beyond-wordpress-patchstack-bug-bounty-program-expands-to-javascript-npm/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Node.js December 2026 Security Release: 17 Vulnerabilities Fixed*\n🕒 9 Dec 2026, 16:45 IST\nOn December 9, 2026, Node.js put out 22.24.0, 24.24.0 and 26.15.0, a security release for every supported line. It fixes 17 vulnerabilities, scored between 3.3 and 8.1 on CVSS. Updating is the fix for all of them.…\n<https://patchstack.com/articles/nodejs-december-2026-security-release/|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Security blog",
    "live": true,
    "note": "",
    "source": "Patchstack",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Bring a friend, get up to $50: the new Patchstack referral program*\n🕒 2 Dec 2026, 20:38 IST\nYour friends ship apps too. Some of them even read their dependencies. Here’s how to get paid for introducing the rest to us. The short version Up to $50 for them. Up to $50 for you. 0 forms. Every Patchstack account…\n<https://patchstack.com/articles/patchstack-referral-program-intro/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Beyond WordPress: Patchstack Bug Bounty Program Expands to JavaScript / npm*\n🕒 4 Dec 2026, 15:52 IST\nFor years, we’ve been hunting vulnerabilities in the WordPress ecosystem together. Now, it’s time to expand our hunting grounds. With the introduction of Patchstack for AI-built applications, we’re expanding our…\n<https://patchstack.com/articles/beyond-wordpress-patchstack-bug-bounty-program-expands-to-javascript-npm/|Read more>"
   },
   {
    "cat": "incidents",
@@ -549,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T08:57:36Z",
+ "updated": "2026-12-09T11:15:45Z",
  "version": 1
 }
