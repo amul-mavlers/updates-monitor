@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 41 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 41 min · Minor impact\n*Increased HTTP Errors from Karachi, Pakistan*\n🕒 9 Dec 2026, 19:33 IST\nAffected: Network, Karachi, Pakistan - (KHI)\nCloudflare is aware of and has resolved an increased level of HTTP errors originating from our Karachi, Pakistan (KHI) datacenter. This occurred between 13:02 and 13:51.\n<https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 21 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 21 min · Minor impact\n*Increased Errors for Durable Objects and Downstream Services in Paris datacenter*\n🕒 9 Dec 2026, 06:18 IST\nAffected: Durable Objects, Artifacts, AI Search, Containers +3\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 5 h 53 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 5 h 53 min · Minor impact\n*Unable to Change CNI Configuration*\n🕒 9 Dec 2026, 05:37 IST\nAffected: Cloud Network Interconnect (CNI)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T11:15:45Z",
+ "updated": "2026-12-09T14:03:26Z",
  "version": 1
 }
