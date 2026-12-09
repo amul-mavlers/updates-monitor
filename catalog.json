@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Dashboard issues*\n🕒 10 Dec 2026, 00:54 IST\nAffected: Dashboard\nCloudflare is investigating issues with Cloudflare Dashboard. These issues do not affect the serving of cached files via the Cloudflare CDN or other security features at the Cloudflare Edge. Customers using the…\n<https://www.cloudflarestatus.com/incidents/g80h2zlfznd0|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 25 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 1 h 25 min · Minor impact\n*Increased HTTP Errors in Oran, Algeria*\n🕒 9 Dec 2026, 23:55 IST\nAffected: Oran, Algeria - (ORN)\nCloudflare identified an issue that caused an increased level of HTTP errors in Oran, Algeria (ORN) between 17:00 and 18:12 UTC on December 9, 2026. During this time, customers may have experienced HTTP errors. This…\n<https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 2 h 32 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 2 h 32 min · Minor impact\n*Increased HTTP Errors from Los Angeles, USA*\n🕒 9 Dec 2026, 20:14 IST\nAffected: Network, Los Angeles, United States - (LAX)\nCloudflare is aware of and has resolved an increased level of HTTP errors originating from our Los Angeles, USA (LAX) datacenter. This occurred between 12:12 and 14:12 UTC.\n<https://www.cloudflarestatus.com/incidents/t434k4xonhkg|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T18:25:09Z",
+ "updated": "2026-12-09T19:24:26Z",
  "version": 1
 }
