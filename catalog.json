@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating",
+   "kind": "Resolved after 21 min",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating\n*Increased Errors for Durable Objects and Downstream Services in Paris datacenter*\n🕒 9 Dec 2026, 05:57 IST\nCloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Paris datacenter (CDG). We are working to analyze and mitigate this problem. More updates to follow…\n<https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 21 min\n*Increased Errors for Durable Objects and Downstream Services in Paris datacenter*\n🕒 9 Dec 2026, 06:18 IST\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz|Read more>"
   },
   {
    "cat": "incidents",
@@ -317,7 +317,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 8 Dec 2026, 23:15 IST\nIncident began at 2026-12-04 19:16 (times are in Coordinated Universal Time (UTC) ). Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
+   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 9 Dec 2026, 06:15 IST\nIncident began at 2026-12-04 19:16 (times are in Coordinated Universal Time (UTC) ). Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
   },
   {
    "cat": "incidents",
@@ -328,7 +328,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 8 Dec 2026, 23:15 IST\nIncident began at 2026-12-04 19:16 (times are in Coordinated Universal Time (UTC) ). Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
+   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 9 Dec 2026, 06:15 IST\nIncident began at 2026-12-04 19:16 (times are in Coordinated Universal Time (UTC) ). Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T00:27:26Z",
+ "updated": "2026-12-09T00:48:45Z",
  "version": 1
 }
