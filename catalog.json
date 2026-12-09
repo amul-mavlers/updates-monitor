@@ -31,7 +31,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating\n*Increased Errors for Durable Objects Alarms in Paris datacenter*\n🕒 9 Dec 2026, 05:57 IST\nCloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in [location]. We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz|Read more>"
+   "text": "🔴 *Cloudflare Status* · Investigating\n*Increased Errors for Durable Objects and Downstream Services in Paris datacenter*\n🕒 9 Dec 2026, 05:57 IST\nCloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Paris datacenter (CDG). We are working to analyze and mitigate this problem. More updates to follow…\n<https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz|Read more>"
   },
   {
    "cat": "incidents",
