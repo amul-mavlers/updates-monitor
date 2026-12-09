@@ -1922,6 +1922,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/selling-plans-x-bundles",
     "https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets",
     "https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations",
     "https://shopify.dev/changelog/first-sign-in-form-redirect-and-return_to-parameter-for-customer-accounts",
