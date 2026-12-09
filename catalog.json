@@ -111,6 +111,18 @@
    "text": "🆕 *WordPress News* · New post\n*Join the WordPress 7.2 Release Celebration Livestream*\n🕒 24 Nov 2026, 00:36 IST\nOn December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone can watch and ask…\n<https://wordpress.org/news/2026/11/7-2-release-celebration/|Read more>"
   },
   {
+   "cat": "security",
+   "kind": "News",
+   "live": true,
+   "note": "",
+   "source": "PHP News",
+   "spaces": [
+    "WordPress & PHP",
+    "Downtime"
+   ],
+   "text": "🆕 *PHP News* · News\n*Balcan PHP 2027*\n🕒 8 Dec 2026, 17:20 IST\nBalcan PHP 2027 is a PHP and web technology conference taking place on May 15–16, 2027 in Cristian, near Brașov, Romania. The first day is dedicated to workshops and the second day to the main conference, with talks on…\n<https://www.php.net/conferences/index.php#2026-12-08-1|Read more>"
+  },
+  {
    "cat": "news",
    "kind": "News",
    "live": true,
@@ -142,17 +154,6 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *PHP News* · News\n*PHP Conference Kansai 2026 (JAPAN)*\n🕒 20 Nov 2026, 19:24 IST\nWe are excited to announce PHP Conference Kansai 2026! 🎉 About the conference PHP Conference Kansai is a technical conference where PHP engineers in the Kansai region of Japan share their knowledge and experience. It…\n<https://www.php.net/conferences/index.php#2026-11-20-1|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "News",
-   "live": true,
-   "note": "",
-   "source": "PHP News",
-   "spaces": [
-    "WordPress & PHP"
-   ],
-   "text": "🆕 *PHP News* · News\n*PHP 8.6.0 Released!*\n🕒 19 Nov 2026, 19:31 IST\nThe PHP development team announces the immediate availability of PHP 8.6.0. This release marks a major update to the PHP language. PHP 8.6 comes with numerous improvements and new features such as: Partial Function…\n<https://www.php.net/index.php#2026-11-19-5|Read more>"
   },
   {
    "cat": "news",
@@ -317,7 +318,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 9 Dec 2026, 06:15 IST\nIncident began at 2026-12-04 19:16 (times are in Coordinated Universal Time (UTC) ). Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
+   "text": "🆕 *Google Workspace Status* · Incident\n*RESOLVED: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 9 Dec 2026, 12:14 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Title The issue with ChromeOS version-pinned apps and extensions has been resolved. Description The…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
   },
   {
    "cat": "incidents",
@@ -328,7 +329,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 9 Dec 2026, 06:15 IST\nIncident began at 2026-12-04 19:16 (times are in Coordinated Universal Time (UTC) ). Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
+   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 9 Dec 2026, 12:12 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions.…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T00:48:45Z",
+ "updated": "2026-12-09T06:44:29Z",
  "version": 1
 }
