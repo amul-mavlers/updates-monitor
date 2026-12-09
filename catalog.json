@@ -318,7 +318,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Google Workspace Status* · Incident\n*RESOLVED: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 9 Dec 2026, 12:14 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Title The issue with ChromeOS version-pinned apps and extensions has been resolved. Description The…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
+   "text": "🆕 *Google Workspace Status* · Incident\n*RESOLVED: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 10 Dec 2026, 05:13 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Preliminary Incident Report We sincerely apologize for the disruption this incident caused to your…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
   },
   {
    "cat": "incidents",
@@ -329,7 +329,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 9 Dec 2026, 12:12 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions.…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
+   "text": "🆕 *Google Workspace Status* · Incident\n*UPDATE: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 10 Dec 2026, 05:13 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Title The issue with ChromeOS version-pinned apps and extensions has been resolved. Description The…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
   },
   {
    "cat": "incidents",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T21:58:34Z",
+ "updated": "2026-12-09T23:43:15Z",
  "version": 1
 }
