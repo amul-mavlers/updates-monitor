@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating\n*Increased Errors for Durable Objects Alarms*\n🕒 9 Dec 2026, 05:57 IST\nCloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in [location]. We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 5 h 53 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 5 h 53 min · Minor impact\n*Unable to Change CNI Configuration*\n🕒 9 Dec 2026, 05:37 IST\nAffected: Cloud Network Interconnect (CNI)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 36 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 36 min · Minor impact\n*Access Configuration Update Delays*\n🕒 8 Dec 2026, 23:27 IST\nAffected: Access\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/uyxfli4eltgp|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T00:07:10Z",
+ "updated": "2026-12-09T00:27:26Z",
  "version": 1
 }
