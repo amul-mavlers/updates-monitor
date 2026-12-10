@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Resolved after 4 h 40 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola*\n🕒 10 Dec 2026, 20:27 IST\nAffected: Beirut, Lebanon - (BEY), Luanda, Angola - (LAD)\nCloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY) and Luanda, Angola (LAD) between 14:13 and 14:52 UTC on December 10, 2026. During this time, customers may have…\n<https://www.cloudflarestatus.com/incidents/fcxza02y1yhq|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 4 h 40 min · Minor impact\n*SSL Certificate Provisioning Delays*\n🕒 10 Dec 2026, 22:03 IST\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/xgmf2gi54roi|Read more>"
   },
   {
    "cat": "incidents",
@@ -42,7 +42,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*SSL Certificate Provisioning Delays*\n🕒 10 Dec 2026, 18:12 IST\nAffected: SSL Certificate Provisioning\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/xgmf2gi54roi|Read more>"
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola*\n🕒 10 Dec 2026, 20:27 IST\nAffected: Beirut, Lebanon - (BEY), Luanda, Angola - (LAD)\nCloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY) and Luanda, Angola (LAD) between 14:13 and 14:52 UTC on December 10, 2026. During this time, customers may have…\n<https://www.cloudflarestatus.com/incidents/fcxza02y1yhq|Read more>"
   },
   {
    "cat": "incidents",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T15:00:00Z",
+ "updated": "2026-12-10T16:33:45Z",
  "version": 1
 }
