@@ -2,6 +2,17 @@
  "cards": [
   {
    "cat": "incidents",
+   "kind": "Resolved after under a minute",
+   "live": true,
+   "note": "",
+   "source": "GitHub Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *GitHub Status* · Resolved after under a minute\n*Incident with Multiple GitHub Services*\n🕒 10 Dec 2026, 22:14 IST\nBetween 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/hq5y3z9g58bs|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 40 min · Critical impact",
    "live": true,
    "note": "",
@@ -10,17 +21,6 @@
     "Downtime"
    ],
    "text": "🟢 *GitHub Status* · Resolved after 40 min · Critical impact\n*Disruption with GitHub Actions*\n🕒 8 Dec 2026, 01:39 IST\nAffected: Actions, Pages\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/cnznxb68y8n8|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 1 h 29 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after 1 h 29 min · Minor impact\n*Incident with Actions*\n🕒 4 Dec 2026, 08:00 IST\nAffected: Actions\nOn December 4, 2026, between 00:25 UTC and 01:37 UTC, GitHub Actions, Copilot agent sessions, and code search experienced degraded availability on github.com. In GitHub Actions, an average of 11.85% of workflow runs…\n<https://stspg.io/ty2lj8g7ps5q|Read more>"
   },
   {
    "cat": "incidents",
@@ -42,7 +42,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Increased HTTP Errors in a few locations in the Middle East and Africa*\n🕒 10 Dec 2026, 20:27 IST\nAffected: Beirut, Lebanon - (BEY), Luanda, Angola - (LAD)\nCloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY) and Luanda, Angola (LAD) between 14:13 and 14:52 UTC on December 10, 2026. During this time, customers may have…\n<https://www.cloudflarestatus.com/incidents/fcxza02y1yhq|Read more>"
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Increased HTTP Errors in a few locations in the Middle East and Africa*\n🕒 10 Dec 2026, 20:27 IST\nAffected: Beirut, Lebanon - (BEY), Luanda, Angola - (LAD)\nCloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY), Luanda, Angola (LAD), and Lagos, Nigeria (LOS) between 14:13 and 15:40 UTC on December 10, 2026. During this time,…\n<https://www.cloudflarestatus.com/incidents/fcxza02y1yhq|Read more>"
   },
   {
    "cat": "incidents",
@@ -111,18 +111,6 @@
    "text": "🆕 *WordPress News* · New post\n*Join the WordPress 7.2 Release Celebration Livestream*\n🕒 24 Nov 2026, 00:36 IST\nOn December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone can watch and ask…\n<https://wordpress.org/news/2026/11/7-2-release-celebration/|Read more>"
   },
   {
-   "cat": "security",
-   "kind": "News",
-   "live": true,
-   "note": "",
-   "source": "PHP News",
-   "spaces": [
-    "WordPress & PHP",
-    "Downtime"
-   ],
-   "text": "🆕 *PHP News* · News\n*Balcan PHP 2027*\n🕒 8 Dec 2026, 17:20 IST\nBalcan PHP 2027 is a PHP and web technology conference taking place on May 15–16, 2027 in Cristian, near Brașov, Romania. The first day is dedicated to workshops and the second day to the main conference, with talks on…\n<https://www.php.net/conferences/index.php#2026-12-08-1|Read more>"
-  },
-  {
    "cat": "news",
    "kind": "News",
    "live": true,
@@ -154,6 +142,17 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *PHP News* · News\n*PHP Conference Kansai 2026 (JAPAN)*\n🕒 20 Nov 2026, 19:24 IST\nWe are excited to announce PHP Conference Kansai 2026! 🎉 About the conference PHP Conference Kansai is a technical conference where PHP engineers in the Kansai region of Japan share their knowledge and experience. It…\n<https://www.php.net/conferences/index.php#2026-11-20-1|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "News",
+   "live": true,
+   "note": "",
+   "source": "PHP News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
+   "text": "🆕 *PHP News* · News\n*PHP 8.6.0 Released!*\n🕒 19 Nov 2026, 19:31 IST\nThe PHP development team announces the immediate availability of PHP 8.6.0. This release marks a major update to the PHP language. PHP 8.6 comes with numerous improvements and new features such as: Partial Function…\n<https://www.php.net/index.php#2026-11-19-5|Read more>"
   },
   {
    "cat": "news",
@@ -549,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T16:33:45Z",
+ "updated": "2026-12-10T16:44:29Z",
  "version": 1
 }
