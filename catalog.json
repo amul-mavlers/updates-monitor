@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Disruption with some GitHub services*\n🕒 10 Dec 2026, 22:49 IST\nAffected: Pull Requests\nPull Requests is experiencing degraded availability. We are continuing to investigate.\n<https://stspg.io/63dlnl09zxzw|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Critical impact\n*Disruption with some GitHub services*\n🕒 10 Dec 2026, 22:53 IST\nAffected: Issues, Pull Requests, Actions\nActions is experiencing degraded performance. We are continuing to investigate.\n<https://stspg.io/63dlnl09zxzw|Read more>"
   },
   {
    "cat": "incidents",
@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 20 h 42 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 20 h 42 min · Minor impact\n*Temporary disruption in logpush delivery*\n🕒 10 Dec 2026, 22:52 IST\nAffected: Logs\nLogpush delivery to some destinations were delayed for 40 minutes between 20:40 UTC and 21:20 UTC on 9th December.\n<https://www.cloudflarestatus.com/incidents/q0xt1rlnok88|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Identified · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Increased HTTP Errors in a few locations in the Middle East and Africa*\n🕒 10 Dec 2026, 22:18 IST\nAffected: Beirut, Lebanon - (BEY), Luanda, Angola - (LAD)\nWe are continuing to work on a fix for the issue.\n<https://www.cloudflarestatus.com/incidents/fcxza02y1yhq|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 4 h 40 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 4 h 40 min · Minor impact\n*SSL Certificate Provisioning Delays*\n🕒 10 Dec 2026, 22:03 IST\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/xgmf2gi54roi|Read more>"
   },
   {
    "cat": "incidents",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T17:19:09Z",
+ "updated": "2026-12-10T17:23:41Z",
  "version": 1
 }
