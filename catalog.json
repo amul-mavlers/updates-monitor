@@ -208,7 +208,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*LineItem now includes returnPromises*\n🕒 10 Dec 2026, 20:30 IST\nAs of GraphQL Admin API version 2027-01 , the LineItem object has a returnPromises field. It returns the return terms that applied to the line item when it was added to the order, so your app can show or honor the…\n<https://shopify.dev/changelog/lineitem-now-includes-returnpromises|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Multiple payment accounts for third-party payment providers*\n🕒 10 Dec 2026, 22:30 IST\nPayment apps can now support a separate payment account for each business entity in a merchant’s store. When you opt in, merchants can use the same third-party payment provider across their business entities, and…\n<https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers|Read more>"
   },
   {
    "cat": "news",
@@ -219,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Mastercard Transaction Link Identifier in the Payments Apps API*\n🕒 10 Dec 2026, 16:30 IST\nMastercard returns a Transaction Link Identifier (TLID) when it processes a card payment or a card verification. Shopify uses the TLID to link later merchant-initiated payments, such as subscription renewals, to the…\n<https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*LineItem now includes returnPromises*\n🕒 10 Dec 2026, 20:30 IST\nAs of GraphQL Admin API version 2027-01 , the LineItem object has a returnPromises field. It returns the return terms that applied to the line item when it was added to the order, so your app can show or honor the…\n<https://shopify.dev/changelog/lineitem-now-includes-returnpromises|Read more>"
   },
   {
    "cat": "news",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T16:48:03Z",
+ "updated": "2026-12-10T17:00:00Z",
  "version": 1
 }
