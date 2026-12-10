@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Monitoring · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Increased HTTP Errors in a few locations in the Middle East and Africa*\n🕒 11 Dec 2026, 03:19 IST\nAffected: Beirut, Lebanon - (BEY), Lagos, Nigeria - (LOS), Luanda, Angola - (LAD), Abidjan, Côte d’Ivoire - (ABJ)\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/fcxza02y1yhq|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 26 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 1 h 26 min · Minor impact\n*Delayed Domain Registration*\n🕒 11 Dec 2026, 02:36 IST\nAffected: Registrar\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 20 h 42 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 20 h 42 min · Minor impact\n*Temporary disruption in logpush delivery*\n🕒 10 Dec 2026, 22:52 IST\nAffected: Logs\nLogpush delivery to some destinations were delayed for 40 minutes between 20:40 UTC and 21:20 UTC on 9th December.\n<https://www.cloudflarestatus.com/incidents/q0xt1rlnok88|Read more>"
   },
   {
    "cat": "incidents",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T21:06:30Z",
+ "updated": "2026-12-10T21:49:14Z",
  "version": 1
 }
