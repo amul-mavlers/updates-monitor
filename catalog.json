@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Incident with Copilot*\n🕒 10 Dec 2026, 23:38 IST\nAffected: Copilot\nCopilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.\n<https://stspg.io/1c77lncpsvrs|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Incident with Copilot*\n🕒 11 Dec 2026, 00:05 IST\nAffected: Copilot\nServer-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.\n<https://stspg.io/1c77lncpsvrs|Read more>"
   },
   {
    "cat": "incidents",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T18:08:02Z",
+ "updated": "2026-12-10T18:35:42Z",
  "version": 1
 }
