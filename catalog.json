@@ -230,18 +230,18 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.3.2 Release Notes*\n🕒 11 Dec 2026, 00:37 IST\nWooCommerce 11.3.2 hardens security and introduces better PHP 8.5 compatibility.\n<https://developer.woocommerce.com/2026/12/10/woocommerce-11-3-2/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Security update for WooCommerce 9.8.7–11.3.1*\n🕒 11 Dec 2026, 00:48 IST\nWooCommerce 11.3.2 fixes a security issue affecting versions 9.8.7–11.3.1. Update now.\n<https://developer.woocommerce.com/2026/12/10/security-update-for-woocommerce-9-8-7-11-3-1/|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "WooCommerce",
    "live": true,
    "note": "",
    "source": "WooCommerce Dev",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Simplifying local WooCommerce development with WordPress Studio*\n🕒 3 Dec 2026, 22:59 IST\nWordPress Studio makes local WooCommerce development easier with blueprints, bundled WP-CLI and WC-CLI, and integrated AI skills for design and development.\n<https://developer.woocommerce.com/2026/12/03/local-woocommerce-wordpress-studio/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.3.2 Release Notes*\n🕒 11 Dec 2026, 00:37 IST\nWooCommerce 11.3.2 hardens security and introduces better PHP 8.5 compatibility.\n<https://developer.woocommerce.com/2026/12/10/woocommerce-11-3-2/|Read more>"
   },
   {
    "cat": "news",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T19:07:12Z",
+ "updated": "2026-12-10T19:18:21Z",
  "version": 1
 }
