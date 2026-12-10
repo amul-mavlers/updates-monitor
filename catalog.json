@@ -111,6 +111,18 @@
    "text": "🆕 *WordPress News* · New post\n*Join the WordPress 7.2 Release Celebration Livestream*\n🕒 24 Nov 2026, 00:36 IST\nOn December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone can watch and ask…\n<https://wordpress.org/news/2026/11/7-2-release-celebration/|Read more>"
   },
   {
+   "cat": "security",
+   "kind": "News",
+   "live": true,
+   "note": "",
+   "source": "PHP News",
+   "spaces": [
+    "WordPress & PHP",
+    "Downtime"
+   ],
+   "text": "🆕 *PHP News* · News\n*Balcan PHP 2027*\n🕒 8 Dec 2026, 17:20 IST\nBalcan PHP 2027 is a PHP and web technology conference taking place on May 15–16, 2027 in Cristian, near Brașov, Romania. The first day is dedicated to workshops and the second day to the main conference, with talks on…\n<https://www.php.net/conferences/index.php#2026-12-08-1|Read more>"
+  },
+  {
    "cat": "news",
    "kind": "News",
    "live": true,
@@ -142,17 +154,6 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *PHP News* · News\n*PHP Conference Kansai 2026 (JAPAN)*\n🕒 20 Nov 2026, 19:24 IST\nWe are excited to announce PHP Conference Kansai 2026! 🎉 About the conference PHP Conference Kansai is a technical conference where PHP engineers in the Kansai region of Japan share their knowledge and experience. It…\n<https://www.php.net/conferences/index.php#2026-11-20-1|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "News",
-   "live": true,
-   "note": "",
-   "source": "PHP News",
-   "spaces": [
-    "WordPress & PHP"
-   ],
-   "text": "🆕 *PHP News* · News\n*PHP 8.6.0 Released!*\n🕒 19 Nov 2026, 19:31 IST\nThe PHP development team announces the immediate availability of PHP 8.6.0. This release marks a major update to the PHP language. PHP 8.6 comes with numerous improvements and new features such as: Partial Function…\n<https://www.php.net/index.php#2026-11-19-5|Read more>"
   },
   {
    "cat": "news",
@@ -207,7 +208,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Service account tokens can no longer read an app's client secret*\n🕒 8 Dec 2026, 19:30 IST\nStarting December 8, 2026, Shopify stops returning an app's client secret and credentials refresh token to service account tokens with restricted app access. This includes App Automation Tokens, which are now service…\n<https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*New custom apps must enable access to protected customer data*\n🕒 10 Dec 2026, 05:30 IST\nStarting today, all apps need access to protected customer data before they can read customer data with Shopify's APIs. You can enable access for your app in the Dev Dashboard. What changed Partner custom apps and apps…\n<https://shopify.dev/changelog/new-custom-apps-must-enable-access-to-protected-customer-data|Read more>"
   },
   {
    "cat": "news",
@@ -218,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Transfer custom apps to merchant organizations*\n🕒 6 Dec 2026, 01:30 IST\nYou can now transfer a custom app from your Partner organization to the merchant organization where it's installed. Transfers happen directly in the Dev Dashboard. The app keeps its client ID, client secret, access…\n<https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Service account tokens can no longer read an app's client secret*\n🕒 8 Dec 2026, 19:30 IST\nStarting December 8, 2026, Shopify stops returning an app's client secret and credentials refresh token to service account tokens with restricted app access. This includes App Automation Tokens, which are now service…\n<https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets|Read more>"
   },
   {
    "cat": "news",
@@ -548,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-09T23:43:15Z",
+ "updated": "2026-12-10T00:00:00Z",
  "version": 1
 }
