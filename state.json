@@ -1952,6 +1952,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/organize-files-in-directories-with-the-graphql-admin-api",
     "https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers",
     "https://shopify.dev/changelog/lineitem-now-includes-returnpromises",
     "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api",
