@@ -1939,6 +1939,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/lineitem-now-includes-returnpromises",
     "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api",
     "https://shopify.dev/changelog/new-custom-apps-must-enable-access-to-protected-customer-data",
     "https://shopify.dev/changelog/selling-plans-x-bundles",

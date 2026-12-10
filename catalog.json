@@ -207,7 +207,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Mastercard Transaction Link Identifier in the Payments Apps API*\n🕒 10 Dec 2026, 16:30 IST\nMastercard returns a Transaction Link Identifier (TLID) when it processes a card payment or a card verification. Shopify uses the TLID to link later merchant-initiated payments, such as subscription renewals, to the…\n<https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*LineItem now includes returnPromises*\n🕒 10 Dec 2026, 20:30 IST\nAs of GraphQL Admin API version 2027-01 , the LineItem object has a returnPromises field. It returns the return terms that applied to the line item when it was added to the order, so your app can show or honor the…\n<https://shopify.dev/changelog/lineitem-now-includes-returnpromises|Read more>"
   },
   {
    "cat": "news",
@@ -218,7 +218,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*New custom apps must enable access to protected customer data*\n🕒 10 Dec 2026, 05:30 IST\nStarting today, all apps need access to protected customer data before they can read customer data with Shopify's APIs. You can enable access for your app in the Dev Dashboard. What changed Partner custom apps and apps…\n<https://shopify.dev/changelog/new-custom-apps-must-enable-access-to-protected-customer-data|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Mastercard Transaction Link Identifier in the Payments Apps API*\n🕒 10 Dec 2026, 16:30 IST\nMastercard returns a Transaction Link Identifier (TLID) when it processes a card payment or a card verification. Shopify uses the TLID to link later merchant-initiated payments, such as subscription renewals, to the…\n<https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api|Read more>"
   },
   {
    "cat": "news",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T14:57:27Z",
+ "updated": "2026-12-10T15:00:00Z",
  "version": 1
 }
