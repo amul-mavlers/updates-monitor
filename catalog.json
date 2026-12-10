@@ -221,15 +221,15 @@
    "text": "🆕 *Shopify Changelog* · Changelog\n*LineItem now includes returnPromises*\n🕒 10 Dec 2026, 20:30 IST\nAs of GraphQL Admin API version 2027-01 , the LineItem object has a returnPromises field. It returns the return terms that applied to the line item when it was added to the order, so your app can show or honor the…\n<https://shopify.dev/changelog/lineitem-now-includes-returnpromises|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "WooCommerce",
    "live": true,
    "note": "",
    "source": "WooCommerce Dev",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Simplifying local WooCommerce development with WordPress Studio*\n🕒 3 Dec 2026, 22:59 IST\nWordPress Studio makes local WooCommerce development easier with blueprints, bundled WP-CLI and WC-CLI, and integrated AI skills for design and development.\n<https://developer.woocommerce.com/2026/12/03/local-woocommerce-wordpress-studio/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.3.2 Release Notes*\n🕒 11 Dec 2026, 00:37 IST\nWooCommerce 11.3.2 hardens security and introduces better PHP 8.5 compatibility.\n<https://developer.woocommerce.com/2026/12/10/woocommerce-11-3-2/|Read more>"
   },
   {
    "cat": "news",
@@ -240,7 +240,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Changes to block integration hook timing in WooCommerce 11.4*\n🕒 3 Dec 2026, 13:36 IST\nWooCommerce 11.4 and 11.5 introduce performance optimizations around block initialization. Read the full advisory to see how this may affect integrations.\n<https://developer.woocommerce.com/2026/12/03/block-integration-hook-timing-11-4/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Simplifying local WooCommerce development with WordPress Studio*\n🕒 3 Dec 2026, 22:59 IST\nWordPress Studio makes local WooCommerce development easier with blueprints, bundled WP-CLI and WC-CLI, and integrated AI skills for design and development.\n<https://developer.woocommerce.com/2026/12/03/local-woocommerce-wordpress-studio/|Read more>"
   },
   {
    "cat": "news",
@@ -548,6 +548,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T19:00:35Z",
+ "updated": "2026-12-10T19:07:12Z",
  "version": 1
 }
