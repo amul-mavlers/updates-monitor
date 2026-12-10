@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*SSL Certificate Provisioning Delays*\n🕒 10 Dec 2026, 17:23 IST\nAffected: SSL Certificate Provisioning\nCloudflare is investigating delays in provisioning SSL certificates specific to Google. New SSL certificate provisioning is taking up to 120 minutes. SSL certificates already in production remain unaffected and are…\n<https://www.cloudflarestatus.com/incidents/xgmf2gi54roi|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 7 h 48 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 7 h 48 min · Minor impact\n*Temporary Audit logs ingestion issues*\n🕒 10 Dec 2026, 03:28 IST\nAffected: Audit Logs\nCloudflare experienced temporary ingestion issues for our Audit Logs v1 product between 14:10 to 18:45UTC on 9th December 2026. Ingestion is now restored, logs not ingested during the affected period will be backfilled.\n<https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 16 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 16 min · Minor impact\n*Increased errors with Cloudflare Workers and Pages Uploads*\n🕒 10 Dec 2026, 02:59 IST\nAffected: Workers, Pages\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo|Read more>"
   },
   {
    "cat": "incidents",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-10T11:00:00Z",
+ "updated": "2026-12-10T11:53:04Z",
  "version": 1
 }
