@@ -1956,6 +1956,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/prepare-targets-for-shopify-functions",
     "https://shopify.dev/changelog/dev-dashboard-logs-show-errors-from-pos-ui-extensions",
     "https://shopify.dev/changelog/declarative-collection-reorders-with-operation",
     "https://shopify.dev/changelog/read-variant-scoped-collection-membership-with-memberships",
