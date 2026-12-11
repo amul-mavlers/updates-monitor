@@ -208,7 +208,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Multiple payment accounts for third-party payment providers*\n🕒 10 Dec 2026, 22:30 IST\nPayment apps can now support a separate payment account for each business entity in a merchant’s store. When you opt in, merchants can use the same third-party payment provider across their business entities, and…\n<https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Search metaobjects in Shopify Functions*\n🕒 11 Dec 2026, 19:30 IST\nStarting in API version 2027-01 , you can use the new metaobjects field on Shop in a function’s input query to read and search multiple entries of an app-owned metaobject type. This is an additive change, so existing…\n<https://shopify.dev/changelog/search-metaobjects-in-shopify-functions|Read more>"
   },
   {
    "cat": "news",
@@ -219,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*LineItem now includes returnPromises*\n🕒 10 Dec 2026, 20:30 IST\nAs of GraphQL Admin API version 2027-01 , the LineItem object has a returnPromises field. It returns the return terms that applied to the line item when it was added to the order, so your app can show or honor the…\n<https://shopify.dev/changelog/lineitem-now-includes-returnpromises|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Multiple payment accounts for third-party payment providers*\n🕒 10 Dec 2026, 22:30 IST\nPayment apps can now support a separate payment account for each business entity in a merchant’s store. When you opt in, merchants can use the same third-party payment provider across their business entities, and…\n<https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers|Read more>"
   },
   {
    "cat": "security",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T01:06:19Z",
+ "updated": "2026-12-11T14:00:00Z",
  "version": 1
 }
