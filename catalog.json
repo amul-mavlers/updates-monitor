@@ -208,7 +208,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*New blog_reference and list.blog_reference metafield definition types*\n🕒 11 Dec 2026, 20:30 IST\nAs of API version 2027-01, metafields can reference blogs in the shop's online store. The GraphQL Admin API and the Storefront API support two new metafield definition types, blog_reference and list.blog_reference . No…\n<https://shopify.dev/changelog/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Read created and updated sources with CollectionUpdatePayload.changes in API version 2027-01*\n🕒 11 Dec 2026, 22:30 IST\nAs of API version 2027-01 in the GraphQL Admin API, the CollectionUpdatePayload.changes field returns the sources that a collectionUpdate mutation created or explicitly updated, along with the inclusion and exclusion…\n<https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes|Read more>"
   },
   {
    "cat": "news",
@@ -219,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Search metaobjects in Shopify Functions*\n🕒 11 Dec 2026, 19:30 IST\nStarting in API version 2027-01 , you can use the new metaobjects field on Shop in a function’s input query to read and search multiple entries of an app-owned metaobject type. This is an additive change, so existing…\n<https://shopify.dev/changelog/search-metaobjects-in-shopify-functions|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Add linkedCollections field to CollectionSource in API version 2027-01*\n🕒 11 Dec 2026, 22:30 IST\nAs of API version 2027-01 in the GraphQL Admin API, the CollectionSource.linkedCollections connection returns the collections that use a collection source. This change is additive, so existing queries keep working and…\n<https://shopify.dev/changelog/add-linkedcollections-field-to-collectionsource|Read more>"
   },
   {
    "cat": "security",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T16:30:12Z",
+ "updated": "2026-12-11T17:00:00Z",
  "version": 1
 }

@@ -1960,6 +1960,10 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes",
+    "https://shopify.dev/changelog/add-linkedcollections-field-to-collectionsource",
+    "https://shopify.dev/changelog/write-offs-in-the-graphql-admin-and-customer-api",
+    "https://shopify.dev/changelog/polaris-2-1-r-c-1",
     "https://shopify.dev/changelog/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference",
     "https://shopify.dev/changelog/search-metaobjects-in-shopify-functions",
     "https://shopify.dev/changelog/prepare-targets-for-shopify-functions",
