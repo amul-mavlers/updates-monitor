@@ -318,7 +318,18 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Google Workspace Status* · Incident\n*RESOLVED: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 10 Dec 2026, 05:13 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Preliminary Incident Report We sincerely apologize for the disruption this incident caused to your…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
+   "text": "🆕 *Google Workspace Status* · Incident\n*RESOLVED: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 12 Dec 2026, 00:13 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Incident Report Summary During the reported incident window from 4 December 2026 at 11:16 PT to 8…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
+  },
+  {
+   "cat": "incidents",
+   "kind": "Incident",
+   "live": true,
+   "note": "",
+   "source": "Google Workspace Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🆕 *Google Workspace Status* · Incident\n*RESOLVED: Title ChromeOS customers are experiencing issues installing version-pinned apps and extensions. Description We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04…*\n🕒 12 Dec 2026, 00:13 IST\nIncident began at 2026-12-04 19:16 and ended at 2026-12-09 06:09 (times are in Coordinated Universal Time (UTC) ). Preliminary Incident Report We sincerely apologize for the disruption this incident caused to your…\n<https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T17:00:00Z",
+ "updated": "2026-12-11T18:43:35Z",
  "version": 1
 }
