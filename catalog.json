@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *GitHub Status* · Resolved after 58 min · Minor impact\n*Incident with Copilot*\n🕒 11 Dec 2026, 00:30 IST\nAffected: Copilot\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/1c77lncpsvrs|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 58 min · Minor impact\n*Incident with Copilot*\n🕒 11 Dec 2026, 00:30 IST\nAffected: Copilot\nOn December 10, 2026, beginning at 16:50 UTC, some GitHub Copilot users could not see or select models normally available in their editors, Copilot CLI, and Copilot apps. A problem loading the settings that determine…\n<https://stspg.io/1c77lncpsvrs|Read more>"
   },
   {
    "cat": "incidents",
