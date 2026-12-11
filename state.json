@@ -1957,6 +1957,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference",
     "https://shopify.dev/changelog/search-metaobjects-in-shopify-functions",
     "https://shopify.dev/changelog/prepare-targets-for-shopify-functions",
     "https://shopify.dev/changelog/dev-dashboard-logs-show-errors-from-pos-ui-extensions",

@@ -208,7 +208,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Search metaobjects in Shopify Functions*\n🕒 11 Dec 2026, 19:30 IST\nStarting in API version 2027-01 , you can use the new metaobjects field on Shop in a function’s input query to read and search multiple entries of an app-owned metaobject type. This is an additive change, so existing…\n<https://shopify.dev/changelog/search-metaobjects-in-shopify-functions|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*New blog_reference and list.blog_reference metafield definition types*\n🕒 11 Dec 2026, 20:30 IST\nAs of API version 2027-01, metafields can reference blogs in the shop's online store. The GraphQL Admin API and the Storefront API support two new metafield definition types, blog_reference and list.blog_reference . No…\n<https://shopify.dev/changelog/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference|Read more>"
   },
   {
    "cat": "news",
@@ -219,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Multiple payment accounts for third-party payment providers*\n🕒 10 Dec 2026, 22:30 IST\nPayment apps can now support a separate payment account for each business entity in a merchant’s store. When you opt in, merchants can use the same third-party payment provider across their business entities, and…\n<https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Search metaobjects in Shopify Functions*\n🕒 11 Dec 2026, 19:30 IST\nStarting in API version 2027-01 , you can use the new metaobjects field on Shop in a function’s input query to read and search multiple entries of an app-owned metaobject type. This is an additive change, so existing…\n<https://shopify.dev/changelog/search-metaobjects-in-shopify-functions|Read more>"
   },
   {
    "cat": "security",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T14:00:00Z",
+ "updated": "2026-12-11T15:00:00Z",
  "version": 1
 }
