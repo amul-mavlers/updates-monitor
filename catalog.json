@@ -20,7 +20,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *GitHub Status* · Resolved after 15 min · Critical impact\n*Disruption with some GitHub services*\n🕒 10 Dec 2026, 23:02 IST\nAffected: Issues, Pull Requests, Actions\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/63dlnl09zxzw|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 15 min · Critical impact\n*Disruption with some GitHub services*\n🕒 10 Dec 2026, 23:02 IST\nAffected: Issues, Pull Requests, Actions\nOn December 10, 2026, between 17:04 and 17:17 UTC, some requests to GitHub.com and the GitHub API failed. During this time, nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and…\n<https://stspg.io/63dlnl09zxzw|Read more>"
   },
   {
    "cat": "incidents",
