@@ -244,15 +244,15 @@
    "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.3.2 Release Notes*\n🕒 11 Dec 2026, 00:37 IST\nWooCommerce 11.3.2 hardens security and introduces better PHP 8.5 compatibility.\n<https://developer.woocommerce.com/2026/12/10/woocommerce-11-3-2/|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Laravel",
    "live": true,
    "note": "",
    "source": "Laravel News",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default*\n🕒 10 Dec 2026, 19:30 IST\nLaravel's dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when you upgrade. The post Laravel PHP's dimensions Rule Now Rejects SVG…\n<https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Packagist Imports GitHub Security Advisories*\n🕒 11 Dec 2026, 19:30 IST\nPackagist now imports GitHub security advisories directly from package repositories. Incorrect version ranges briefly blocked some Laravel updates. The post Packagist Imports GitHub Security Advisories appeared first…\n<https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -263,7 +263,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Job Exception Reporting and Replica Reads in Laravel PHP 13.46*\n🕒 9 Dec 2026, 19:30 IST\nLaravel 13.46 adds Worker::reportUsing() for queued job exceptions, DB::usingReadPdo() for sticky connections, and Process::inheritStdio(). The post Job Exception Reporting and Replica Reads in Laravel PHP 13.46…\n<https://laravel-news.com/laravel-13-46-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default*\n🕒 10 Dec 2026, 19:30 IST\nLaravel's dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when you upgrade. The post Laravel PHP's dimensions Rule Now Rejects SVG…\n<https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
