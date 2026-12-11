@@ -67,6 +67,50 @@
    "text": "🟢 *Shopify Status* · Resolved after 3 h 5 min · Major impact\n*Some POS transactions are not completing on iOS devices Actions*\n🕒 25 Jun 2025, 02:22 IST\nAffected: Point of Sale\nBetween 16:31 UTC and 19:48 UTC, we experienced an issue due to which some POS transactions could not be completed as expected. A fix was implemented at 17:44 UTC which resolved the issue. The monitoring period for…\n<https://stspg.io/tn2csdqxzfnn|Read more>"
   },
   {
+   "cat": "news",
+   "kind": "New post",
+   "live": true,
+   "note": "",
+   "source": "WordPress News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
+   "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 “Vince”*\n🕒 8 Dec 2026, 21:33 IST\nWordPress releases are named after jazz musicians who left a lasting mark on music. WordPress 7.2, code-named “Vince,” honors Vince Guaraldi, the gifted San Francisco pianist and composer whose warm, joyful music is…\n<https://wordpress.org/news/2026/12/vince/|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "New post",
+   "live": true,
+   "note": "",
+   "source": "WordPress News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
+   "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 Release Candidate 4*\n🕒 1 Dec 2026, 21:02 IST\nThis version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it’s recommended to evaluate RC4 on…\n<https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "New post",
+   "live": true,
+   "note": "",
+   "source": "WordPress News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
+   "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 Release Candidate 3*\n🕒 24 Nov 2026, 21:23 IST\nRelease Candidate 3 (“RC3”) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on…\n<https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "New post",
+   "live": true,
+   "note": "",
+   "source": "WordPress News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
+   "text": "🆕 *WordPress News* · New post\n*Join the WordPress 7.2 Release Celebration Livestream*\n🕒 24 Nov 2026, 00:36 IST\nOn December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone can watch and ask…\n<https://wordpress.org/news/2026/11/7-2-release-celebration/|Read more>"
+  },
+  {
    "cat": "security",
    "kind": "News",
    "live": true,
@@ -156,15 +200,15 @@
    "text": "🆕 *PHP Releases* · New release\n*PHP 8.3.37 released!*\n🕒 19 Nov 2026, 05:30 IST\nThere is a new PHP release in town!\n<http://php.net/releases/8_3_37.php|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Changelog",
    "live": true,
    "note": "",
    "source": "Shopify Changelog",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Public apps without an IP allowlist will be uninstalled*\n🕒 12 Dec 2026, 00:15 IST\nPublic apps that aren't enforcing an IP allowlist have been delisted from the Shopify App Store and blocked from new installs since November 20, 2026. These apps will now be uninstalled from all merchant stores and…\n<https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*App security updates: Patch your ID token validation*\n🕒 12 Dec 2026, 03:15 IST\nKeep up the app security momentum. We’re just three weeks out from the January 1, 2027 deadlines that need attention from public app builders, plus a library update we recommend making today, new protections for custom…\n<https://shopify.dev/changelog/app-security-updates-patch-your-id-token-validation|Read more>"
   },
   {
    "cat": "news",
@@ -175,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Read created and updated sources with CollectionUpdatePayload.changes in API version 2027-01*\n🕒 11 Dec 2026, 22:30 IST\nAs of API version 2027-01 in the GraphQL Admin API, the CollectionUpdatePayload.changes field returns the sources that a collectionUpdate mutation created or explicitly updated, along with the inclusion and exclusion…\n<https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Public apps without an IP allowlist will be uninstalled*\n🕒 12 Dec 2026, 00:15 IST\nPublic apps that aren't enforcing an IP allowlist have been delisted from the Shopify App Store and blocked from new installs since November 20, 2026. These apps will now be uninstalled from all merchant stores and…\n<https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled|Read more>"
   },
   {
    "cat": "security",
@@ -505,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T18:45:00Z",
+ "updated": "2026-12-11T21:45:00Z",
  "version": 1
 }
