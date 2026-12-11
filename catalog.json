@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated R2 error rates in Western North America region*\n🕒 11 Dec 2026, 21:45 IST\nAffected: R2\nCloudflare is investigating elevated error rates affecting requests to buckets in Western North America (WNAM). We are working to mitigate the issue and will provide further updates shortly.\n<https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Elevated R2 error rates in Eastern North America region*\n🕒 11 Dec 2026, 21:53 IST\nAffected: R2\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T16:15:03Z",
+ "updated": "2026-12-11T16:23:23Z",
  "version": 1
 }
