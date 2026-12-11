@@ -200,6 +200,17 @@
    "text": "🆕 *PHP Releases* · New release\n*PHP 8.3.37 released!*\n🕒 19 Nov 2026, 05:30 IST\nThere is a new PHP release in town!\n<http://php.net/releases/8_3_37.php|Read more>"
   },
   {
+   "cat": "news",
+   "kind": "Changelog",
+   "live": true,
+   "note": "",
+   "source": "Shopify Changelog",
+   "spaces": [
+    "News"
+   ],
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Polaris 2.1-r.c available to test*\n🕒 12 Dec 2026, 05:00 IST\nThe Polaris 2.1 release candidate brings new picker, field, and table components; adds selection, sorting, filters, and nested rows to the table component; fixes many accessibility and layout bugs; and raises the…\n<https://shopify.dev/changelog/polaris-2-1-r-c-1|Read more>"
+  },
+  {
    "cat": "security",
    "kind": "Changelog",
    "live": true,
@@ -209,17 +220,6 @@
     "Downtime"
    ],
    "text": "🆕 *Shopify Changelog* · Changelog\n*App security updates: Patch your ID token validation*\n🕒 12 Dec 2026, 03:15 IST\nKeep up the app security momentum. We’re just three weeks out from the January 1, 2027 deadlines that need attention from public app builders, plus a library update we recommend making today, new protections for custom…\n<https://shopify.dev/changelog/app-security-updates-patch-your-id-token-validation|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "Changelog",
-   "live": true,
-   "note": "",
-   "source": "Shopify Changelog",
-   "spaces": [
-    "News"
-   ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Public apps without an IP allowlist will be uninstalled*\n🕒 12 Dec 2026, 00:15 IST\nPublic apps that aren't enforcing an IP allowlist have been delisted from the Shopify App Store and blocked from new installs since November 20, 2026. These apps will now be uninstalled from all merchant stores and…\n<https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled|Read more>"
   },
   {
    "cat": "security",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T21:45:00Z",
+ "updated": "2026-12-11T23:30:00Z",
  "version": 1
 }
