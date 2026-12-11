@@ -208,7 +208,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Read created and updated sources with CollectionUpdatePayload.changes in API version 2027-01*\n🕒 11 Dec 2026, 22:30 IST\nAs of API version 2027-01 in the GraphQL Admin API, the CollectionUpdatePayload.changes field returns the sources that a collectionUpdate mutation created or explicitly updated, along with the inclusion and exclusion…\n<https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Public apps without an IP allowlist will be uninstalled*\n🕒 12 Dec 2026, 00:15 IST\nPublic apps that aren't enforcing an IP allowlist have been delisted from the Shopify App Store and blocked from new installs since November 20, 2026. These apps will now be uninstalled from all merchant stores and…\n<https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled|Read more>"
   },
   {
    "cat": "news",
@@ -219,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Add linkedCollections field to CollectionSource in API version 2027-01*\n🕒 11 Dec 2026, 22:30 IST\nAs of API version 2027-01 in the GraphQL Admin API, the CollectionSource.linkedCollections connection returns the collections that use a collection source. This change is additive, so existing queries keep working and…\n<https://shopify.dev/changelog/add-linkedcollections-field-to-collectionsource|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Read created and updated sources with CollectionUpdatePayload.changes in API version 2027-01*\n🕒 11 Dec 2026, 22:30 IST\nAs of API version 2027-01 in the GraphQL Admin API, the CollectionUpdatePayload.changes field returns the sources that a collectionUpdate mutation created or explicitly updated, along with the inclusion and exclusion…\n<https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes|Read more>"
   },
   {
    "cat": "security",
@@ -549,6 +549,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T18:43:35Z",
+ "updated": "2026-12-11T18:45:00Z",
  "version": 1
 }

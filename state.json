@@ -1962,6 +1962,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled",
     "https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes",
     "https://shopify.dev/changelog/add-linkedcollections-field-to-collectionsource",
     "https://shopify.dev/changelog/write-offs-in-the-graphql-admin-and-customer-api",
