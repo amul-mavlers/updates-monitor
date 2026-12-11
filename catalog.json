@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated R2 error rates in Western North America region*\n🕒 11 Dec 2026, 21:45 IST\nAffected: R2\nCloudflare is investigating elevated error rates affecting requests to buckets in Western North America (WNAM). We are working to mitigate the issue and will provide further updates shortly.\n<https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 10 h 8 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 10 h 8 min · Minor impact\n*Increased HTTP Errors in a few locations in the Middle East and Africa*\n🕒 11 Dec 2026, 06:36 IST\nAffected: Beirut, Lebanon - (BEY), Lagos, Nigeria - (LOS), Luanda, Angola - (LAD), Abidjan, Côte d’Ivoire - (ABJ)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/fcxza02y1yhq|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 1 h 26 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 26 min · Minor impact\n*Delayed Domain Registration*\n🕒 11 Dec 2026, 02:36 IST\nAffected: Registrar\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T15:00:00Z",
+ "updated": "2026-12-11T16:15:03Z",
  "version": 1
 }
