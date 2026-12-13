@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *GitHub Status* · Monitoring · Minor impact\n*Incident with Webhooks*\n🕒 14 Dec 2026, 01:00 IST\nAffected: Webhooks\nThe degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.\n<https://stspg.io/33nzwkgs8tkx|Read more>"
+   "text": "🟡 *GitHub Status* · Monitoring · Minor impact\n*Incident with Webhooks*\n🕒 14 Dec 2026, 01:17 IST\nAffected: Webhooks\nWe have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions.\n<https://stspg.io/33nzwkgs8tkx|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-13T19:30:35Z",
+ "updated": "2026-12-13T19:47:00Z",
  "version": 1
 }
