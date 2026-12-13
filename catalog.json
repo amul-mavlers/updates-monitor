@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 20 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 20 min · Minor impact\n*Network Performance Issues in Paris, France*\n🕒 13 Dec 2026, 16:46 IST\nAffected: Network\nCloudflare is aware that between 10:56 and 11:00 UTC, there were Network Performance issues in Paris, France (CDG) datacenter. Users may have seen an increase in HTTP errors. This has since been recovered.\n<https://www.cloudflarestatus.com/incidents/21nr44vfl9we|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 15 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 15 min · Minor impact\n*Elevated R2 error rates in Eastern North America region*\n🕒 11 Dec 2026, 22:00 IST\nAffected: R2\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 10 h 8 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 10 h 8 min · Minor impact\n*Increased HTTP Errors in a few locations in the Middle East and Africa*\n🕒 11 Dec 2026, 06:36 IST\nAffected: Beirut, Lebanon - (BEY), Lagos, Nigeria - (LOS), Luanda, Angola - (LAD), Abidjan, Côte d’Ivoire - (ABJ)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/fcxza02y1yhq|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-11T23:30:00Z",
+ "updated": "2026-12-13T11:16:20Z",
  "version": 1
 }
