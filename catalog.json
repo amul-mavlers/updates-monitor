@@ -208,18 +208,18 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Polaris 2.1-r.c available to test*\n🕒 12 Dec 2026, 05:00 IST\nThe Polaris 2.1 release candidate brings new picker, field, and table components; adds selection, sorting, filters, and nested rows to the table component; fixes many accessibility and layout bugs; and raises the…\n<https://shopify.dev/changelog/polaris-2-1-r-c-1|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Manage merchant tax registrations with the Tax Registration API and webhook*\n🕒 12 Dec 2026, 22:30 IST\nStarting in GraphQL Admin API 2027-01 , approved Shopify Tax Platform partners can query, upsert, delete, and subscribe to changes for a merchant’s tax registrations using the taxRegistrations query, the…\n<https://shopify.dev/changelog/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "Changelog",
    "live": true,
    "note": "",
    "source": "Shopify Changelog",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*App security updates: Patch your ID token validation*\n🕒 12 Dec 2026, 03:15 IST\nKeep up the app security momentum. We’re just three weeks out from the January 1, 2027 deadlines that need attention from public app builders, plus a library update we recommend making today, new protections for custom…\n<https://shopify.dev/changelog/app-security-updates-patch-your-id-token-validation|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Polaris 2.1-r.c available to test*\n🕒 12 Dec 2026, 05:00 IST\nThe Polaris 2.1 release candidate brings new picker, field, and table components; adds selection, sorting, filters, and nested rows to the table component; fixes many accessibility and layout bugs; and raises the…\n<https://shopify.dev/changelog/polaris-2-1-r-c-1|Read more>"
   },
   {
    "cat": "security",

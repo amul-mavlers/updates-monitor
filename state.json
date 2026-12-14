@@ -1975,6 +1975,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook",
     "https://shopify.dev/changelog/app-security-updates-patch-your-id-token-validation",
     "https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled",
     "https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes",
