@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Network Performance Issues in Luoyang Beijiao, China*\n🕒 14 Dec 2026, 13:45 IST\nAffected: Network, Luoyang, China - (LYA)\nCloudflare has identified issues with network performance in Luoyang Beijiao, China. We are working to mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/7ylz2503s1lg|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Network Performance Issues in Luoyang Beijiao, China*\n🕒 14 Dec 2026, 14:06 IST\nAffected: Network, Luoyang, China - (LYA)\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/7ylz2503s1lg|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-14T08:15:41Z",
+ "updated": "2026-12-14T08:36:23Z",
  "version": 1
 }
