@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *GitHub Status* · Resolved after 1 h 47 min · Minor impact\n*Incident with Webhooks*\n🕒 14 Dec 2026, 02:30 IST\nAffected: Webhooks\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/33nzwkgs8tkx|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 1 h 47 min · Minor impact\n*Incident with Webhooks*\n🕒 14 Dec 2026, 02:30 IST\nAffected: Webhooks\nOn December 13, 2026, from 17:25 through 19:23 UTC, some requests to the webhooks REST API were slow or failed. About 0.54% of requests to the webhooks REST API failed during this period, with a peak one-minute failure…\n<https://stspg.io/33nzwkgs8tkx|Read more>"
   },
   {
    "cat": "incidents",
