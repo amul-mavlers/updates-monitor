@@ -244,15 +244,15 @@
    "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.3.2 Release Notes*\n🕒 11 Dec 2026, 00:37 IST\nWooCommerce 11.3.2 hardens security and introduces better PHP 8.5 compatibility.\n<https://developer.woocommerce.com/2026/12/10/woocommerce-11-3-2/|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "Laravel",
    "live": true,
    "note": "",
    "source": "Laravel News",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Packagist Imports GitHub Security Advisories*\n🕒 11 Dec 2026, 19:30 IST\nPackagist now imports GitHub security advisories directly from package repositories. Incorrect version ranges briefly blocked some Laravel updates. The post Packagist Imports GitHub Security Advisories appeared first…\n<https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Decide with Jev: Test AI Rules with Fakes and Real Examples*\n🕒 14 Dec 2026, 19:30 IST\nIn the last episode of Decide with Jev, we test the checker two ways: with the Laravel AI SDK fake for our PHP rules, and with a labeled review sheet for the model itself. The post Decide with Jev: Test AI Rules with…\n<https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -263,7 +263,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default*\n🕒 10 Dec 2026, 19:30 IST\nLaravel's dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when you upgrade. The post Laravel PHP's dimensions Rule Now Rejects SVG…\n<https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Build a GitHub Release Watchlist with Laravel Rust*\n🕒 14 Dec 2026, 19:30 IST\nBuild a GitHub release watchlist for Laravel Rust and two packages. Decode JSON into Rust structs, render a view, and fake HTTP requests in a test. The post Build a GitHub Release Watchlist with Laravel Rust appeared…\n<https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-14T08:50:14Z",
+ "updated": "2026-12-14T14:00:00Z",
  "version": 1
 }
