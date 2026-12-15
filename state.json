@@ -321,6 +321,7 @@
   ],
   "_health": {},
   "Cloudflare Status": [
+    "v7x1svm4k0n6|2026-12-15T16:23:22.216Z",
     "rjv72moeuff7|2026-12-14T18:00:19.945Z",
     "rjv72moeuff7|2026-12-14T17:00:32.072Z",
     "s6llvj0j56jq|2026-12-14T15:59:16.955Z",
@@ -4115,5 +4116,20 @@
     "tag:www.google.com,2026:feed:oZGf98jg394wcUgUyu8G.5VXKzGb3wSKg9egyKtnd|2026-12-07T23:38:16+00:00",
     "tag:www.google.com,2026:feed:BoKRw5LNb3Vb2NadUJRU.2hVqZumrXRuXhBJL2BYb|2026-09-25T16:53:22+00:00"
   ],
-  "_failed": {}
+  "_failed": {},
+  "_outbox": [
+    {
+      "key": "Cloudflare Status|v7x1svm4k0n6|2026-12-15T16:23:22.216Z",
+      "posted_at": "2026-12-15T16:25:28Z",
+      "source": "Cloudflare Status",
+      "kind": "Investigating \u00b7 Minor impact",
+      "category": "incidents",
+      "title": "AI Gateway Meta models returning 503 errors",
+      "spaces": [
+        "Downtime"
+      ],
+      "text": "\ud83d\udd34 *Cloudflare Status* \u00b7 Investigating \u00b7 Minor impact\n*AI Gateway Meta models returning 503 errors*\n\ud83d\udd52 15 Dec 2026, 21:53 IST\nAffected: AI Gateway\nWe are currently investigating an issue where requests to Meta models through AI Gateway unified billing are returning 503 errors. Our team is currently investigating this issue.\n<https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6|Read more>",
+      "link": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6"
+    }
+  ]
 }
