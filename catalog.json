@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Cloudflare Workers API Error*\n🕒 16 Dec 2026, 00:04 IST\nAffected: Workers\nCloudflare identified an increased errors when interacting with Workers API and Workers configuration in the dashboard. Customers might experience longer wait times on Workers endpoints, particularly when deploying a…\n<https://www.cloudflarestatus.com/incidents/opouehn312z5|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Cloudflare Workers API Error*\n🕒 16 Dec 2026, 00:12 IST\nAffected: Workers\nAPI is recovering\n<https://www.cloudflarestatus.com/incidents/opouehn312z5|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-15T18:34:23Z",
+ "updated": "2026-12-15T18:42:00Z",
  "version": 1
 }
