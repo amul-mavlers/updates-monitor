@@ -252,7 +252,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)*\n🕒 15 Dec 2026, 19:30 IST\nAdd a form to your Laravel Rust release watchlist. Validate GitHub repository names, save them in SQLite with a model, and test the form. The post Save GitHub Repos to Your Laravel Rust Watchlist (Part 2) appeared…\n<https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*State of PHP 2026: How Laravel Developers Use AI*\n🕒 15 Dec 2026, 21:00 IST\nThe State of PHP 2026 report is out. See how Laravel developers use AI agents, whether they still write tests, and which PHP features they want next. The post State of PHP 2026: How Laravel Developers Use AI appeared…\n<https://laravel-news.com/state-of-php-2026?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -263,7 +263,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Control How Laravel PHP Reports Queue Job Exceptions*\n🕒 15 Dec 2026, 19:15 IST\nLaravel's Worker::reportUsing() lets you report queue job exceptions only when a job fails, and log the attempts that are released and retried. The post Control How Laravel PHP Reports Queue Job Exceptions appeared…\n<https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)*\n🕒 15 Dec 2026, 19:30 IST\nAdd a form to your Laravel Rust release watchlist. Validate GitHub repository names, save them in SQLite with a model, and test the form. The post Save GitHub Repos to Your Laravel Rust Watchlist (Part 2) appeared…\n<https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-15T14:00:00Z",
+ "updated": "2026-12-15T15:30:00Z",
  "version": 1
 }
