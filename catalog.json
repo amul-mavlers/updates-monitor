@@ -75,17 +75,6 @@
    "spaces": [
     "WordPress & PHP"
    ],
-   "text": "🆕 *WordPress News* · New post\n*WordCamp India 2027 is Coming to Ahmedabad*\n🕒 15 Dec 2026, 22:26 IST\nKem Cho, WordPress Community! Ahmedabad, Gujarat, will host WordCamp India 2027, marking the very first edition of WordCamp India as a flagship event. The local team is planning for November 2027. First announced at…\n<https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "New post",
-   "live": true,
-   "note": "",
-   "source": "WordPress News",
-   "spaces": [
-    "WordPress & PHP"
-   ],
    "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 “Vince”*\n🕒 8 Dec 2026, 21:33 IST\nWordPress releases are named after jazz musicians who left a lasting mark on music. WordPress 7.2, code-named “Vince,” honors Vince Guaraldi, the gifted San Francisco pianist and composer whose warm, joyful music is…\n<https://wordpress.org/news/2026/12/vince/|Read more>"
   },
   {
@@ -109,6 +98,29 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 Release Candidate 3*\n🕒 24 Nov 2026, 21:23 IST\nRelease Candidate 3 (“RC3”) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on…\n<https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "New post",
+   "live": true,
+   "note": "",
+   "source": "WordPress News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
+   "text": "🆕 *WordPress News* · New post\n*Join the WordPress 7.2 Release Celebration Livestream*\n🕒 24 Nov 2026, 00:36 IST\nOn December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone can watch and ask…\n<https://wordpress.org/news/2026/11/7-2-release-celebration/|Read more>"
+  },
+  {
+   "cat": "security",
+   "kind": "News",
+   "live": true,
+   "note": "",
+   "source": "PHP News",
+   "spaces": [
+    "WordPress & PHP",
+    "Downtime"
+   ],
+   "text": "🆕 *PHP News* · News\n*Balcan PHP 2027*\n🕒 8 Dec 2026, 17:20 IST\nBalcan PHP 2027 is a PHP and web technology conference taking place on May 15–16, 2027 in Cristian, near Brașov, Romania. The first day is dedicated to workshops and the second day to the main conference, with talks on…\n<https://www.php.net/conferences/index.php#2026-12-08-1|Read more>"
   },
   {
    "cat": "news",
@@ -142,17 +154,6 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *PHP News* · News\n*PHP Conference Kansai 2026 (JAPAN)*\n🕒 20 Nov 2026, 19:24 IST\nWe are excited to announce PHP Conference Kansai 2026! 🎉 About the conference PHP Conference Kansai is a technical conference where PHP engineers in the Kansai region of Japan share their knowledge and experience. It…\n<https://www.php.net/conferences/index.php#2026-11-20-1|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "News",
-   "live": true,
-   "note": "",
-   "source": "PHP News",
-   "spaces": [
-    "WordPress & PHP"
-   ],
-   "text": "🆕 *PHP News* · News\n*PHP 8.6.0 Released!*\n🕒 19 Nov 2026, 19:31 IST\nThe PHP development team announces the immediate availability of PHP 8.6.0. This release marks a major update to the PHP language. PHP 8.6 comes with numerous improvements and new features such as: Partial Function…\n<https://www.php.net/index.php#2026-11-19-5|Read more>"
   },
   {
    "cat": "news",
@@ -207,7 +208,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Manage merchant tax registrations with the Tax Registration API and webhook*\n🕒 14 Dec 2026, 22:30 IST\nStarting in GraphQL Admin API 2027-01 , approved Shopify Tax Platform partners can query, upsert, delete, and subscribe to changes for a merchant’s tax registrations using the taxRegistrations query, the…\n<https://shopify.dev/changelog/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*New customerPaymentMethodRemoteBillingAddressUpdate mutation corrects the billing address on a remote payment method*\n🕒 15 Dec 2026, 22:30 IST\nAs of GraphQL Admin API version 2027-01 , you can now use the customerPaymentMethodRemoteBillingAddressUpdate mutation to correct the billing address on a customer's PayPal billing agreement, or on a remote credit card…\n<https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method|Read more>"
   },
   {
    "cat": "news",
@@ -218,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Resolved market metafields on Localization in API version 2027-01*\n🕒 14 Dec 2026, 22:30 IST\nAs of API version 2027-01 , the Storefront API, Function APIs, checkout UI extensions, and order status UI extensions add resolved market metafield fields on Localization . They return metafield values resolved across…\n<https://shopify.dev/changelog/resolved-market-metafields-on-localization-in-api-version-2027-01|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Change an order's shipping address during an order edit and get recalculated taxes*\n🕒 15 Dec 2026, 22:30 IST\nAs of GraphQL Admin API version 2027-01 , you can use the orderEditUpdateShippingAddress mutation to change an order's shipping address in an order edit session. The mutation returns a CalculatedOrder with taxes…\n<https://shopify.dev/changelog/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes|Read more>"
   },
   {
    "cat": "security",
@@ -537,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-15T16:56:21Z",
+ "updated": "2026-12-15T17:00:00Z",
  "version": 1
 }
