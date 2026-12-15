@@ -219,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Manage merchant tax registrations with the Tax Registration API and webhook*\n🕒 12 Dec 2026, 22:30 IST\nStarting in GraphQL Admin API 2027-01 , approved Shopify Tax Platform partners can query, upsert, delete, and subscribe to changes for a merchant’s tax registrations using the taxRegistrations query, the…\n<https://shopify.dev/changelog/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Customer's last order now respects your app's order access scopes*\n🕒 14 Dec 2026, 22:30 IST\nIf your app can read only some of a store's orders, Customer.lastOrder now returns the customer's last order only if your app can read it, and null otherwise. Make sure your app handles a null last order. What changed…\n<https://shopify.dev/changelog/customer-last-order-now-respects-the-callers-order-access-scopes|Read more>"
   },
   {
    "cat": "security",
