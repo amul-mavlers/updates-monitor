@@ -1985,6 +1985,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/shop-campaigns-data-in-shopifyql-s-shop_campaign_insights-is-now-grouped-by-order-date",
     "https://shopify.dev/changelog/order-source-identifiers-are-limited-to-255-characters",
     "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method",
     "https://shopify.dev/changelog/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes",
