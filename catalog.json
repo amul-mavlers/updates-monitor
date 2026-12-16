@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Identified · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Magic Transit packet loss in São Paulo*\n🕒 16 Dec 2026, 21:50 IST\nCloudflare has identified an issue affecting Magic Transit customers with Advanced TCP Protection enabled whose traffic is served from our São Paulo, Brazil (GRU) data centers. Since approximately 10:20 UTC on December…\n<https://www.cloudflarestatus.com/incidents/228mnyxy3xlo|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 20 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 1 h 20 min · Minor impact\n*R2 performance issues in Chicago, Illinois*\n🕒 16 Dec 2026, 14:59 IST\nAffected: Chicago, United States - (ORD), R2\nThis incident is cancelled as there is no customer impact.\n<https://www.cloudflarestatus.com/incidents/6owxhywx68cl|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 6 h 59 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 6 h 59 min · Minor impact\n*AI Gateway Meta models returning 503 errors*\n🕒 16 Dec 2026, 04:52 IST\nAffected: AI Gateway\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-16T15:30:00Z",
+ "updated": "2026-12-16T16:20:39Z",
  "version": 1
 }
