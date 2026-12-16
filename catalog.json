@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*R2 performance issues in Chicago, Illinois*\n🕒 16 Dec 2026, 13:39 IST\nAffected: Chicago, United States - (ORD), R2\nCloudflare is investigating R2 performance issues in Chicago. Users may experience elevated error rates. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/6owxhywx68cl|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 6 h 59 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 6 h 59 min · Minor impact\n*AI Gateway Meta models returning 503 errors*\n🕒 16 Dec 2026, 04:52 IST\nAffected: AI Gateway\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 13 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 13 min · Minor impact\n*Cloudflare Workers API Error*\n🕒 16 Dec 2026, 00:17 IST\nAffected: Workers\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/opouehn312z5|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-15T23:22:36Z",
+ "updated": "2026-12-16T08:09:20Z",
  "version": 1
 }
