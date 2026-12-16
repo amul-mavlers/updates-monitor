@@ -321,6 +321,8 @@
   ],
   "_health": {},
   "Cloudflare Status": [
+    "228mnyxy3xlo|2026-12-16T18:12:19.119Z",
+    "p99730j8ttvg|2026-12-16T18:10:34.483Z",
     "94d2g3oppbr9|2026-12-16T17:17:51.843Z",
     "w0k01jfoym2f|2026-12-16T17:17:51.843Z",
     "228mnyxy3xlo|2026-12-16T16:51:10.759Z",
@@ -1993,6 +1995,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/prepare-session-queries-for-expanded-server-side-activity",
     "https://shopify.dev/changelog/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts",
     "https://shopify.dev/changelog/function-backed-admin-api-objects-now-share-consistent-function-references",
     "https://shopify.dev/changelog/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data",
