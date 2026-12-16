@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Resolved after 1 h 20 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*R2 performance issues in Chicago, Illinois*\n🕒 16 Dec 2026, 13:39 IST\nAffected: Chicago, United States - (ORD), R2\nCloudflare is investigating R2 performance issues in Chicago. Users may experience elevated error rates. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/6owxhywx68cl|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 20 min · Minor impact\n*R2 performance issues in Chicago, Illinois*\n🕒 16 Dec 2026, 14:59 IST\nAffected: Chicago, United States - (ORD), R2\nThis incident is cancelled as there is no customer impact.\n<https://www.cloudflarestatus.com/incidents/6owxhywx68cl|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-16T08:09:20Z",
+ "updated": "2026-12-16T09:29:30Z",
  "version": 1
 }
