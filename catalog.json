@@ -111,6 +111,18 @@
    "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 Release Candidate 3*\n🕒 24 Nov 2026, 21:23 IST\nRelease Candidate 3 (“RC3”) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on…\n<https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/|Read more>"
   },
   {
+   "cat": "security",
+   "kind": "News",
+   "live": true,
+   "note": "",
+   "source": "PHP News",
+   "spaces": [
+    "WordPress & PHP",
+    "Downtime"
+   ],
+   "text": "🆕 *PHP News* · News\n*Balcan PHP 2027*\n🕒 8 Dec 2026, 17:20 IST\nBalcan PHP 2027 is a PHP and web technology conference taking place on May 15–16, 2027 in Cristian, near Brașov, Romania. The first day is dedicated to workshops and the second day to the main conference, with talks on…\n<https://www.php.net/conferences/index.php#2026-12-08-1|Read more>"
+  },
+  {
    "cat": "news",
    "kind": "News",
    "live": true,
@@ -142,17 +154,6 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *PHP News* · News\n*PHP Conference Kansai 2026 (JAPAN)*\n🕒 20 Nov 2026, 19:24 IST\nWe are excited to announce PHP Conference Kansai 2026! 🎉 About the conference PHP Conference Kansai is a technical conference where PHP engineers in the Kansai region of Japan share their knowledge and experience. It…\n<https://www.php.net/conferences/index.php#2026-11-20-1|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "News",
-   "live": true,
-   "note": "",
-   "source": "PHP News",
-   "spaces": [
-    "WordPress & PHP"
-   ],
-   "text": "🆕 *PHP News* · News\n*PHP 8.6.0 Released!*\n🕒 19 Nov 2026, 19:31 IST\nThe PHP development team announces the immediate availability of PHP 8.6.0. This release marks a major update to the PHP language. PHP 8.6 comes with numerous improvements and new features such as: Partial Function…\n<https://www.php.net/index.php#2026-11-19-5|Read more>"
   },
   {
    "cat": "news",
