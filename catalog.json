@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Magic Transit packet loss in São Paulo*\n🕒 16 Dec 2026, 21:50 IST\nCloudflare has identified an issue affecting Magic Transit customers with Advanced TCP Protection enabled whose traffic is served from our São Paulo, Brazil (GRU) data centers. Since approximately 10:20 UTC on December…\n<https://www.cloudflarestatus.com/incidents/228mnyxy3xlo|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Magic Transit packet loss in São Paulo*\n🕒 16 Dec 2026, 22:21 IST\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/228mnyxy3xlo|Read more>"
   },
   {
    "cat": "incidents",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-16T16:20:39Z",
+ "updated": "2026-12-16T16:51:10Z",
  "version": 1
 }
