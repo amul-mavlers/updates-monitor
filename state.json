@@ -1991,6 +1991,9 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts",
+    "https://shopify.dev/changelog/function-backed-admin-api-objects-now-share-consistent-function-references",
+    "https://shopify.dev/changelog/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data",
     "https://shopify.dev/changelog/shop-campaigns-data-in-shopifyql-s-shop_campaign_insights-is-now-grouped-by-order-date",
     "https://shopify.dev/changelog/order-source-identifiers-are-limited-to-255-characters",
     "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method",

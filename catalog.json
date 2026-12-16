@@ -208,7 +208,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*New customerPaymentMethodRemoteBillingAddressUpdate mutation corrects the billing address on a remote payment method*\n🕒 15 Dec 2026, 22:30 IST\nAs of GraphQL Admin API version 2027-01 , you can now use the customerPaymentMethodRemoteBillingAddressUpdate mutation to correct the billing address on a customer's PayPal billing agreement, or on a remote credit card…\n<https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*New STORE_CREDIT_PAYMENT_FAILED error code for subscription billing attempts*\n🕒 16 Dec 2026, 22:30 IST\nAs of GraphQL Admin API version 2027-01 , a subscription billing attempt returns the STORE_CREDIT_PAYMENT_FAILED error code when its store credit payment fails and Shopify processes no other payment. Earlier versions…\n<https://shopify.dev/changelog/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts|Read more>"
   },
   {
    "cat": "news",
@@ -219,7 +219,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Change an order's shipping address during an order edit and get recalculated taxes*\n🕒 15 Dec 2026, 22:30 IST\nAs of GraphQL Admin API version 2027-01 , you can use the orderEditUpdateShippingAddress mutation to change an order's shipping address in an order edit session. The mutation returns a CalculatedOrder with taxes…\n<https://shopify.dev/changelog/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Function-backed Admin API objects now share consistent function references*\n🕒 16 Dec 2026, 22:30 IST\nStarting in GraphQL Admin API version 2027-01 , function-backed objects use one consistent pattern: Read a Function through the shopifyFunction field. Get a deleted object's ID back from its delete mutation as…\n<https://shopify.dev/changelog/function-backed-admin-api-objects-now-share-consistent-function-references|Read more>"
   },
   {
    "cat": "security",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-16T16:51:10Z",
+ "updated": "2026-12-16T17:00:00Z",
  "version": 1
 }
