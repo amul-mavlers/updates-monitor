@@ -252,7 +252,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Batched Job Assertions and Queue Fixes in Laravel PHP 13.47*\n🕒 16 Dec 2026, 19:30 IST\nLaravel PHP 13.47 adds Bus::assertBatchedJob() for testing batches, FailOnException middleware on queued notifications, and MariaDB JSON fixes. The post Batched Job Assertions and Queue Fixes in Laravel PHP 13.47…\n<https://laravel-news.com/laravel-13-47-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Pelican Panel 1.0 Uses Filament to Manage Game Servers*\n🕒 16 Dec 2026, 21:00 IST\nPelican Panel 1.0 is a free, open source game server panel built on Laravel 13 and Filament 5. See how it runs Minecraft and other games in Docker. The post Pelican Panel 1.0 Uses Filament to Manage Game Servers…\n<https://laravel-news.com/pelican-panel-1-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -263,7 +263,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*State of PHP 2026: How Laravel Developers Use AI*\n🕒 15 Dec 2026, 21:00 IST\nThe State of PHP 2026 report is out. See how Laravel developers use AI agents, whether they still write tests, and which PHP features they want next. The post State of PHP 2026: How Laravel Developers Use AI appeared…\n<https://laravel-news.com/state-of-php-2026?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Batched Job Assertions and Queue Fixes in Laravel PHP 13.47*\n🕒 16 Dec 2026, 19:30 IST\nLaravel PHP 13.47 adds Bus::assertBatchedJob() for testing batches, FailOnException middleware on queued notifications, and MariaDB JSON fixes. The post Batched Job Assertions and Queue Fixes in Laravel PHP 13.47…\n<https://laravel-news.com/laravel-13-47-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -538,6 +538,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-16T15:17:16Z",
+ "updated": "2026-12-16T15:30:00Z",
  "version": 1
 }
