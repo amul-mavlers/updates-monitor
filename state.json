@@ -1092,6 +1092,7 @@
     "https://wordpress.org/news/?p=21420"
   ],
   "PHP News": [
+    "https://www.php.net/archive/2026.php#2026-12-17-1",
     "https://www.php.net/archive/2026.php#2026-12-16-1",
     "https://www.php.net/archive/2026.php#2026-12-08-1",
     "https://www.php.net/archive/2026.php#2026-11-26-1",
@@ -2913,6 +2914,7 @@
   ],
   "_dedupe": {
     "php": [
+      "php 8 2 37 php 8 3 38 php 8 4 29 php 8 5 14 and php 8 6 1",
       "balcan php 2027",
       "phpday 2027 call for papers",
       "laracon eu 2027",
