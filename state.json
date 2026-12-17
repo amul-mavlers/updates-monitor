@@ -2014,6 +2014,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items",
     "https://shopify.dev/changelog/functions-cart-input-corrected-discounts-2027-04",
     "https://shopify.dev/changelog/manage-events-subscriptions-for-individual-shops",
     "https://shopify.dev/changelog/translations-can-record-their-source",
