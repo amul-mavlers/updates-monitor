@@ -2011,6 +2011,10 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/functions-cart-input-corrected-discounts-2027-04",
+    "https://shopify.dev/changelog/manage-events-subscriptions-for-individual-shops",
+    "https://shopify.dev/changelog/translations-can-record-their-source",
+    "https://shopify.dev/changelog/read-and-set-channel-mapping-rules-with-the-graphql-admin-api",
     "https://shopify.dev/changelog/collection-type-is-deprecated",
     "https://shopify.dev/changelog/prepare-session-queries-for-expanded-server-side-activity",
     "https://shopify.dev/changelog/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts",
