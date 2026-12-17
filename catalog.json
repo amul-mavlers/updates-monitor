@@ -75,6 +75,17 @@
    "spaces": [
     "WordPress & PHP"
    ],
+   "text": "🆕 *WordPress News* · New post\n*WordPress Browser Extension Now Available for Firefox*\n🕒 17 Dec 2026, 22:41 IST\nThe official WordPress Browser Extension is now available for Firefox on desktop through Firefox Add-ons. It joins the versions released in August for Google Chrome and Chromium-based browsers in the Chrome Web Store…\n<https://wordpress.org/news/2026/12/wp-browser-extension-firefox/|Read more>"
+  },
+  {
+   "cat": "news",
+   "kind": "New post",
+   "live": true,
+   "note": "",
+   "source": "WordPress News",
+   "spaces": [
+    "WordPress & PHP"
+   ],
    "text": "🆕 *WordPress News* · New post\n*The WordPress Ski Club Collection Is Now Available*\n🕒 16 Dec 2026, 20:47 IST\nThe new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It’s been a year of building, publishing,…\n<https://wordpress.org/news/2026/12/wp-ski-club-collection/|Read more>"
   },
   {
@@ -98,17 +109,6 @@
     "WordPress & PHP"
    ],
    "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 “Vince”*\n🕒 8 Dec 2026, 21:33 IST\nWordPress releases are named after jazz musicians who left a lasting mark on music. WordPress 7.2, code-named “Vince,” honors Vince Guaraldi, the gifted San Francisco pianist and composer whose warm, joyful music is…\n<https://wordpress.org/news/2026/12/vince/|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "New post",
-   "live": true,
-   "note": "",
-   "source": "WordPress News",
-   "spaces": [
-    "WordPress & PHP"
-   ],
-   "text": "🆕 *WordPress News* · New post\n*WordPress 7.2 Release Candidate 4*\n🕒 1 Dec 2026, 21:02 IST\nThis version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it’s recommended to evaluate RC4 on…\n<https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/|Read more>"
   },
   {
    "cat": "security",
@@ -224,26 +224,26 @@
    "text": "🆕 *Shopify Changelog* · Changelog\n*Manage Events subscriptions for individual shops*\n🕒 17 Dec 2026, 22:30 IST\nStarting with version 2027-01 of the GraphQL Admin API, your app can create and manage Events subscriptions for individual shops without deploying a new app version. Filter deliveries with a metafield If shops share…\n<https://shopify.dev/changelog/manage-events-subscriptions-for-individual-shops|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "WooCommerce",
    "live": true,
    "note": "",
    "source": "WooCommerce Dev",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Security update for WooCommerce 9.8.7–11.3.1*\n🕒 11 Dec 2026, 00:48 IST\nWooCommerce 11.3.2 fixes a security issue affecting versions 9.8.7–11.3.1. Update now.\n<https://developer.woocommerce.com/2026/12/10/security-update-for-woocommerce-9-8-7-11-3-1/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4.1 Release Notes*\n🕒 17 Dec 2026, 22:52 IST\nWooCommerce 11.4.1 is the first stable release of the 11.4 cycle.\n<https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-1/|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "WooCommerce",
    "live": true,
    "note": "",
    "source": "WooCommerce Dev",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.3.2 Release Notes*\n🕒 11 Dec 2026, 00:37 IST\nWooCommerce 11.3.2 hardens security and introduces better PHP 8.5 compatibility.\n<https://developer.woocommerce.com/2026/12/10/woocommerce-11-3-2/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4 Release Notes*\n🕒 17 Dec 2026, 22:51 IST\nWooCommerce 11.4 expands MCP coverage, adds agentic commerce readiness tools, and improves Product Collections and filters.\n<https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-17T17:15:05Z",
+ "updated": "2026-12-17T17:22:06Z",
  "version": 1
 }
