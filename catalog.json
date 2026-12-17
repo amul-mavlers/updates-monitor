@@ -253,7 +253,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Laravel Rust and Go v0.4: Unique Jobs, Precognition*\n🕒 16 Dec 2026, 22:30 IST\nLaravel Rust and Laravel Go 0.4.0 add unique queue jobs, live form validation with Precognition, filtered eager loads, and authentication events. The post Laravel Rust and Go v0.4: Unique Jobs, Precognition appeared…\n<https://laravel-news.com/laravel-rust-go-0-4-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Handling Interrupted Streams in the Laravel AI SDK*\n🕒 17 Dec 2026, 19:30 IST\nKeep partial replies visible when an AI stream cuts out. Build a Laravel chat that marks interrupted Claude replies and test it with Http::fake(). The post Handling Interrupted Streams in the Laravel AI SDK appeared…\n<https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -264,7 +264,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Pelican Panel 1.0 Uses Filament to Manage Game Servers*\n🕒 16 Dec 2026, 21:00 IST\nPelican Panel 1.0 is a free, open source game server panel built on Laravel 13 and Filament 5. See how it runs Minecraft and other games in Docker. The post Pelican Panel 1.0 Uses Filament to Manage Game Servers…\n<https://laravel-news.com/pelican-panel-1-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Test Batched Jobs in Laravel PHP With assertBatchedJob()*\n🕒 17 Dec 2026, 19:15 IST\nUse Bus::assertBatchedJob() in Laravel PHP to test which jobs were batched, how many, and with what data, without reading the batch by index. The post Test Batched Jobs in Laravel PHP With assertBatchedJob() appeared…\n<https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -539,6 +539,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-17T13:10:05Z",
+ "updated": "2026-12-17T14:00:00Z",
  "version": 1
 }
