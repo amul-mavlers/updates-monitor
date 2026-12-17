@@ -4129,6 +4129,7 @@
     "/blog/video/welcome-to-the-node-blog"
   ],
   "Patchstack": [
+    "https://patchstack.com/articles/node-js-26-15-1-security-release-critical-vulnerability-patched/",
     "https://patchstack.com/articles/php-8-6-1-security-release-15-vulnerabilities-default-wordpress-sites-not-exposed/",
     "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/",
     "https://patchstack.com/articles/nodejs-december-2026-security-release/",
