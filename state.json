@@ -2003,6 +2003,11 @@
     "http://php.net/archive/2015.php#id2015-01-06-1"
   ],
   "PHP Releases": [
+    "http://php.net/releases/8_6_1.php",
+    "http://php.net/releases/8_5_14.php",
+    "http://php.net/releases/8_4_29.php",
+    "http://php.net/releases/8_3_38.php",
+    "http://php.net/releases/8_2_37.php",
     "http://php.net/releases/8_6_0.php",
     "http://php.net/releases/8_5_13.php",
     "http://php.net/releases/8_4_28.php",
@@ -2923,6 +2928,11 @@
   ],
   "_dedupe": {
     "php": [
+      "php 8 6 1",
+      "php 8 5 14",
+      "php 8 4 29",
+      "php 8 3 38",
+      "php 8 2 37",
       "php 8 2 37 php 8 3 38 php 8 4 29 php 8 5 14 and php 8 6 1",
       "balcan php 2027",
       "phpday 2027 call for papers",
