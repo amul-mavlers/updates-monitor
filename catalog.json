@@ -202,15 +202,15 @@
    "text": "🆕 *PHP Releases* · New release\n*PHP 8.3.38 released!*\n🕒 17 Dec 2026, 05:30 IST\nThere is a new PHP release in town!\n<http://php.net/releases/8_3_38.php|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Changelog",
    "live": true,
    "note": "",
    "source": "Shopify Changelog",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Introducing Partner Health for all partners*\n🕒 18 Dec 2026, 02:00 IST\nPartner Health is rolling out to Partner organizations in the Dev Dashboard and Organization settings. You can see your organization’s standing, Establishing or Good , and complete two baseline setup tasks before…\n<https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Important security updates released for Shopify’s official app packages*\n🕒 18 Dec 2026, 03:50 IST\nWe've released security updates for Shopify's official app packages for JavaScript, Ruby, PHP, and Python, and published a GitHub Security Advisory for each update. Upgrade to the patched versions as soon as possible,…\n<https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages|Read more>"
   },
   {
    "cat": "news",
@@ -221,7 +221,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Shopify Functions cart input corrects discount allocations and fixed-amount values in API version 2027-04*\n🕒 17 Dec 2026, 22:30 IST\nAs of API version 2027-04, the Shopify Functions cart input gives correct discount data for bundle lines, split lines, and fixed-amount discounts. Earlier versions give wrong data in these three cases. If your function…\n<https://shopify.dev/changelog/functions-cart-input-corrected-discounts-2027-04|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Introducing Partner Health for all partners*\n🕒 18 Dec 2026, 02:00 IST\nPartner Health is rolling out to Partner organizations in the Dev Dashboard and Organization settings. You can see your organization’s standing, Establishing or Good , and complete two baseline setup tasks before…\n<https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-17T20:30:00Z",
+ "updated": "2026-12-17T22:20:00Z",
  "version": 1
 }
