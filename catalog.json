@@ -298,7 +298,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Exploitation Attempts Observed Against Meta Box AIO Privilege Escalation (CVE-2026-13355)*\n🕒 17 Dec 2026, 18:40 IST\nThis blog post is about an Unauthenticated Privilege Escalation vulnerability in the Meta Box AIO plugin and two of the Meta Box extensions it bundles. Patchstack has issued a mitigation rule to protect against…\n<https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*PHP 8.6.1 Security Release: 15 Vulnerabilities, Default WordPress Sites Not Exposed*\n🕒 17 Dec 2026, 22:00 IST\nPHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 came out on 17 December 2026 with fixes for 15 vulnerabilities, each with its own GitHub security advisory. Five are rated critical, three high and seven medium. All 15…\n<https://patchstack.com/articles/php-8-6-1-security-release-15-vulnerabilities-default-wordpress-sites-not-exposed/|Read more>"
   },
   {
    "cat": "security",
@@ -309,7 +309,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Patchstack* · Security blog\n*Node.js December 2026 Security Release: 17 Vulnerabilities Fixed*\n🕒 9 Dec 2026, 16:45 IST\nOn December 9, 2026, Node.js put out 22.24.0, 24.24.0 and 26.15.0, a security release for every supported line. It fixes 17 vulnerabilities, scored between 3.3 and 8.1 on CVSS. Updating is the fix for all of them.…\n<https://patchstack.com/articles/nodejs-december-2026-security-release/|Read more>"
+   "text": "🆕 *Patchstack* · Security blog\n*Exploitation Attempts Observed Against Meta Box AIO Privilege Escalation (CVE-2026-13355)*\n🕒 17 Dec 2026, 18:40 IST\nThis blog post is about an Unauthenticated Privilege Escalation vulnerability in the Meta Box AIO plugin and two of the Meta Box extensions it bundles. Patchstack has issued a mitigation rule to protect against…\n<https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-17T14:00:00Z",
+ "updated": "2026-12-17T16:30:25Z",
  "version": 1
 }
