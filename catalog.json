@@ -202,6 +202,17 @@
    "text": "🆕 *PHP Releases* · New release\n*PHP 8.3.38 released!*\n🕒 17 Dec 2026, 05:30 IST\nThere is a new PHP release in town!\n<http://php.net/releases/8_3_38.php|Read more>"
   },
   {
+   "cat": "news",
+   "kind": "Changelog",
+   "live": true,
+   "note": "",
+   "source": "Shopify Changelog",
+   "spaces": [
+    "News"
+   ],
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Merchant organization custom apps are now paused after 180 days of no activity*\n🕒 18 Dec 2026, 22:00 IST\nShopify now pauses API access for custom apps owned by a merchant organization after 180 days of no activity. This protects stores by preventing unused access tokens from being misused if they're ever exposed. Paused…\n<https://shopify.dev/changelog/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity|Read more>"
+  },
+  {
    "cat": "security",
    "kind": "Changelog",
    "live": true,
@@ -211,17 +222,6 @@
     "Downtime"
    ],
    "text": "🆕 *Shopify Changelog* · Changelog\n*Important security updates released for Shopify’s official app packages*\n🕒 18 Dec 2026, 03:50 IST\nWe've released security updates for Shopify's official app packages for JavaScript, Ruby, PHP, and Python, and published a GitHub Security Advisory for each update. Upgrade to the patched versions as soon as possible,…\n<https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "Changelog",
-   "live": true,
-   "note": "",
-   "source": "Shopify Changelog",
-   "spaces": [
-    "News"
-   ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Introducing Partner Health for all partners*\n🕒 18 Dec 2026, 02:00 IST\nPartner Health is rolling out to Partner organizations in the Dev Dashboard and Organization settings. You can see your organization’s standing, Establishing or Good , and complete two baseline setup tasks before…\n<https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-18T14:00:00Z",
+ "updated": "2026-12-18T16:30:00Z",
  "version": 1
 }

@@ -2026,6 +2026,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity",
     "https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages",
     "https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard",
     "https://shopify.dev/changelog/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items",
