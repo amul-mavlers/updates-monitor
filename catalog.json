@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 16 h 56 min · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 16 h 56 min · Minor impact\n*Network Performance Issues in Asia Pacific*\n🕒 18 Dec 2026, 10:56 IST\nAffected: Network\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/yjleq6nkou95|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Identified · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Increased HTTP Response Times*\n🕒 18 Dec 2026, 08:03 IST\nAffected: CDN/Cache\nWe're deploying a fix starting Friday 18 December 2026 at 06:00 UTC. While the fix is being deployed, you might see: Brief slow requests: a small share of requests may take 2–10 seconds to start responding. This can…\n<https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Network Performance Issues in Asia Pacific*\n🕒 17 Dec 2026, 18:22 IST\nAffected: Network\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/yjleq6nkou95|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-18T02:33:55Z",
+ "updated": "2026-12-18T05:26:09Z",
  "version": 1
 }
