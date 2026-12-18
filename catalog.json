@@ -2,28 +2,6 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Resolved after under a minute",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after under a minute\n*Incident with GitHub Services*\n🕒 17 Dec 2026, 22:40 IST\nOn December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and…\n<https://stspg.io/bnq8nqh1cvg9|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 42 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after 42 min · Minor impact\n*Disruption with some GitHub services due to Docker outage*\n🕒 17 Dec 2026, 03:18 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/hg6l0hwynzn8|Read more>"
-  },
-  {
-   "cat": "incidents",
    "kind": "Investigating · Minor impact",
    "live": true,
    "note": "",
@@ -43,28 +21,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 20 min · Minor impact\n*Increased latency and packet loss in Mumbai and New Delhi.*\n🕒 18 Dec 2026, 12:24 IST\nAffected: Mumbai, India - (BOM), New Delhi, India - (DEL)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/2m7q8p369qhi|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 33 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Shopify Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Shopify Status* · Resolved after 33 min · Minor impact\n*Shop Pay unavailable*\n🕒 25 Jun 2025, 05:00 IST\nAffected: Checkout\nThis incident has been resolved.\n<https://stspg.io/1nx1vcvd553l|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 3 h 5 min · Major impact",
-   "live": true,
-   "note": "",
-   "source": "Shopify Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Shopify Status* · Resolved after 3 h 5 min · Major impact\n*Some POS transactions are not completing on iOS devices Actions*\n🕒 25 Jun 2025, 02:22 IST\nAffected: Point of Sale\nBetween 16:31 UTC and 19:48 UTC, we experienced an issue due to which some POS transactions could not be completed as expected. A fix was implemented at 17:44 UTC which resolved the issue. The monitoring period for…\n<https://stspg.io/tn2csdqxzfnn|Read more>"
   },
   {
    "cat": "news",
@@ -210,18 +166,18 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Merchant organization custom apps are now paused after 180 days of no activity*\n🕒 18 Dec 2026, 22:00 IST\nShopify now pauses API access for custom apps owned by a merchant organization after 180 days of no activity. This protects stores by preventing unused access tokens from being misused if they're ever exposed. Paused…\n<https://shopify.dev/changelog/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Added updatedAt field to InventoryTransfer, InventoryShipment, and InventoryCount*\n🕒 18 Dec 2026, 22:30 IST\nThe GraphQL Admin API adds a non-null updatedAt field to InventoryTransfer , InventoryShipment , and InventoryCount starting in API version 2027-01 . Apps that read inventory transfers, shipments, or counts can use…\n<https://shopify.dev/changelog/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "Changelog",
    "live": true,
    "note": "",
    "source": "Shopify Changelog",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Important security updates released for Shopify’s official app packages*\n🕒 18 Dec 2026, 03:50 IST\nWe've released security updates for Shopify's official app packages for JavaScript, Ruby, PHP, and Python, and published a GitHub Security Advisory for each update. Upgrade to the patched versions as soon as possible,…\n<https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*REST Admin API fulfillment responses will require protected customer data access for customer fields*\n🕒 18 Dec 2026, 22:30 IST\nStarting January 19, 2027, REST Admin API fulfillment responses will apply protected customer data rules in all API versions, rolling out gradually over the following weeks. If your app isn't approved for a customer's…\n<https://shopify.dev/changelog/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +496,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-18T16:30:00Z",
+ "updated": "2026-12-18T17:00:00Z",
  "version": 1
 }

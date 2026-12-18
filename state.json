@@ -324,7 +324,10 @@
     "zw1hbx2yyhvr|2026-09-04T22:26:46.740Z",
     "r05vk75c594j|2026-09-04T22:23:34.887Z"
   ],
-  "_health": {},
+  "_health": {
+    "GitHub Status": 1,
+    "Shopify Status": 1
+  },
   "Cloudflare Status": [
     "iapg10m4xi5y|2026-12-18T16:14:23.578Z",
     "qknwl1v68721|2026-12-18T07:25:49.797Z",
@@ -2026,6 +2029,10 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount",
+    "https://shopify.dev/changelog/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields",
+    "https://shopify.dev/changelog/record-inventory-counts-and-track-stock-by-bin",
+    "https://shopify.dev/changelog/adding-idempotency-for-returns-mutations",
     "https://shopify.dev/changelog/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity",
     "https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages",
     "https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard",
