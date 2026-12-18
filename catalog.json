@@ -254,7 +254,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Handling Interrupted Streams in the Laravel AI SDK*\n🕒 17 Dec 2026, 19:30 IST\nKeep partial replies visible when an AI stream cuts out. Build a Laravel chat that marks interrupted Claude replies and test it with Http::fake(). The post Handling Interrupted Streams in the Laravel AI SDK appeared…\n<https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Fail Queued Notifications Without Retries in Laravel PHP*\n🕒 18 Dec 2026, 19:30 IST\nUse the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones. The post Fail Queued Notifications Without Retries in Laravel PHP appeared…\n<https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -265,7 +265,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Test Batched Jobs in Laravel PHP With assertBatchedJob()*\n🕒 17 Dec 2026, 19:15 IST\nUse Bus::assertBatchedJob() in Laravel PHP to test which jobs were batched, how many, and with what data, without reading the batch by index. The post Test Batched Jobs in Laravel PHP With assertBatchedJob() appeared…\n<https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Handling Interrupted Streams in the Laravel AI SDK*\n🕒 17 Dec 2026, 19:30 IST\nKeep partial replies visible when an AI stream cuts out. Build a Laravel chat that marks interrupted Claude replies and test it with Http::fake(). The post Handling Interrupted Streams in the Laravel AI SDK appeared…\n<https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-18T07:25:49Z",
+ "updated": "2026-12-18T14:00:00Z",
  "version": 1
 }
