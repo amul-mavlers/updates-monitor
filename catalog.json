@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Increased latency and packet loss in Mumbai and New Delhi.*\n🕒 18 Dec 2026, 12:04 IST\nAffected: Mumbai, India - (BOM), New Delhi, India - (DEL)\nCloudflare is aware of increased latency and packet loss for customers in Mumbai and New Delhi and is investigating.\n<https://www.cloudflarestatus.com/incidents/2m7q8p369qhi|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Increased latency and packet loss in Mumbai and New Delhi.*\n🕒 18 Dec 2026, 12:11 IST\nAffected: Mumbai, India - (BOM), New Delhi, India - (DEL)\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/2m7q8p369qhi|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-18T06:34:29Z",
+ "updated": "2026-12-18T06:41:22Z",
  "version": 1
 }
