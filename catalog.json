@@ -254,7 +254,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Fail Queued Notifications Without Retries in Laravel PHP*\n🕒 18 Dec 2026, 19:30 IST\nUse the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones. The post Fail Queued Notifications Without Retries in Laravel PHP appeared…\n<https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Laravel News Community: Share Laravel Packages and Tips*\n🕒 19 Dec 2026, 00:00 IST\nShare packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter. The post Laravel News Community: Share Laravel Packages and Tips…\n<https://laravel-news.com/laravel-news-community?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -265,7 +265,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Handling Interrupted Streams in the Laravel AI SDK*\n🕒 17 Dec 2026, 19:30 IST\nKeep partial replies visible when an AI stream cuts out. Build a Laravel chat that marks interrupted Claude replies and test it with Http::fake(). The post Handling Interrupted Streams in the Laravel AI SDK appeared…\n<https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Fail Queued Notifications Without Retries in Laravel PHP*\n🕒 18 Dec 2026, 19:30 IST\nUse the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones. The post Fail Queued Notifications Without Retries in Laravel PHP appeared…\n<https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-18T17:12:41Z",
+ "updated": "2026-12-18T18:30:00Z",
  "version": 1
 }
