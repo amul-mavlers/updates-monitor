@@ -9,18 +9,18 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *GitHub Status* · Resolved after under a minute\n*Incident with GitHub Services*\n🕒 17 Dec 2026, 22:40 IST\nOn December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and…\n<https://stspg.io/bnq8nqh1cvg9|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after under a minute\n*Incident with GitHub services*\n🕒 19 Dec 2026, 02:09 IST\nOn December 18, starting around 19:55 UTC, some users may have encountered errors when pushing commits or using Git Large File Storage (LFS). The errors followed a network infrastructure change we made to curb abusive…\n<https://stspg.io/jt93n27lr5hb|Read more>"
   },
   {
    "cat": "incidents",
-   "kind": "Resolved after 42 min · Minor impact",
+   "kind": "Resolved after under a minute",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟢 *GitHub Status* · Resolved after 42 min · Minor impact\n*Disruption with some GitHub services due to Docker outage*\n🕒 17 Dec 2026, 03:18 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/hg6l0hwynzn8|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after under a minute\n*Incident with GitHub Services*\n🕒 17 Dec 2026, 22:40 IST\nOn December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and…\n<https://stspg.io/bnq8nqh1cvg9|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-18T18:30:00Z",
+ "updated": "2026-12-18T20:39:28Z",
  "version": 1
 }
