@@ -210,7 +210,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Added updatedAt field to InventoryTransfer, InventoryShipment, and InventoryCount*\n🕒 18 Dec 2026, 22:30 IST\nThe GraphQL Admin API adds a non-null updatedAt field to InventoryTransfer , InventoryShipment , and InventoryCount starting in API version 2027-01 . Apps that read inventory transfers, shipments, or counts can use…\n<https://shopify.dev/changelog/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*write_market_metafields scope restricted to app-owned market metafields*\n🕒 18 Dec 2026, 22:30 IST\nYou can no longer use the write_market_metafields access scope to write to merchant-owned market metafields or definitions. This is a breaking change across all supported GraphQL Admin API versions if your app uses…\n<https://shopify.dev/changelog/write_market_metafields-scope-restricted-to-app-owned-market-metafields|Read more>"
   },
   {
    "cat": "news",
@@ -221,7 +221,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*REST Admin API fulfillment responses will require protected customer data access for customer fields*\n🕒 18 Dec 2026, 22:30 IST\nStarting January 19, 2027, REST Admin API fulfillment responses will apply protected customer data rules in all API versions, rolling out gradually over the following weeks. If your app isn't approved for a customer's…\n<https://shopify.dev/changelog/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Added updatedAt field to InventoryTransfer, InventoryShipment, and InventoryCount*\n🕒 18 Dec 2026, 22:30 IST\nThe GraphQL Admin API adds a non-null updatedAt field to InventoryTransfer , InventoryShipment , and InventoryCount starting in API version 2027-01 . Apps that read inventory transfers, shipments, or counts can use…\n<https://shopify.dev/changelog/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount|Read more>"
   },
   {
    "cat": "news",
