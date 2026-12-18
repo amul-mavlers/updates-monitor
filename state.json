@@ -2031,6 +2031,7 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/polaris-2-1-release-candidate-update",
     "https://shopify.dev/changelog/write_market_metafields-scope-restricted-to-app-owned-market-metafields",
     "https://shopify.dev/changelog/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount",
     "https://shopify.dev/changelog/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields",
