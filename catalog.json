@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*PagerDuty Alert Delivery Delays*\n🕒 19 Dec 2026, 20:16 IST\nAffected: Notifications\nCloudflare is investigating delays in PagerDuty alert delivery. Some alerts may arrive up to 30 minutes later than expected. Other alert delivery methods are not affected. Cloudflare is working to restore normal…\n<https://www.cloudflarestatus.com/incidents/t5adk43k0vij|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 23 h 57 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 23 h 57 min · Minor impact\n*Increased HTTP Response Times*\n🕒 18 Dec 2026, 22:42 IST\nAffected: CDN/Cache\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Investigating · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Incorrect geo location for some Cloudflare WARP users*\n🕒 18 Dec 2026, 12:55 IST\nAffected: WARP\nCloudflare is investigating issues with customers using Cloudflare WARP dedicated egress IPs being incorrectly geolocated by some third party services.\n<https://www.cloudflarestatus.com/incidents/qknwl1v68721|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-18T22:00:00Z",
+ "updated": "2026-12-19T14:46:32Z",
  "version": 1
 }
