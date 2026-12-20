@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Network Performance Issues in São Paulo, Brazil*\n🕒 20 Dec 2026, 02:51 IST\nAffected: São Paulo, Brazil - (GRU)\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/1se6byabmz0c|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Network Performance Issues in São Paulo, Brazil*\n🕒 20 Dec 2026, 13:06 IST\nAffected: São Paulo, Brazil - (GRU)\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/1se6byabmz0c|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-19T21:21:01Z",
+ "updated": "2026-12-20T07:36:49Z",
  "version": 1
 }
