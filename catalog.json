@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Increased HTTP Errors in Amsterdam*\n🕒 21 Dec 2026, 19:57 IST\nAffected: Amsterdam, Netherlands - (AMS)\nCloudflare is investigating an increased level of HTTP errors in Amsterdam (AMS). We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/afbqfnpw4xve|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 20 h 18 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 20 h 18 min · Minor impact\n*Network Performance Issues in São Paulo, Brazil*\n🕒 20 Dec 2026, 21:23 IST\nAffected: São Paulo, Brazil - (GRU)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/1se6byabmz0c|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 1 h 1 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 1 min · Minor impact\n*PagerDuty Alert Delivery Delays*\n🕒 19 Dec 2026, 21:18 IST\nAffected: Notifications\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/t5adk43k0vij|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-21T14:00:00Z",
+ "updated": "2026-12-21T14:27:17Z",
  "version": 1
 }
