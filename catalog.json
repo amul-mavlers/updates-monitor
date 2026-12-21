@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Increased HTTP Errors in Amsterdam*\n🕒 21 Dec 2026, 19:57 IST\nAffected: Amsterdam, Netherlands - (AMS)\nCloudflare is investigating an increased level of HTTP errors in Amsterdam (AMS). We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/afbqfnpw4xve|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Increased HTTP Errors in Amsterdam*\n🕒 21 Dec 2026, 20:10 IST\nAffected: Amsterdam, Netherlands - (AMS)\nA fix has been implemented and we are monitoring the results. Impact was observed between 13:35 and 13:51 UTC.\n<https://www.cloudflarestatus.com/incidents/afbqfnpw4xve|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-21T14:27:17Z",
+ "updated": "2026-12-21T14:40:33Z",
  "version": 1
 }
