@@ -210,18 +210,18 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Polaris 2.1 release candidate update*\n🕒 19 Dec 2026, 03:30 IST\npolaris-2.1-rc.js and @shopify/polaris-types@next now include new table filters, React 18 event handler support, and layout, accessibility, and performance fixes. If your app is using 2.1-rc, you'll get the updates…\n<https://shopify.dev/changelog/polaris-2-1-release-candidate-update|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*App security updates: Update your Shopify app packages*\n🕒 21 Dec 2026, 23:30 IST\nThis is our last weekly security roundup before the holidays, so you can focus on finishing the year strong. This week's updates cover security fixes for our official app packages, final reminders for January 1…\n<https://shopify.dev/changelog/app-security-updates-update-your-shopify-app-packages|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Changelog",
    "live": true,
    "note": "",
    "source": "Shopify Changelog",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*write_market_metafields scope restricted to app-owned market metafields*\n🕒 18 Dec 2026, 22:30 IST\nYou can no longer use the write_market_metafields access scope to write to merchant-owned market metafields or definitions. This is a breaking change across all supported GraphQL Admin API versions if your app uses…\n<https://shopify.dev/changelog/write_market_metafields-scope-restricted-to-app-owned-market-metafields|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Polaris 2.1 release candidate update*\n🕒 19 Dec 2026, 03:30 IST\npolaris-2.1-rc.js and @shopify/polaris-types@next now include new table filters, React 18 event handler support, and layout, accessibility, and performance fixes. If your app is using 2.1-rc, you'll get the updates…\n<https://shopify.dev/changelog/polaris-2-1-release-candidate-update|Read more>"
   },
   {
    "cat": "news",
