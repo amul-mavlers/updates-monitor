@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 2 d 17 h · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 2 d 17 h · Minor impact\n*Elevated R2 error rates in Europe*\n🕒 21 Dec 2026, 23:42 IST\nCloudflare has resolved an issue that caused elevated rates of 503 errors for R2 read requests in Western Europe (WEUR) and Eastern Europe (EEUR) on 19 December from 12:34 to 19:01 UTC. Services have returned to normal…\n<https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Investigating · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Incorrect geo location for some Cloudflare WARP users*\n🕒 21 Dec 2026, 21:05 IST\nAffected: WARP\nWe’re continuing to investigate an issue that prevents some Cloudflare One users from signing in to Microsoft 365. Some connections are being reported as coming from the wrong country, which can block sign-ins for…\n<https://www.cloudflarestatus.com/incidents/qknwl1v68721|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Increased HTTP Errors in Amsterdam*\n🕒 21 Dec 2026, 20:10 IST\nAffected: Amsterdam, Netherlands - (AMS)\nA fix has been implemented and we are monitoring the results. Impact was observed between 13:35 and 13:51 UTC.\n<https://www.cloudflarestatus.com/incidents/afbqfnpw4xve|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-21T15:35:44Z",
+ "updated": "2026-12-21T18:12:24Z",
  "version": 1
 }
