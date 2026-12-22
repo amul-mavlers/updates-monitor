@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Cloudflare Email Sending Setup Issues*\n🕒 23 Dec 2026, 02:31 IST\nAffected: Email Sending\nCloudflare is investigating issues with Email Sending setup. Customers newly onboarding to Email Sending may be unable to complete setup, and attempts to send email from affected accounts will fail. Accounts that have…\n<https://www.cloudflarestatus.com/incidents/ajr2y78eq34b|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 3 h 54 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 3 h 54 min · Minor impact\n*Increased HTTP Errors in Amsterdam*\n🕒 21 Dec 2026, 23:52 IST\nAffected: Amsterdam, Netherlands - (AMS)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/afbqfnpw4xve|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 2 d 17 h · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 2 d 17 h · Minor impact\n*Elevated R2 error rates in Europe*\n🕒 21 Dec 2026, 23:42 IST\nCloudflare has resolved an issue that caused elevated rates of 503 errors for R2 read requests in Western Europe (WEUR) and Eastern Europe (EEUR) on 19 December from 12:34 to 19:01 UTC. Services have returned to normal…\n<https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-22T17:52:00Z",
+ "updated": "2026-12-22T21:01:56Z",
  "version": 1
 }
