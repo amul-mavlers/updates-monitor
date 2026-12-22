@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Monitoring · Critical impact",
+   "kind": "Resolved after 12 min · Critical impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *GitHub Status* · Monitoring · Critical impact\n*Missing Code Scanning/Quality runs on some PRs*\n🕒 22 Dec 2026, 22:01 IST\nThe degradation has been mitigated. We are monitoring to ensure stability.\n<https://stspg.io/zcn5640kpqlf|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 12 min · Critical impact\n*Missing Code Scanning/Quality runs on some PRs*\n🕒 22 Dec 2026, 22:13 IST\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/zcn5640kpqlf|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-22T16:31:09Z",
+ "updated": "2026-12-22T16:43:37Z",
  "version": 1
 }
