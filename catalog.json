@@ -2,28 +2,6 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Resolved after under a minute",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after under a minute\n*Incident with GitHub services*\n🕒 19 Dec 2026, 02:09 IST\nOn December 18, starting around 19:55 UTC, some users may have encountered errors when pushing commits or using Git Large File Storage (LFS). The errors followed a network infrastructure change we made to curb abusive…\n<https://stspg.io/jt93n27lr5hb|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after under a minute",
-   "live": true,
-   "note": "",
-   "source": "GitHub Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *GitHub Status* · Resolved after under a minute\n*Incident with GitHub Services*\n🕒 17 Dec 2026, 22:40 IST\nOn December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and…\n<https://stspg.io/bnq8nqh1cvg9|Read more>"
-  },
-  {
-   "cat": "incidents",
    "kind": "Resolved after 3 h 54 min · Minor impact",
    "live": true,
    "note": "",
@@ -43,28 +21,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 2 d 17 h · Minor impact\n*Elevated R2 error rates in Europe*\n🕒 21 Dec 2026, 23:42 IST\nCloudflare has resolved an issue that caused elevated rates of 503 errors for R2 read requests in Western Europe (WEUR) and Eastern Europe (EEUR) on 19 December from 12:34 to 19:01 UTC. Services have returned to normal…\n<https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 33 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Shopify Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Shopify Status* · Resolved after 33 min · Minor impact\n*Shop Pay unavailable*\n🕒 25 Jun 2025, 05:00 IST\nAffected: Checkout\nThis incident has been resolved.\n<https://stspg.io/1nx1vcvd553l|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 3 h 5 min · Major impact",
-   "live": true,
-   "note": "",
-   "source": "Shopify Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Shopify Status* · Resolved after 3 h 5 min · Major impact\n*Some POS transactions are not completing on iOS devices Actions*\n🕒 25 Jun 2025, 02:22 IST\nAffected: Point of Sale\nBetween 16:31 UTC and 19:48 UTC, we experienced an issue due to which some POS transactions could not be completed as expected. A fix was implemented at 17:44 UTC which resolved the issue. The monitoring period for…\n<https://stspg.io/tn2csdqxzfnn|Read more>"
   },
   {
    "cat": "news",
