@@ -254,7 +254,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Send GitHub Release Alerts with Laravel Rust (Part 4)*\n🕒 22 Dec 2026, 19:30 IST\nSchedule GitHub release checks in Laravel Rust, track the last tag in SQLite, and test email notifications locally with the log mailer. The post Send GitHub Release Alerts with Laravel Rust (Part 4) appeared first on…\n<https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings*\n🕒 22 Dec 2026, 23:05 IST\nThe Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents, tools, structured output, streaming, embeddings, and classification. The post Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings…\n<https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -265,7 +265,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Combined Coverage for Sharded Test Runs in Pest v5.5*\n🕒 22 Dec 2026, 19:15 IST\nPest v5.5.0 merges code coverage from sharded CI runs into one report, starts the slowest files first in parallel runs, and adds XML schema and float checks. The post Combined Coverage for Sharded Test Runs in Pest…\n<https://laravel-news.com/pest-5-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Send GitHub Release Alerts with Laravel Rust (Part 4)*\n🕒 22 Dec 2026, 19:30 IST\nSchedule GitHub release checks in Laravel Rust, track the last tag in SQLite, and test email notifications locally with the log mailer. The post Send GitHub Release Alerts with Laravel Rust (Part 4) appeared first on…\n<https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-22T17:00:00Z",
+ "updated": "2026-12-22T17:35:00Z",
  "version": 1
 }
