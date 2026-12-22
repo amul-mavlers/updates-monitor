@@ -210,18 +210,18 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Analytics UI 1.1: ShopifyQL date picker, custom metric cards, and query updates*\n🕒 22 Dec 2026, 03:30 IST\nanalytics-ui-1.js and @shopify/analytics-ui-types@1.1.0 now include a ShopifyQL date picker, a metric card for custom app data, and shopify.shopifyQL.updateQuery() to apply date ranges to queries. If your app loads…\n<https://shopify.dev/changelog/analytics-ui-1-1-shopifyql-date-picker-custom-metric-cards-and-query-updates|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*REST Admin API gift card customer assignments will require write_customers starting February 1, 2027*\n🕒 22 Dec 2026, 22:30 IST\nStarting February 1, 2027, REST Admin API gift card requests that assign or modify a customer or recipient will require the write_customers access scope across all API versions. This change aligns REST Admin API…\n<https://shopify.dev/changelog/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "Changelog",
    "live": true,
    "note": "",
    "source": "Shopify Changelog",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*App security updates: Update your Shopify app packages*\n🕒 21 Dec 2026, 23:30 IST\nThis is our last weekly security roundup before the holidays, so you can focus on finishing the year strong. This week's updates cover security fixes for our official app packages, final reminders for January 1…\n<https://shopify.dev/changelog/app-security-updates-update-your-shopify-app-packages|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Inventory mutations reject document URIs longer than 255 characters*\n🕒 22 Dec 2026, 22:30 IST\nAs of GraphQL Admin API version 2027-04 , inventory mutations return a user error and don't change any inventory when referenceDocumentUri or ledgerDocumentUri is longer than 255 characters. This is a breaking change…\n<https://shopify.dev/changelog/inventory-mutations-reject-document-uris-longer-than-255-characters|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-22T16:43:37Z",
+ "updated": "2026-12-22T17:00:00Z",
  "version": 1
 }

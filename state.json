@@ -2050,6 +2050,8 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027",
+    "https://shopify.dev/changelog/inventory-mutations-reject-document-uris-longer-than-255-characters",
     "https://shopify.dev/changelog/analytics-ui-1-1-shopifyql-date-picker-custom-metric-cards-and-query-updates",
     "https://shopify.dev/changelog/app-security-updates-update-your-shopify-app-packages",
     "https://shopify.dev/changelog/polaris-2-1-release-candidate-update",
