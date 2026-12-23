@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Investigating · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Durable Objects and Downstream Service Errors in Western North America*\n🕒 23 Dec 2026, 07:32 IST\nAffected: Durable Objects, AI Search, Artifacts, Containers +3\nCloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Western North America. We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 1 h 5 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 1 h 5 min · Minor impact\n*Cloudflare Email Sending Setup Issues*\n🕒 23 Dec 2026, 03:36 IST\nAffected: Email Sending\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/ajr2y78eq34b|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 3 h 54 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 3 h 54 min · Minor impact\n*Increased HTTP Errors in Amsterdam*\n🕒 21 Dec 2026, 23:52 IST\nAffected: Amsterdam, Netherlands - (AMS)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/afbqfnpw4xve|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-22T22:06:56Z",
+ "updated": "2026-12-23T02:02:42Z",
  "version": 1
 }
