@@ -254,7 +254,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Laravel Rust and Go v0.5: Localization and Database Retries*\n🕒 22 Dec 2026, 23:22 IST\nLaravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate limits. The post Laravel Rust and Go v0.5: Localization and Database…\n<https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Oxleaf Is an Open Source CMS for Laravel Rust*\n🕒 23 Dec 2026, 19:30 IST\nOxleaf builds CMS forms from Rust structs in your Laravel Rust app. See how to define article fields and let AI agents draft translations for review. The post Oxleaf Is an Open Source CMS for Laravel Rust appeared…\n<https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -265,7 +265,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings*\n🕒 22 Dec 2026, 23:05 IST\nThe Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents, tools, structured output, streaming, embeddings, and classification. The post Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings…\n<https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Laravel Rust and Go v0.5: Localization and Database Retries*\n🕒 22 Dec 2026, 23:22 IST\nLaravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate limits. The post Laravel Rust and Go v0.5: Localization and Database…\n<https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-23T07:30:10Z",
+ "updated": "2026-12-23T14:00:00Z",
  "version": 1
 }
