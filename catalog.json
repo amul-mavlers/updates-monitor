@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Resolved after 1 h 7 min",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 7 min\n*AI Gateway TypeSafe Jev models returning 503 errors*\n🕒 24 Dec 2026, 00:15 IST\nBetween 17:38 and 18:08 UTC on December 23, 2026, requests to TypeSafe Jev models through AI Gateway unified billing returned 503 errors. Requests using a customer's own TypeSafe API key (BYOK) and requests to other…\n<https://www.cloudflarestatus.com/incidents/k05f87xs977v|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 4 h 17 min · Minor impact",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 4 h 17 min · Minor impact\n*Increased latency and cache purge delays in London, UK*\n🕒 23 Dec 2026, 13:00 IST\nAffected: CDN/Cache, CDN Cache Purge, London, United Kingdom - (LHR)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 40 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 40 min · Minor impact\n*Durable Objects and Downstream Service Errors in Western North America*\n🕒 23 Dec 2026, 08:13 IST\nAffected: Durable Objects, AI Search, Artifacts, Containers +3\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-23T16:19:39Z",
+ "updated": "2026-12-23T18:45:59Z",
  "version": 1
 }
