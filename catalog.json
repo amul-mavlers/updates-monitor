@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Identified · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Durable Objects and Downstream Service Errors in Western North America*\n🕒 23 Dec 2026, 07:32 IST\nAffected: Durable Objects, AI Search, Artifacts, Containers +3\nCloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Western North America. We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g|Read more>"
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Durable Objects and Downstream Service Errors in Western North America*\n🕒 23 Dec 2026, 08:00 IST\nAffected: Durable Objects, AI Search, Artifacts, Containers +3\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-23T02:02:42Z",
+ "updated": "2026-12-23T02:30:13Z",
  "version": 1
 }
