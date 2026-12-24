@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
+   "kind": "Resolved after 36 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Increased HTTP 522 Errors in Frankfurt, Germany*\n🕒 24 Dec 2026, 15:10 IST\nAffected: Network\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/dhbos9v47xo3|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 36 min · Minor impact\n*Increased HTTP 522 Errors in Frankfurt, Germany*\n🕒 24 Dec 2026, 15:34 IST\nAffected: Network\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/dhbos9v47xo3|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-24T09:40:07Z",
+ "updated": "2026-12-24T10:04:55Z",
  "version": 1
 }
