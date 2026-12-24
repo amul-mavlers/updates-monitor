@@ -254,7 +254,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Oxleaf Is an Open Source CMS for Laravel Rust*\n🕒 23 Dec 2026, 19:30 IST\nOxleaf builds CMS forms from Rust structs in your Laravel Rust app. See how to define article fields and let AI agents draft translations for review. The post Oxleaf Is an Open Source CMS for Laravel Rust appeared…\n<https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49*\n🕒 24 Dec 2026, 19:30 IST\nLaravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups. The post Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49…\n<https://laravel-news.com/laravel-13-49-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -265,7 +265,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Laravel Rust and Go v0.5: Localization and Database Retries*\n🕒 22 Dec 2026, 23:22 IST\nLaravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate limits. The post Laravel Rust and Go v0.5: Localization and Database…\n<https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Pico, a Composer-Compatible PHP Package Manager*\n🕒 24 Dec 2026, 19:30 IST\nPico is a PHP package manager that uses your existing Composer files. See how it compares on Laravel installs and try it with your own project. The post Pico, a Composer-Compatible PHP Package Manager appeared first on…\n<https://laravel-news.com/picophp-package-manager?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-24T10:04:55Z",
+ "updated": "2026-12-24T14:00:00Z",
  "version": 1
 }
