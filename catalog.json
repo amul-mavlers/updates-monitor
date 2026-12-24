@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Resolved after 20 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Elevated errors when creating Workers with static assets*\n🕒 24 Dec 2026, 07:49 IST\nAffected: Workers\nThe issue has been identified and a fix is being implemented.\n<https://www.cloudflarestatus.com/incidents/hv3mif375if3|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 20 min · Minor impact\n*Elevated errors when creating Workers with static assets*\n🕒 24 Dec 2026, 08:06 IST\nAffected: Workers\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/hv3mif375if3|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-24T02:19:41Z",
+ "updated": "2026-12-24T02:36:33Z",
  "version": 1
 }
