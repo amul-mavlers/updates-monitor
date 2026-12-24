@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Identified · Minor impact",
+   "kind": "Monitoring · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Increased HTTP 522 Errors in Frankfurt, Germany*\n🕒 24 Dec 2026, 14:58 IST\nAffected: Network\nCloudflare is investigating an increased level of HTTP 522 errors from Frankfurt, Germany (FRA). We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/dhbos9v47xo3|Read more>"
+   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Increased HTTP 522 Errors in Frankfurt, Germany*\n🕒 24 Dec 2026, 15:10 IST\nAffected: Network\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/dhbos9v47xo3|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-24T09:28:05Z",
+ "updated": "2026-12-24T09:40:07Z",
  "version": 1
 }
