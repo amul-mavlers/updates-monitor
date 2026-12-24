@@ -24,6 +24,17 @@
   },
   {
    "cat": "incidents",
+   "kind": "Identified · Minor impact",
+   "live": true,
+   "note": "",
+   "source": "Cloudflare Status",
+   "spaces": [
+    "Downtime"
+   ],
+   "text": "🟠 *Cloudflare Status* · Identified · Minor impact\n*Increased HTTP 522 Errors in Frankfurt, Germany*\n🕒 24 Dec 2026, 14:58 IST\nAffected: Network\nCloudflare is investigating an increased level of HTTP 522 errors from Frankfurt, Germany (FRA). We are working to analyse and mitigate this problem. More updates to follow shortly.\n<https://www.cloudflarestatus.com/incidents/dhbos9v47xo3|Read more>"
+  },
+  {
+   "cat": "incidents",
    "kind": "Resolved after 12 h 4 min",
    "live": true,
    "note": "",
@@ -32,17 +43,6 @@
     "Downtime"
    ],
    "text": "🟢 *Cloudflare Status* · Resolved after 12 h 4 min\n*Network Performance Issues in Queretaro, Mexico*\n🕒 24 Dec 2026, 12:26 IST\nAffected: Queretaro, Mexico - (QRO)\nBetween 18:52 and 21:18 UTC on December 23, 2026. Cloudflare experienced issues with network performance in Queretaro, Mexico. This resulted in elevated 5xx errors, latency and connection timeouts for traffic passing…\n<https://www.cloudflarestatus.com/incidents/pjzreomy4hq0|Read more>"
-  },
-  {
-   "cat": "incidents",
-   "kind": "Resolved after 20 min · Minor impact",
-   "live": true,
-   "note": "",
-   "source": "Cloudflare Status",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🟢 *Cloudflare Status* · Resolved after 20 min · Minor impact\n*Elevated errors when creating Workers with static assets*\n🕒 24 Dec 2026, 08:06 IST\nAffected: Workers\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/hv3mif375if3|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-24T06:56:02Z",
+ "updated": "2026-12-24T09:28:05Z",
  "version": 1
 }
