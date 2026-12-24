@@ -232,7 +232,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4.1 Release Notes*\n🕒 17 Dec 2026, 22:52 IST\nWooCommerce 11.4.1 is the first stable release of the 11.4 cycle.\n<https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-1/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce Subscriptions 9.6.0: New tools for the UK’s subscription rules*\n🕒 24 Dec 2026, 20:43 IST\nWooCommerce Subscriptions 9.6.0 updates renewal reminders for all stores and adds an optional UK cooling-off notice ahead of Jan 1, 2027 rules. Override email templates or filter reminder timing? Check your code first.\n<https://developer.woocommerce.com/2026/12/24/wc-subscriptions-9-6-0-uk-rules/|Read more>"
   },
   {
    "cat": "news",
@@ -243,7 +243,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4 Release Notes*\n🕒 17 Dec 2026, 22:51 IST\nWooCommerce 11.4 expands MCP coverage, adds agentic commerce readiness tools, and improves Product Collections and filters.\n<https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/|Read more>"
+   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4.1 Release Notes*\n🕒 17 Dec 2026, 22:52 IST\nWooCommerce 11.4.1 is the first stable release of the 11.4 cycle.\n<https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-1/|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-24T14:00:00Z",
+ "updated": "2026-12-24T15:13:13Z",
  "version": 1
 }
