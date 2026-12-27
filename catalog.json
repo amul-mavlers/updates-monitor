@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Monitoring",
+   "kind": "Resolved after 1 h 13 min",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring\n*Dashboard unavailable for some users*\n🕒 28 Dec 2026, 02:52 IST\nSome users are unable to load the Cloudflare Dashboard. The data plane traffic is not impacted.\n<https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 1 h 13 min\n*Dashboard unavailable for some users*\n🕒 28 Dec 2026, 04:05 IST\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-27T21:22:27Z",
+ "updated": "2026-12-27T22:35:28Z",
  "version": 1
 }
