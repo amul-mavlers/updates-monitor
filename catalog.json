@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Resolved after 8 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*AI Search Billing*\n🕒 28 Dec 2026, 20:57 IST\nAffected: AI Search, Billing\nWe are investigating reports of AI Search customers reporting overcharging in their statements.\n<https://www.cloudflarestatus.com/incidents/4m4ump8uy66q|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 8 min · Minor impact\n*AI Search Billing*\n🕒 28 Dec 2026, 21:05 IST\nAffected: AI Search, Billing\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/4m4ump8uy66q|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-28T15:27:09Z",
+ "updated": "2026-12-28T15:35:37Z",
  "version": 1
 }
