@@ -254,7 +254,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Prevent Stray Sleeps in Laravel PHP Tests*\n🕒 25 Dec 2026, 19:30 IST\nSleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your suite. The post Prevent Stray Sleeps in Laravel PHP Tests appeared…\n<https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Cache Event and Command Discovery in Laravel PHP Tests*\n🕒 28 Dec 2026, 19:30 IST\nThe WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the suite. The post Cache Event and Command Discovery in Laravel PHP Tests…\n<https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -265,7 +265,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49*\n🕒 24 Dec 2026, 19:30 IST\nLaravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups. The post Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49…\n<https://laravel-news.com/laravel-13-49-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Prevent Stray Sleeps in Laravel PHP Tests*\n🕒 25 Dec 2026, 19:30 IST\nSleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your suite. The post Prevent Stray Sleeps in Laravel PHP Tests appeared…\n<https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-27T22:35:28Z",
+ "updated": "2026-12-28T14:00:00Z",
  "version": 1
 }
