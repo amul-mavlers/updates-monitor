@@ -246,15 +246,15 @@
    "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4.1 Release Notes*\n🕒 17 Dec 2026, 22:52 IST\nWooCommerce 11.4.1 is the first stable release of the 11.4 cycle.\n<https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-1/|Read more>"
   },
   {
-   "cat": "news",
+   "cat": "security",
    "kind": "Laravel",
    "live": true,
    "note": "",
    "source": "Laravel News",
    "spaces": [
-    "News"
+    "Downtime"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Passkeys for Laravel Go: Add Passwordless WebAuthn Login*\n🕒 29 Dec 2026, 19:30 IST\nPasskeys for Laravel Go adds passwordless WebAuthn login to Laravel Go apps, using the same JavaScript client and database table as Laravel's PHP package. The post Passkeys for Laravel Go: Add Passwordless WebAuthn…\n<https://laravel-news.com/laravel-go-passkeys?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Livewire 4.4.14 Fixes Critical Remote Code Execution Bug*\n🕒 29 Dec 2026, 20:45 IST\nLivewire 4.4.14 patches a critical remote code execution vulnerability in paginated components. See which versions are affected and how to update. The post Livewire 4.4.14 Fixes Critical Remote Code Execution Bug…\n<https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -265,7 +265,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Tungsten: An Admin Panel for Laravel for Go*\n🕒 29 Dec 2026, 19:30 IST\nTungsten builds a Laravel for Go admin panel from Go model resources. Define searchable tables and validated forms, then ship the React UI in your Go binary. The post Tungsten: An Admin Panel for Laravel for Go…\n<https://laravel-news.com/tungsten-laravel-go-admin-panel?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Passkeys for Laravel Go: Add Passwordless WebAuthn Login*\n🕒 29 Dec 2026, 19:30 IST\nPasskeys for Laravel Go adds passwordless WebAuthn login to Laravel Go apps, using the same JavaScript client and database table as Laravel's PHP package. The post Passkeys for Laravel Go: Add Passwordless WebAuthn…\n<https://laravel-news.com/laravel-go-passkeys?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-29T14:00:00Z",
+ "updated": "2026-12-29T15:15:00Z",
  "version": 1
 }
