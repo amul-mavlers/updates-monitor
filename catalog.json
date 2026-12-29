@@ -254,7 +254,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Cache Event and Command Discovery in Laravel PHP Tests*\n🕒 28 Dec 2026, 19:30 IST\nThe WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the suite. The post Cache Event and Command Discovery in Laravel PHP Tests…\n<https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Passkeys for Laravel Go: Add Passwordless WebAuthn Login*\n🕒 29 Dec 2026, 19:30 IST\nPasskeys for Laravel Go adds passwordless WebAuthn login to Laravel Go apps, using the same JavaScript client and database table as Laravel's PHP package. The post Passkeys for Laravel Go: Add Passwordless WebAuthn…\n<https://laravel-news.com/laravel-go-passkeys?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -265,7 +265,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Prevent Stray Sleeps in Laravel PHP Tests*\n🕒 25 Dec 2026, 19:30 IST\nSleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your suite. The post Prevent Stray Sleeps in Laravel PHP Tests appeared…\n<https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*Tungsten: An Admin Panel for Laravel for Go*\n🕒 29 Dec 2026, 19:30 IST\nTungsten builds a Laravel for Go admin panel from Go model resources. Define searchable tables and validated forms, then ship the React UI in your Go binary. The post Tungsten: An Admin Panel for Laravel for Go…\n<https://laravel-news.com/tungsten-laravel-go-admin-panel?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-28T18:25:50Z",
+ "updated": "2026-12-29T14:00:00Z",
  "version": 1
 }
