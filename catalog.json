@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 02:23 IST\nAffected: Actions\nWe are investigating similar impact to standard runners along with self-hosted and larger runners. Delayed runner assignments are caused by a backlog of runner update events awaiting processing. Part of the mitigation…\n<https://stspg.io/8nth7qgx66br|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 02:57 IST\nAffected: Actions\nWe have identified a cause for the delayed GitHub Actions runner assignments and we are rolling out a mitigation.\n<https://stspg.io/8nth7qgx66br|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-30T20:53:41Z",
+ "updated": "2026-12-30T21:27:37Z",
  "version": 1
 }
