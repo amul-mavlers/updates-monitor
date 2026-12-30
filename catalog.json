@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 03:51 IST\nAffected: Actions\nSome GitHub Actions jobs may still experience delays before runners are assigned. We’ve successfully tested a mitigation at small scale and are rolling it out more broadly. We’re monitoring its impact as the rollout…\n<https://stspg.io/8nth7qgx66br|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 04:26 IST\nAffected: Actions\nSome GitHub Actions jobs may still experience delays before runners are assigned. We are continuing to roll out a mitigation broadly and are seeing faster run starts on pods where it has been applied.\n<https://stspg.io/8nth7qgx66br|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-30T22:21:11Z",
+ "updated": "2026-12-30T22:56:51Z",
  "version": 1
 }
