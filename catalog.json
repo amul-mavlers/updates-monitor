@@ -246,6 +246,17 @@
    "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce Subscriptions 9.6.0: New tools for the UK’s subscription rules*\n🕒 24 Dec 2026, 20:43 IST\nWooCommerce Subscriptions 9.6.0 updates renewal reminders for all stores and adds an optional UK cooling-off notice ahead of Jan 1, 2027 rules. Override email templates or filter reminder timing? Check your code first.\n<https://developer.woocommerce.com/2026/12/24/wc-subscriptions-9-6-0-uk-rules/|Read more>"
   },
   {
+   "cat": "news",
+   "kind": "Laravel",
+   "live": true,
+   "note": "",
+   "source": "Laravel News",
+   "spaces": [
+    "News"
+   ],
+   "text": "🆕 *Laravel News* · Laravel\n*OPcache Preloading and bootConsole() in Laravel PHP 13.50*\n🕒 30 Dec 2026, 19:30 IST\nLaravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test suites. The post OPcache Preloading and bootConsole() in Laravel PHP 13.50…\n<https://laravel-news.com/laravel-13-50-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+  },
+  {
    "cat": "security",
    "kind": "Laravel",
    "live": true,
@@ -255,17 +266,6 @@
     "Downtime"
    ],
    "text": "🆕 *Laravel News* · Laravel\n*Livewire 4.4.14 Fixes Critical Remote Code Execution Bug*\n🕒 29 Dec 2026, 20:45 IST\nLivewire 4.4.14 patches a critical remote code execution vulnerability in paginated components. See which versions are affected and how to update. The post Livewire 4.4.14 Fixes Critical Remote Code Execution Bug…\n<https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "Laravel",
-   "live": true,
-   "note": "",
-   "source": "Laravel News",
-   "spaces": [
-    "News"
-   ],
-   "text": "🆕 *Laravel News* · Laravel\n*Passkeys for Laravel Go: Add Passwordless WebAuthn Login*\n🕒 29 Dec 2026, 19:30 IST\nPasskeys for Laravel Go adds passwordless WebAuthn login to Laravel Go apps, using the same JavaScript client and database table as Laravel's PHP package. The post Passkeys for Laravel Go: Add Passwordless WebAuthn…\n<https://laravel-news.com/laravel-go-passkeys?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
