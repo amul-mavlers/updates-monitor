@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
+   "kind": "Resolved after 5 h 17 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Network Interconnect issues in Phoenix*\n🕒 30 Dec 2026, 18:53 IST\nAffected: Phoenix, United States - (PHX)\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/0cff0oosv7m5|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 5 h 17 min · Minor impact\n*Network Interconnect issues in Phoenix*\n🕒 30 Dec 2026, 19:37 IST\nAffected: Phoenix, United States - (PHX)\nThis incident has been resolved.\n<https://www.cloudflarestatus.com/incidents/0cff0oosv7m5|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-30T14:01:31Z",
+ "updated": "2026-12-30T14:07:14Z",
  "version": 1
 }
