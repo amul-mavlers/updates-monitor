@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Delays in Actions runner group updates*\n🕒 30 Dec 2026, 19:31 IST\nAffected: Actions\nTeams continue to investigate reports of delays in Actions runner group updates\n<https://stspg.io/hzv1n1cjyqfg|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Delays in Actions runner group updates*\n🕒 30 Dec 2026, 20:19 IST\nAffected: Actions\nMitigations have been rolled out and runner group updates going forward are working correctly for all customers. Teams are working to backfill missed actions runner group setting updates in the next hour for full…\n<https://stspg.io/hzv1n1cjyqfg|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-30T14:07:14Z",
+ "updated": "2026-12-30T14:49:34Z",
  "version": 1
 }
