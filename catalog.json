@@ -224,28 +224,6 @@
    "text": "🆕 *Shopify Changelog* · Changelog\n*Inventory mutations reject document URIs longer than 255 characters*\n🕒 22 Dec 2026, 22:30 IST\nAs of GraphQL Admin API version 2027-04 , inventory mutations return a user error and don't change any inventory when referenceDocumentUri or ledgerDocumentUri is longer than 255 characters. This is a breaking change…\n<https://shopify.dev/changelog/inventory-mutations-reject-document-uris-longer-than-255-characters|Read more>"
   },
   {
-   "cat": "security",
-   "kind": "WooCommerce",
-   "live": true,
-   "note": "",
-   "source": "WooCommerce Dev",
-   "spaces": [
-    "Downtime"
-   ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*Security update for WooPayments 1.2.0–11.3.1*\n🕒 31 Dec 2026, 15:27 IST\nWooPayments 11.3.2 fixes a security issue affecting versions 1.2.0–11.3.1. Update now.\n<https://developer.woocommerce.com/2026/12/31/security-update-for-woopayments-2/|Read more>"
-  },
-  {
-   "cat": "news",
-   "kind": "WooCommerce",
-   "live": true,
-   "note": "",
-   "source": "WooCommerce Dev",
-   "spaces": [
-    "News"
-   ],
-   "text": "🆕 *WooCommerce Dev* · WooCommerce\n*WooCommerce 11.4.2 Release Notes*\n🕒 30 Dec 2026, 00:09 IST\nWooCommerce 11.4.2 strengthens checkout and payment safeguards, improves billing email checks, and includes a database update.\n<https://developer.woocommerce.com/2026/12/29/woocommerce-11-4-2/|Read more>"
-  },
-  {
    "cat": "news",
    "kind": "Laravel",
    "live": true,
