@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 05:08 IST\nAffected: Actions\nWe’re continuing to see recovery in GitHub Actions job startup times as the queue of waiting jobs. Until the queue is cleared, some jobs may still take longer than usual to start.\n<https://stspg.io/8nth7qgx66br|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 05:08 IST\nAffected: Actions\nWe’re continuing to see recovery in GitHub Actions job startup times as the queue of waiting jobs continues to drain. Until the queue is cleared, some jobs may still take longer than usual to start.\n<https://stspg.io/8nth7qgx66br|Read more>"
   },
   {
    "cat": "incidents",
