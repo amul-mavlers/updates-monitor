@@ -9,7 +9,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 05:08 IST\nAffected: Actions\nWe’re continuing to see recovery in GitHub Actions job startup times as the queue of waiting jobs continues to drain. Until the queue is cleared, some jobs may still take longer than usual to start.\n<https://stspg.io/8nth7qgx66br|Read more>"
+   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 05:41 IST\nAffected: Actions\nMost users should now be fully recovered. The backlog has cleared on all but one partition. Some GitHub Actions jobs may still experience delayed start times while the remaining backlog clears.\n<https://stspg.io/8nth7qgx66br|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-30T23:38:05Z",
+ "updated": "2026-12-31T00:11:24Z",
  "version": 1
 }
