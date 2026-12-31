@@ -2,14 +2,14 @@
  "cards": [
   {
    "cat": "incidents",
-   "kind": "Investigating · Minor impact",
+   "kind": "Resolved after 4 h 13 min · Minor impact",
    "live": true,
    "note": "",
    "source": "GitHub Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *GitHub Status* · Investigating · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 05:41 IST\nAffected: Actions\nMost users should now be fully recovered. The backlog has cleared on all but one partition. Some GitHub Actions jobs may still experience delayed start times while the remaining backlog clears.\n<https://stspg.io/8nth7qgx66br|Read more>"
+   "text": "🟢 *GitHub Status* · Resolved after 4 h 13 min · Minor impact\n*Run start delays for Actions runners*\n🕒 31 Dec 2026, 05:49 IST\nAffected: Actions\nThis incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.\n<https://stspg.io/8nth7qgx66br|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-31T00:11:24Z",
+ "updated": "2026-12-31T00:19:06Z",
  "version": 1
 }
