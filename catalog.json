@@ -254,18 +254,18 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*OPcache Preloading and bootConsole() in Laravel PHP 13.50*\n🕒 30 Dec 2026, 19:30 IST\nLaravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test suites. The post OPcache Preloading and bootConsole() in Laravel PHP 13.50…\n<https://laravel-news.com/laravel-13-50-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*OPcache Preloading in Laravel PHP With preload:cache*\n🕒 31 Dec 2026, 19:30 IST\nLaravel PHP 13.50 adds a preload:cache command that writes an OPcache preload file. See how to configure php.ini, update your deploy script, and test it. The post OPcache Preloading in Laravel PHP With preload:cache…\n<https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
-   "cat": "security",
+   "cat": "news",
    "kind": "Laravel",
    "live": true,
    "note": "",
    "source": "Laravel News",
    "spaces": [
-    "Downtime"
+    "News"
    ],
-   "text": "🆕 *Laravel News* · Laravel\n*Livewire 4.4.14 Fixes Critical Remote Code Execution Bug*\n🕒 29 Dec 2026, 20:45 IST\nLivewire 4.4.14 patches a critical remote code execution vulnerability in paginated components. See which versions are affected and how to update. The post Livewire 4.4.14 Fixes Critical Remote Code Execution Bug…\n<https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
+   "text": "🆕 *Laravel News* · Laravel\n*OPcache Preloading and bootConsole() in Laravel PHP 13.50*\n🕒 30 Dec 2026, 19:30 IST\nLaravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test suites. The post OPcache Preloading and bootConsole() in Laravel PHP 13.50…\n<https://laravel-news.com/laravel-13-50-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews|Read more>"
   },
   {
    "cat": "news",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2026-12-31T09:57:35Z",
+ "updated": "2026-12-31T14:00:00Z",
  "version": 1
 }
