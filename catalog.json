@@ -210,7 +210,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*REST Admin API gift card customer assignments will require write_customers starting February 1, 2027*\n🕒 22 Dec 2026, 22:30 IST\nStarting February 1, 2027, REST Admin API gift card requests that assign or modify a customer or recipient will require the write_customers access scope across all API versions. This change aligns REST Admin API…\n<https://shopify.dev/changelog/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Set shipping rates by radius or postal code with sub-region markets*\n🕒 1 Jan 2027, 20:30 IST\nAs of API version 2027-01 , the GraphQL Admin API adds a new way to define the area a sub-region market covers. Use the zone field to specify a radius around a location or a list of postal codes, then set shipping…\n<https://shopify.dev/changelog/zone-markets-in-the-admin-api|Read more>"
   },
   {
    "cat": "news",
@@ -221,7 +221,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Inventory mutations reject document URIs longer than 255 characters*\n🕒 22 Dec 2026, 22:30 IST\nAs of GraphQL Admin API version 2027-04 , inventory mutations return a user error and don't change any inventory when referenceDocumentUri or ledgerDocumentUri is longer than 255 characters. This is a breaking change…\n<https://shopify.dev/changelog/inventory-mutations-reject-document-uris-longer-than-255-characters|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*REST Admin API gift card customer assignments will require write_customers starting February 1, 2027*\n🕒 22 Dec 2026, 22:30 IST\nStarting February 1, 2027, REST Admin API gift card requests that assign or modify a customer or recipient will require the write_customers access scope across all API versions. This change aligns REST Admin API…\n<https://shopify.dev/changelog/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027|Read more>"
   },
   {
    "cat": "security",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2027-01-01T14:00:00Z",
+ "updated": "2027-01-01T15:00:00Z",
  "version": 1
 }
