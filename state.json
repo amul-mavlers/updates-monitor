@@ -2097,6 +2097,12 @@
     "http://php.net/releases/8_2_35.php"
   ],
   "Shopify Changelog": [
+    "https://shopify.dev/changelog/query-sp-fee-details-with-the-graphql-admin-api",
+    "https://shopify.dev/changelog/read-and-write-marketed-resources-on-marketing-activities",
+    "https://shopify.dev/changelog/translate-checkout-and-accounts-configurations-with-the-graphql-admin-api",
+    "https://shopify.dev/changelog/run-checkout-a-b-tests-on-headless-storefronts-with-rolloutsassign",
+    "https://shopify.dev/changelog/batches-are-now-available-in-the-graphql-admin-api",
+    "https://shopify.dev/changelog/mutations-cant-remove-products-from-shopify-managed-publications",
     "https://shopify.dev/changelog/zone-markets-in-the-admin-api",
     "https://shopify.dev/changelog/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027",
     "https://shopify.dev/changelog/inventory-mutations-reject-document-uris-longer-than-255-characters",

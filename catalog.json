@@ -210,7 +210,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*Set shipping rates by radius or postal code with sub-region markets*\n🕒 1 Jan 2027, 20:30 IST\nAs of API version 2027-01 , the GraphQL Admin API adds a new way to define the area a sub-region market covers. Use the zone field to specify a radius around a location or a list of postal codes, then set shipping…\n<https://shopify.dev/changelog/zone-markets-in-the-admin-api|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Read and write marketed resources on marketing activities*\n🕒 1 Jan 2027, 22:30 IST\nAs of GraphQL Admin API version 2027-01 , apps can specify and retrieve the products, collections, or shop promoted by a marketing activity. For example, an email marketing app can associate the featured products with…\n<https://shopify.dev/changelog/read-and-write-marketed-resources-on-marketing-activities|Read more>"
   },
   {
    "cat": "news",
@@ -221,7 +221,7 @@
    "spaces": [
     "News"
    ],
-   "text": "🆕 *Shopify Changelog* · Changelog\n*REST Admin API gift card customer assignments will require write_customers starting February 1, 2027*\n🕒 22 Dec 2026, 22:30 IST\nStarting February 1, 2027, REST Admin API gift card requests that assign or modify a customer or recipient will require the write_customers access scope across all API versions. This change aligns REST Admin API…\n<https://shopify.dev/changelog/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027|Read more>"
+   "text": "🆕 *Shopify Changelog* · Changelog\n*Translate checkout and accounts configurations with the GraphQL Admin API*\n🕒 1 Jan 2027, 22:30 IST\nIn GraphQL Admin API version 2027-01 , translation apps can translate the content of checkout and customer accounts configurations. To support it, add the new CHECKOUT_AND_ACCOUNTS_CUSTOM_CONTENT resource. It needs no…\n<https://shopify.dev/changelog/translate-checkout-and-accounts-configurations-with-the-graphql-admin-api|Read more>"
   },
   {
    "cat": "security",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2027-01-01T15:00:00Z",
+ "updated": "2027-01-01T17:00:00Z",
  "version": 1
 }
