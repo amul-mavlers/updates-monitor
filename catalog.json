@@ -31,7 +31,7 @@
    "spaces": [
     "Downtime"
    ],
-   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated R2 Latency*\n🕒 1 Jan 2027, 22:42 IST\nAffected: R2\nCloudflare is investigating elevated latency and degraded performance affecting R2 requests routed from Western Europe to North American buckets. Customers accessing North American R2 buckets from Europe may experience…\n<https://www.cloudflarestatus.com/incidents/j3evxpmhjttq|Read more>"
+   "text": "🔴 *Cloudflare Status* · Investigating · Minor impact\n*Elevated R2 Latency*\n🕒 2 Jan 2027, 01:31 IST\nAffected: R2\nCloudflare has observed improved R2 request latency on several routes from Western Europe to North America and Asia-Pacific. Some R2 requests between Western Europe and North America or Singapore continue to experience…\n<https://www.cloudflarestatus.com/incidents/j3evxpmhjttq|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2027-01-01T17:12:57Z",
+ "updated": "2027-01-01T20:01:24Z",
  "version": 1
 }
