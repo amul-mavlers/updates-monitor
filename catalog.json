@@ -24,14 +24,14 @@
   },
   {
    "cat": "incidents",
-   "kind": "Monitoring · Minor impact",
+   "kind": "Resolved after 6 h 48 min · Minor impact",
    "live": true,
    "note": "",
    "source": "Cloudflare Status",
    "spaces": [
     "Downtime"
    ],
-   "text": "🟡 *Cloudflare Status* · Monitoring · Minor impact\n*Elevated R2 Latency*\n🕒 2 Jan 2027, 02:06 IST\nAffected: R2\nA fix has been implemented and we are monitoring the results.\n<https://www.cloudflarestatus.com/incidents/j3evxpmhjttq|Read more>"
+   "text": "🟢 *Cloudflare Status* · Resolved after 6 h 48 min · Minor impact\n*Elevated R2 Latency*\n🕒 2 Jan 2027, 05:31 IST\nAffected: R2\nLatency for R2 requests between Western Europe and North America or Asia-Pacific has recovered. This incident is resolved.\n<https://www.cloudflarestatus.com/incidents/j3evxpmhjttq|Read more>"
   },
   {
    "cat": "incidents",
@@ -540,6 +540,6 @@
    "space": "Downtime"
   }
  ],
- "updated": "2027-01-01T20:36:00Z",
+ "updated": "2027-01-02T00:01:28Z",
  "version": 1
 }
